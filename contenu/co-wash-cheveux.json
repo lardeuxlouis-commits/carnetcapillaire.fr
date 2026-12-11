@@ -1,0 +1,197 @@
+{
+ "slug": "co-wash-cheveux",
+ "gabarit": "article",
+ "rubrique": "soins",
+ "parent": "soins-cheveux",
+ "court": "Co-wash",
+ "kw": "co-wash cheveux",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": true,
+ "title": "Co-wash cheveux : c'est quoi et comment le faire bien",
+ "description": "Le co-wash, c'est laver ses cheveux avec un après-shampoing lavant. Pour qui il est fait, comment le faire en 5 étapes, à quelle fréquence, et quand l'éviter.",
+ "h1": "Co-wash : laver ses cheveux avec un après-shampoing, mode d'emploi",
+ "chapo": "Le co-wash a la cote chez les cheveux bouclés, frisés et crépus. L'idée : nettoyer sans dessécher. C'est une bonne option pour certains cheveux, et une fausse bonne idée pour d'autres. Voici comment savoir si c'est pour toi.",
+ "en_bref": [
+  "Le co-wash (pour « conditioner washing ») consiste à se laver les cheveux avec un après-shampoing lavant au lieu d'un shampoing.",
+  "Il nettoie moins fort qu'un shampoing : il garde plus de lipides sur les longueurs sèches.",
+  "Il convient aux cheveux bouclés, frisés et crépus secs, avec un cuir chevelu qui ne regraisse pas vite.",
+  "Avec des pellicules ou des racines grasses, un shampoing reste plus adapté.",
+  "Le plus courant : alterner co-wash et shampoing doux, avec un clarifiant de temps en temps."
+ ],
+ "sections": [
+  {
+   "h2": "Le co-wash, c'est quoi exactement ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Co-wash vient de l'anglais « conditioner washing », laver avec un après-shampoing. On masse le cuir chevelu avec un produit crémeux qui contient très peu de tensioactifs, puis on rince. Le produit nettoie un peu et démêle beaucoup."
+    },
+    {
+     "type": "p",
+     "texte": "Pourquoi ça intéresse les cheveux texturés ? Parce que plus la boucle est serrée, plus le sébum descend mal le long du cheveu, et plus les longueurs sont sèches ([Khumalo et al.](https://pubmed.ncbi.nlm.nih.gov/11050586/) ont décrit la fragilité des cheveux très frisés). Une revue de dermatologie le résume bien : il est facile de faire un shampoing qui retire tout le sébum, mais il laisse les cheveux secs et frisottants ([D'Souza et Rathi](https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/)). Le co-wash va dans l'autre sens."
+    },
+    {
+     "type": "tableau",
+     "legende": "Shampoing, shampoing doux, co-wash : les différences",
+     "entetes": [
+      "",
+      "Shampoing classique",
+      "Shampoing doux (sans sulfate)",
+      "Co-wash"
+     ],
+     "lignes": [
+      [
+       "Pouvoir lavant",
+       "Fort",
+       "Moyen",
+       "Faible"
+      ],
+      [
+       "Mousse",
+       "Beaucoup",
+       "Un peu",
+       "Presque pas"
+      ],
+      [
+       "Pour le cuir chevelu",
+       "Gras, produits accumulés",
+       "La plupart des cuirs chevelus",
+       "Sec, peu de sébum"
+      ],
+      [
+       "Pour les longueurs",
+       "Peut les assécher",
+       "Respecte mieux les longueurs",
+       "Laisse les longueurs souples"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Le co-wash est-il fait pour toi ?",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Plutôt oui** si tes cheveux sont bouclés, frisés ou crépus, secs, que tu les laves une fois par semaine environ et que ton cuir chevelu ne gratte pas.",
+      "**Plutôt en alternance** si tes cheveux sont ondulés ou que tu fais du sport souvent : co-wash entre deux shampoings doux.",
+      "**Plutôt non** si tes racines regraissent en un ou deux jours, si tu as des pellicules, ou si tu utilises beaucoup de gel et de crèmes."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Pas sûre de ton profil ? Le [quiz](quiz-type-de-cheveux) te donne ta texture, ta porosité et ton type de cuir chevelu en 2 minutes."
+    },
+    {
+     "type": "attention",
+     "texte": "Des pellicules grasses, des rougeurs ou un cuir chevelu qui gratte longtemps peuvent être le signe d'une dermatite séborrhéique ([Ameli](https://www.ameli.fr/assure/sante/themes/dermatite-seborrheique)). Dans ce cas, un shampoing adapté et un avis médical valent mieux qu'un co-wash. J'en parle dans [cuir chevelu qui gratte](cuir-chevelu-qui-gratte).",
+     "titre": "Cuir chevelu qui gratte"
+    }
+   ]
+  },
+  {
+   "h2": "Comment faire un co-wash en 5 étapes",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Mouille longtemps** tes cheveux, une bonne minute : l'eau fait déjà une partie du travail.",
+      "**Dépose le produit sur le cuir chevelu**, par sections, en quantité généreuse.",
+      "**Masse du bout des doigts**, sans les ongles, 2 à 3 minutes. C'est le massage qui nettoie, pas la mousse.",
+      "**Fais glisser le reste sur les longueurs** et démêle aux doigts ou au peigne large.",
+      "**Rince très longtemps.** Un co-wash mal rincé laisse les racines lourdes. C'est l'erreur la plus fréquente."
+     ]
+    },
+    {
+     "type": "astuce",
+     "texte": "Si tu hésites, fais un essai sur un week-end : co-wash le samedi, et regarde tes racines le lundi. Si elles sont déjà lourdes, ton cuir chevelu préfère un shampoing doux."
+    }
+   ]
+  },
+  {
+   "h2": "Comment choisir son co-wash",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Un vrai co-wash n'est pas un après-shampoing ordinaire. Il contient un peu de tensioactifs doux, souvent des « glucosides » ou une « betaine », en plus des agents démêlants. Un après-shampoing classique peut dépanner, mais il nettoie encore moins."
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Cherche** un tensioactif doux dans les premiers ingrédients, et des agents démêlants (behentrimonium, cetearyl alcohol).",
+      "**Évite** les formules très riches en beurres et huiles si tes cheveux sont fins ou peu poreux.",
+      "**Sur un cuir chevelu sensible**, préfère une formule sans parfum ou avec peu d'allergènes déclarés."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Pour vérifier une étiquette en 30 secondes, scanne le flacon avec le [scanner de composition](composition-shampoing) : il te dit si la base lavante est douce et si la formule convient à ton cuir chevelu. Si tu préfères garder un shampoing, ma sélection de [shampoings pour cheveux bouclés](meilleur-shampoing-cheveux-boucles) et celle pour [cheveux crépus et frisés](shampoing-cheveux-crepus-frises) sont faites pour ça."
+    }
+   ]
+  },
+  {
+   "h2": "À quelle fréquence faire un co-wash ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Il n'existe pas de bonne fréquence universelle. Le rythme le plus courant chez les cheveux bouclés et frisés : un co-wash entre deux shampoings doux, et un shampoing clarifiant une fois par mois environ pour retirer ce qui s'accumule (gel, huiles, silicones)."
+    },
+    {
+     "type": "p",
+     "texte": "Une étude sur 1 500 personnes a montré que se laver souvent les cheveux n'abîmait pas le cuir chevelu, au contraire : moins de pellicules et de démangeaisons ([Punyani et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261/)). Le co-wash ne doit donc pas servir à espacer les lavages à tout prix."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Le co-wash remplace-t-il complètement le shampoing ?",
+   "r": "Pour certaines personnes aux cheveux crépus ou très secs, oui. Pour la plupart, il marche mieux en alternance avec un shampoing doux et un clarifiant de temps en temps."
+  },
+  {
+   "q": "Peut-on faire un co-wash avec n'importe quel après-shampoing ?",
+   "r": "En dépannage, oui, mais il nettoie très peu. Un produit vendu comme co-wash contient un peu de tensioactifs doux qui retirent mieux la sueur et les résidus."
+  },
+  {
+   "q": "Le co-wash convient-il aux cheveux ondulés ?",
+   "r": "Parfois, en alternance. Les cheveux ondulés sont souvent plus fins et s'alourdissent vite. Teste et regarde le volume aux racines le lendemain."
+  },
+  {
+   "q": "Le co-wash fait-il pousser les cheveux ?",
+   "r": "Non. Il peut limiter la casse en gardant les longueurs souples et faciles à démêler, ce qui aide à garder de la longueur. Mais il n'agit pas sur la pousse elle-même."
+  }
+ ],
+ "liens_internes": [
+  "methode-curly",
+  "meilleur-shampoing-cheveux-boucles",
+  "shampoing-cheveux-crepus-frises",
+  "cuir-chevelu-qui-gratte",
+  "ingredients-a-eviter-shampoing"
+ ],
+ "sources": [
+  {
+   "titre": "D'Souza P., Rathi S. K., Shampoo and conditioners: what a dermatologist should know?, Indian Journal of Dermatology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/"
+  },
+  {
+   "titre": "Khumalo N. P. et al., What is normal black African hair? A light and scanning electron-microscopic study, J Am Acad Dermatol, 2000",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11050586/"
+  },
+  {
+   "titre": "Punyani S. et al., The Impact of Shampoo Wash Frequency on Scalp and Hair Conditions, Skin Appendage Disorders, 2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261/"
+  },
+  {
+   "titre": "Gavazzoni Dias M. F., Hair cosmetics: an overview, International Journal of Trichology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  },
+  {
+   "titre": "Ameli, Pellicules et dermatite séborrhéique de l'adulte",
+   "url": "https://www.ameli.fr/assure/sante/themes/dermatite-seborrheique"
+  }
+ ],
+ "maj": "2026-12-11"
+}

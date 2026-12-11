@@ -151,6 +151,10 @@
      "type": "astuce",
      "titre": "Pour la nuit",
      "texte": "Une taie en satin ou un petit chignon lâche sur le haut de la tête (l'« ananas ») aide à garder tes vagues jusqu'au lendemain. Le matin, un peu d'eau en brume et un scrunch suffisent souvent."
+    },
+    {
+     "type": "p",
+     "texte": "Pour vérifier qu'un produit n'est pas trop lourd pour tes ondulations, scanne-le avec le [scanner de composition](composition-shampoing). Si tu veux tester la [méthode curly](methode-curly), garde des produits légers et un [plopping](plopping-cheveux) court."
     }
    ]
   }
@@ -195,5 +199,5 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/18078200/"
   }
  ],
- "maj": "2026-11-22"
+ "maj": "2026-12-11"
 }

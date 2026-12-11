@@ -1,0 +1,192 @@
+{
+ "slug": "masque-cheveux-boucles",
+ "gabarit": "article",
+ "rubrique": "soins",
+ "parent": "soins-cheveux",
+ "court": "Masque cheveux bouclés",
+ "kw": "masque cheveux bouclés",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": false,
+ "title": "Masque cheveux bouclés : lequel choisir selon tes boucles",
+ "description": "Masque pour cheveux bouclés : hydratant ou protéiné selon ta porosité, les ingrédients à lire sur l'étiquette, le temps de pose et 3 recettes maison simples.",
+ "h1": "Masque pour cheveux bouclés : comment choisir le bon",
+ "chapo": "Un bon masque change vraiment la tenue des boucles. Un mauvais choix les rend plates ou rêches. Tout se joue sur deux questions : de quoi tes boucles ont besoin, et comment lire l'étiquette.",
+ "en_bref": [
+  "Les cheveux bouclés sont souvent plus secs, car le sébum descend mal le long d'un cheveu courbé.",
+  "Il existe deux grandes familles de masques : hydratants (eau, humectants, agents démêlants) et protéinés (cheveux abîmés, colorés, poreux).",
+  "Des boucles molles et élastiques demandent des protéines, des boucles rêches et cassantes de l'hydratation.",
+  "Le masque se pose sur cheveux essorés, longueurs et pointes, 5 à 20 minutes, puis on rince.",
+  "Le scanner du carnet te dit en 30 secondes si un masque convient à ton profil."
+ ],
+ "sections": [
+  {
+   "h2": "De quoi ont besoin tes boucles ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Un cheveu bouclé perd son eau plus vite et ses écailles sont plus soulevées dans les courbes. Les revues de dermatologie décrivent les cheveux très bouclés comme plus fragiles face aux frottements et aux manipulations ([Gavazzoni Dias](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/)). Un masque ne change pas la structure du cheveu, mais il le rend plus souple, plus glissant et moins cassant jusqu'au prochain lavage."
+    },
+    {
+     "type": "p",
+     "texte": "Le test le plus simple : prends un cheveu tombé, mouille-le et étire-le doucement."
+    },
+    {
+     "type": "tableau",
+     "legende": "Hydratation ou protéines : le test d'élasticité",
+     "entetes": [
+      "Ce que tu observes",
+      "Ce dont tes boucles ont besoin",
+      "Le type de masque"
+     ],
+     "lignes": [
+      [
+       "Il s'étire beaucoup et ne revient pas, boucles molles",
+       "Des protéines",
+       "Masque avec kératine, protéines de blé, de riz ou de soie hydrolysées"
+      ],
+      [
+       "Il casse presque tout de suite, boucles rêches",
+       "De l'hydratation",
+       "Masque riche en humectants (glycérine) et agents démêlants, sans protéines"
+      ],
+      [
+       "Il s'étire un peu et revient",
+       "Un entretien",
+       "Alterne les deux, ou un masque équilibré"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Ta [porosité](porosite-cheveux) compte aussi : des boucles très poreuses aiment les masques riches et les protéines, des boucles peu poreuses saturent vite et préfèrent des textures légères. Le [quiz](quiz-type-de-cheveux) te donne ta porosité en même temps que ta texture."
+    }
+   ]
+  },
+  {
+   "h2": "Lire l'étiquette d'un masque pour boucles",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Dans les premiers ingrédients** : de l'eau, un alcool gras (cetearyl alcohol, cetyl alcohol, qui adoucissent, rien à voir avec l'alcool qui dessèche) et un agent démêlant (behentrimonium chloride, cetrimonium chloride).",
+      "**Les humectants** : glycérine, propanediol, aloe. Ils retiennent l'eau.",
+      "**Les huiles et beurres** : karité (butyrospermum parkii), coco, avocat. Bien pour les boucles épaisses et sèches, lourds pour les boucles fines.",
+      "**Les protéines** : « hydrolyzed » suivi d'un nom de protéine. Utiles par moments, pas à chaque lavage.",
+      "**Les silicones** : pratiques pour démêler. S'ils ne sont pas solubles, prévois un shampoing clarifiant de temps en temps."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Plutôt que de tout retenir, scanne le pot avec le [scanner de composition](composition-shampoing). Il range chaque ingrédient dans sa famille et donne un score pour ton profil. Pour comprendre les familles qui posent question, lis [les ingrédients à éviter dans un shampoing](ingredients-a-eviter-shampoing) et [silicone et cheveux](silicone-cheveux)."
+    }
+   ]
+  },
+  {
+   "h2": "Comment poser un masque sur cheveux bouclés",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Lave** avec un shampoing doux ou un [co-wash](co-wash-cheveux).",
+      "**Essore** à la main en pressant, pour que le masque ne soit pas dilué par l'eau.",
+      "**Applique par sections**, des pointes vers les mi-longueurs, pas sur le cuir chevelu.",
+      "**Démêle** aux doigts ou au peigne large, le masque fait glisser.",
+      "**Laisse poser** le temps indiqué, souvent 5 à 20 minutes. Une chaleur douce (bonnet) aide le produit à bien se répartir.",
+      "**Rince** à l'eau tiède, puis passe aux coiffants sur cheveux trempés."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "À quelle fréquence ? Une fois par semaine suffit à la plupart des boucles. Les boucles très sèches peuvent remplacer leur après-shampoing par le masque à chaque lavage. Le détail des différences entre masque, après-shampoing et soin sans rinçage est dans [masque cheveux](masque-cheveux)."
+    },
+    {
+     "type": "cta_quiz",
+     "titre": "Ta porosité en 2 minutes"
+    }
+   ]
+  },
+  {
+   "h2": "3 masques maison pour boucles",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Si tu préfères la cuisine au rayon, trois recettes marchent bien sur les boucles. Les dosages complets sont dans [mes 5 recettes de masque maison](masque-cheveux-maison)."
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Pour des boucles sèches** : demi avocat mixé et une cuillère à soupe d'huile végétale, 20 minutes.",
+      "**Pour des boucles légères** : deux cuillères à soupe de gel d'[aloe vera](aloe-vera-cheveux) et une cuillère à café d'huile, 15 minutes.",
+      "**En pré-shampoing** : une cuillère à soupe d'[huile de coco](huile-de-coco-cheveux) sur les longueurs, 30 minutes avant de laver."
+     ]
+    },
+    {
+     "type": "attention",
+     "texte": "Un masque maison se prépare juste avant l'usage et ne se garde pas : sans conservateur, il s'abîme vite. Lave-toi les mains et utilise des ustensiles propres ([Santé.fr](https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite)).",
+     "titre": "Hygiène"
+    }
+   ]
+  },
+  {
+   "h2": "Les erreurs qui rendent les boucles plates",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Trop de produit**, surtout un masque riche sur des boucles fines.",
+      "**Un masque protéiné à chaque lavage** : les boucles deviennent raides et cassantes.",
+      "**Un rinçage trop court** : les racines sont lourdes dès le lendemain.",
+      "**Le masque sur le cuir chevelu** : il peut le graisser et le faire gratter."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quel est le meilleur masque pour cheveux bouclés ?",
+   "r": "Il n'y en a pas un seul. Le bon masque dépend de ta porosité et de l'état de tes boucles : hydratant si elles sont rêches, protéiné si elles sont molles. Scanne celui que tu as déjà pour voir s'il te correspond."
+  },
+  {
+   "q": "Peut-on laisser un masque toute la nuit ?",
+   "r": "Ce n'est pas utile pour la plupart des masques : l'essentiel agit en quelques minutes. Un bain d'huile peut se garder plus longtemps, un masque riche toute la nuit risque surtout de graisser l'oreiller et le cuir chevelu."
+  },
+  {
+   "q": "Masque ou après-shampoing pour des boucles ?",
+   "r": "L'après-shampoing à chaque lavage pour démêler, le masque une fois par semaine pour plus de souplesse. Les boucles très sèches peuvent utiliser le masque à chaque fois."
+  },
+  {
+   "q": "Pourquoi mes boucles sont rêches après un masque ?",
+   "r": "Souvent un excès de protéines. Alterne avec un masque sans protéines, riche en humectants, et regarde si la souplesse revient."
+  }
+ ],
+ "liens_internes": [
+  "masque-cheveux",
+  "masque-cheveux-maison",
+  "porosite-cheveux",
+  "routine-cheveux-boucles",
+  "cheveux-boucles",
+  "co-wash-cheveux"
+ ],
+ "sources": [
+  {
+   "titre": "Gavazzoni Dias M. F., Hair cosmetics: an overview, International Journal of Trichology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  },
+  {
+   "titre": "D'Souza P., Rathi S. K., Shampoo and conditioners: what a dermatologist should know?, Indian Journal of Dermatology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/"
+  },
+  {
+   "titre": "Rele A. S., Mohile R. B., Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage, J Cosmet Sci, 2003",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12715094/"
+  },
+  {
+   "titre": "Santé.fr, 6 conseils pour faire vos produits « maison » en toute sécurité, 2025",
+   "url": "https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite"
+  }
+ ],
+ "maj": "2026-12-11"
+}

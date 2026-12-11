@@ -273,7 +273,8 @@ def img(nom, alt, sizes="(min-width:900px) 340px, 92vw", lazy=True, cls=""):
 
 
 PAGE_SLUG = ""
-PHOTO_REUSE = {"masque-cheveux": "routine", "meilleur-shampoing-sans-sulfate": "routine", "shampoing-apres-lissage-bresilien": "routine"}
+PHOTO_REUSE = {"masque-cheveux": "routine", "meilleur-shampoing-sans-sulfate": "routine", "shampoing-apres-lissage-bresilien": "routine",
+               "methode-curly": "type-boucles", "definir-ses-boucles": "type-frises"}  # 11/12/2026 : photos IA déjà en ligne, alt dans photo_alt
 
 
 def photo_page(alt, legende=""):

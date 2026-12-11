@@ -184,6 +184,10 @@
     {
      "type": "p",
      "texte": "Pour aller plus loin, choisis ton shampoing dans ma sélection de [shampoings sans sulfate par type de cheveux](meilleur-shampoing-sans-sulfate), et adapte ta routine avec la [routine cheveux bouclés](routine-cheveux-boucles) ou la [routine cheveux crépus](routine-cheveux-crepus)."
+    },
+    {
+     "type": "p",
+     "texte": "Le [scanner de composition](composition-shampoing) tient compte de ta porosité si tu as fait le quiz. Pour les boucles, elle guide aussi le choix du [masque pour cheveux bouclés](masque-cheveux-boucles)."
     }
    ]
   }
@@ -228,5 +232,5 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3229938/"
   }
  ],
- "maj": "2026-11-22"
+ "maj": "2026-12-11"
 }

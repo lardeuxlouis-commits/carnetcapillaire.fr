@@ -9,8 +9,8 @@
  "argent": true,
  "affilie": true,
  "dermato": true,
- "title": "Quel shampoing choisir selon ton type de cheveux",
- "description": "Il n'existe pas de meilleur shampoing pour tout le monde. Choisis selon ton cuir chevelu puis tes longueurs, avec mon tableau et des idées par profil.",
+ "title": "Quel shampoing choisir ? Test gratuit et tableau par profil",
+ "description": "Quel shampoing choisir : fais le test gratuit en 6 questions, puis lis le tableau cuir chevelu et longueurs. Aucune marque ne paie pour y figurer.",
  "h1": "Meilleur shampoing : comment choisir celui qui convient à tes cheveux",
  "chapo": "On cherche toutes « le meilleur shampoing », et la vraie réponse est un peu frustrante : il n'y en a pas un seul. Celui qui fait des miracles chez ta copine peut te laisser le cuir chevelu gras en une journée, ou les longueurs comme de la paille. La bonne nouvelle, c'est que la méthode pour choisir est simple. Le shampoing sert d'abord à laver ton cuir chevelu, donc on part de lui. Ensuite seulement, on regarde tes longueurs.",
  "photo_alt": "Plusieurs flacons de shampoing alignés au bord de la baignoire, de formules différentes",
@@ -108,6 +108,10 @@
     {
      "type": "p",
      "texte": "Tu peux tout à fait cocher deux lignes. Un cuir chevelu gras avec des pointes sèches, c'est même très courant. Dans ce cas, le shampoing suit le cuir chevelu, et le soin s'occupe des longueurs."
+    },
+    {
+     "type": "p",
+     "texte": "Boucles très serrées ? Le guide des [cheveux frisés](cheveux-frises) explique quel lavage leur convient, y compris le [co-wash](co-wash-cheveux)."
     }
    ]
   },
@@ -130,6 +134,10 @@
     {
      "type": "p",
      "texte": "Les mentions comme « réparateur » ou « nutrition intense » sont des allégations marketing. Un règlement européen de 2013 les oblige à être vraies et prouvées, mais elles restent vagues. Pour tout le détail des tensioactifs doux, lis ma page [shampoing sans sulfate](meilleur-shampoing-sans-sulfate)."
+    },
+    {
+     "type": "p",
+     "texte": "Le plus rapide : scanne le code-barres de ton shampoing avec le [scanner de composition](composition-shampoing), il fait cette lecture pour toi. Les familles à surveiller selon ton profil sont dans [les ingrédients à éviter dans un shampoing](ingredients-a-eviter-shampoing)."
     }
    ]
   },
@@ -531,7 +539,8 @@
   "meilleur-shampoing-cheveux-boucles",
   "cuir-chevelu-qui-gratte",
   "quiz-type-de-cheveux",
-  "tests-cheveux"
+  "tests-cheveux",
+  "ingredients-a-eviter-shampoing"
  ],
  "sources": [
   {
@@ -551,6 +560,6 @@
    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32013R0655"
   }
  ],
- "maj": "2026-11-22",
+ "maj": "2026-12-11",
  "simulateur": "shampoing"
 }

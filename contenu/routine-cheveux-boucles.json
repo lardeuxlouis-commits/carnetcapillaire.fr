@@ -250,6 +250,10 @@
     {
      "type": "p",
      "texte": "Tu veux savoir quels produits choisir pour tes boucles, sans tout tester toi-même ? C'est le but du [guide PDF des meilleurs produits pour ton type de cheveux](guide-produits-cheveux-pdf)."
+    },
+    {
+     "type": "p",
+     "texte": "Je détaille ses règles et ses limites dans [la méthode curly](methode-curly), avec les gestes qui vont avec : [le plopping](plopping-cheveux) et [les techniques pour définir ses boucles](definir-ses-boucles)."
     }
    ]
   }
@@ -283,7 +287,9 @@
   "porosite-cheveux",
   "masque-cheveux-maison",
   "quiz-type-de-cheveux",
-  "guide-produits-cheveux-pdf"
+  "guide-produits-cheveux-pdf",
+  "methode-curly",
+  "plopping-cheveux"
  ],
  "sources": [
   {
@@ -299,5 +305,5 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/18078200/"
   }
  ],
- "maj": "2026-11-22"
+ "maj": "2026-12-11"
 }

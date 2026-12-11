@@ -1,0 +1,194 @@
+{
+ "slug": "silicone-cheveux",
+ "gabarit": "article",
+ "rubrique": "soins",
+ "parent": "soins-cheveux",
+ "court": "Silicone et cheveux",
+ "kw": "silicone cheveux (shampoing sans silicone)",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": false,
+ "title": "Silicone cheveux : bon ou mauvais ? Ce qu'il fait vraiment",
+ "description": "Les silicones dans les cheveux : à quoi ils servent, solubles ou non, comment les repérer dans la liste INCI, et quand un shampoing sans silicone vaut le coup.",
+ "h1": "Silicone et cheveux : ami ou ennemi de tes longueurs ?",
+ "chapo": "Le silicone a mauvaise réputation sur les réseaux. Pourtant, c'est l'ingrédient démêlant le plus utilisé, et il a de vraies qualités. Le seul souci réel, c'est l'accumulation. Voici comment t'y retrouver.",
+ "en_bref": [
+  "Les silicones forment un film lisse sur le cheveu : glisse, brillance, moins de frottements.",
+  "Une revue de dermatologie les décrit comme les agents démêlants les plus utilisés.",
+  "Les silicones solubles (avec « peg » dans le nom) partent à l'eau. Les non solubles peuvent s'accumuler.",
+  "Sur des cheveux fins, l'accumulation alourdit. Sur des cheveux épais ou abîmés, le silicone aide.",
+  "Un shampoing clarifiant de temps en temps suffit à repartir de zéro."
+ ],
+ "sections": [
+  {
+   "h2": "À quoi servent les silicones dans les cheveux",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les silicones sont fabriqués à partir de silice. Dans un après-shampoing ou un masque, ils se déposent sur la fibre et forment un film fin. Une revue de dermatologie les décrit comme l'agent démêlant le plus actif et le plus utilisé, et précise que chaque silicone se dépose et part au lavage de façon différente ([Gavazzoni Dias](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/))."
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Le démêlage** : le cheveu glisse, il s'accroche moins.",
+      "**Moins de frottements** : moins de casse au peigne et à la brosse.",
+      "**La brillance** : la surface lissée reflète mieux la lumière.",
+      "**Moins d'électricité statique** et de frisottis secs."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les shampoings « 2 en 1 » reposent d'ailleurs sur un silicone, la dimethicone, mélangé à la base lavante ([D'Souza et Rathi](https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/))."
+    }
+   ]
+  },
+  {
+   "h2": "Solubles ou non : la vraie différence",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "Les familles de silicones et leur comportement",
+     "entetes": [
+      "Type",
+      "Exemples dans la liste INCI",
+      "Ce qu'il fait"
+     ],
+     "lignes": [
+      [
+       "Silicones solubles dans l'eau",
+       "peg-12 dimethicone, peg-8 dimethicone, peg/ppg-18/18 dimethicone",
+       "Glisse légère, partent au rinçage, s'accumulent peu"
+      ],
+      [
+       "Silicones non solubles",
+       "dimethicone, dimethiconol, amodimethicone",
+       "Film plus durable, très bon démêlage, peuvent s'accumuler avec des lavages doux"
+      ],
+      [
+       "Silicones volatils",
+       "cyclopentasiloxane, cyclotetrasiloxane",
+       "S'évaporent après avoir aidé à étaler la formule. Limités à 0,1 % dans les produits rincés depuis 2020"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La règle pour les repérer : un nom qui finit en **-cone**, **-conol** ou **-siloxane** est un silicone. Si « peg » ou « ppg » apparaît dans le nom, il est en général soluble. La limite sur les silicones volatils vient du [règlement UE 2018/35](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R0035), pour des raisons environnementales et pas pour tes cheveux."
+    }
+   ]
+  },
+  {
+   "h2": "Quand le silicone pose problème",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Un silicone non soluble ne part pas entièrement avec un shampoing doux. Au fil des lavages, la couche peut s'épaissir. Les signes :"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "des cheveux lourds et plats, surtout aux racines ;",
+      "des boucles qui ne tiennent plus leur forme ;",
+      "des soins qui « ne rentrent plus », le cheveu reste sec dessous ;",
+      "un toucher cireux, même juste après le lavage."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les cheveux fins et les boucles lavées uniquement en douceur ou au [co-wash](co-wash-cheveux) y sont les plus sensibles. C'est pour ça que la [méthode curly](methode-curly) écarte les silicones non solubles."
+    },
+    {
+     "type": "astuce",
+     "texte": "Pas besoin de tout jeter. Un shampoing clarifiant ou un shampoing classique une fois par mois retire la couche accumulée. Tu peux garder ton masque préféré avec silicone."
+    }
+   ]
+  },
+  {
+   "h2": "Shampoing sans silicone : pour qui ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "Avec ou sans silicone, selon tes cheveux",
+     "entetes": [
+      "Tes cheveux",
+      "Ce que je te conseille"
+     ],
+     "lignes": [
+      [
+       "Fins, raides ou ondulés",
+       "Plutôt sans silicone non soluble, ou un clarifiant régulier"
+      ],
+      [
+       "Bouclés, frisés lavés en douceur",
+       "Silicones solubles, ou non solubles avec un clarifiant par mois"
+      ],
+      [
+       "Épais, très secs, crépus",
+       "Les silicones aident au démêlage, garde-les si tes cheveux vont bien"
+      ],
+      [
+       "Lissés, colorés, abîmés",
+       "Les silicones protègent du frottement et de la chaleur, utiles"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La plupart des shampoings contiennent peu ou pas de silicone : on les trouve surtout dans les après-shampoings, masques et soins sans rinçage. Pour savoir ce que contient ton flacon, le [scanner de composition](composition-shampoing) les repère et fait la différence entre solubles et non solubles."
+    },
+    {
+     "type": "cta_quiz"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Les silicones étouffent-ils les cheveux ?",
+   "r": "Non. Le cheveu n'est pas un tissu vivant qui respire. Le film de silicone peut seulement gêner l'arrivée d'autres soins s'il s'accumule beaucoup."
+  },
+  {
+   "q": "Comment enlever les silicones de ses cheveux ?",
+   "r": "Avec un shampoing qui contient un tensioactif assez fort, comme un shampoing clarifiant. Un lavage suffit en général, deux si la couche est ancienne."
+  },
+  {
+   "q": "La dimethicone est-elle mauvaise ?",
+   "r": "Non. C'est le silicone le plus utilisé, autorisé et efficace pour démêler. Elle ne part pas entièrement à l'eau : si tes cheveux sont fins, alterne avec un clarifiant."
+  },
+  {
+   "q": "Le silicone fait-il tomber les cheveux ?",
+   "r": "Rien ne le montre. Le silicone se dépose sur la tige du cheveu, pas sur la racine. Une chute importante mérite un avis médical."
+  }
+ ],
+ "liens_internes": [
+  "ingredients-a-eviter-shampoing",
+  "meilleur-shampoing-sans-sulfate",
+  "methode-curly",
+  "cheveux-fins",
+  "masque-cheveux"
+ ],
+ "sources": [
+  {
+   "titre": "Gavazzoni Dias M. F., Hair cosmetics: an overview, International Journal of Trichology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  },
+  {
+   "titre": "D'Souza P., Rathi S. K., Shampoo and conditioners: what a dermatologist should know?, Indian Journal of Dermatology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/"
+  },
+  {
+   "titre": "Règlement (UE) 2018/35 : D4 et D5 dans les produits rincés",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R0035"
+  },
+  {
+   "titre": "CosIng, base de données de la Commission européenne sur les ingrédients cosmétiques",
+   "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"
+  },
+  {
+   "titre": "Règlement (CE) n° 1223/2009 relatif aux produits cosmétiques (texte consolidé)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02009R1223-20240424"
+  }
+ ],
+ "maj": "2026-12-11"
+}

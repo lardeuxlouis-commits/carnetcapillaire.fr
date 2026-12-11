@@ -8,8 +8,8 @@
  "argent": false,
  "affilie": false,
  "dermato": false,
- "title": "Masque cheveux maison : 5 recettes simples et sûres",
- "description": "5 recettes de masque cheveux maison pour boucles et cheveux secs : avocat, aloe vera, huile de coco, yaourt et miel, gel de lin. Dosages, pose et précautions.",
+ "title": "Masque cheveux naturel fait maison : 5 recettes simples",
+ "description": "5 masques cheveux naturels faits maison : avocat, aloe vera, huile de coco, yaourt et miel, gel de lin. Les dosages, le temps de pose et les règles d'hygiène.",
  "h1": "Masque cheveux maison : mes 5 recettes simples et sûres",
  "chapo": "Un masque maison, c'est économique, rapide et souvent très agréable. Mais ce n'est pas magique, et une recette mal choisie peut aussi rendre tes cheveux rêches. Voici mes cinq recettes de base, avec les bons dosages et les précautions d'hygiène.",
  "photo_alt": "Bol de masque à l'avocat préparé par une femme sur le plan de travail, avec une cuillère et un bonnet de douche",
@@ -130,6 +130,10 @@
     {
      "type": "p",
      "texte": "Pour savoir où tu te situes, lis mon guide de la [porosité des cheveux](porosite-cheveux)."
+    },
+    {
+     "type": "p",
+     "texte": "Pour les cheveux bouclés, j'explique comment choisir entre hydratation et protéines dans [masque pour cheveux bouclés](masque-cheveux-boucles). Les [cheveux frisés](cheveux-frises), souvent très secs, aiment surtout l'avocat et le bain d'[huile de coco](huile-de-coco-cheveux). Deux ingrédients ont aussi leur page complète : l'[aloe vera](aloe-vera-cheveux) et le [gel de lin](gel-de-lin-cheveux)."
     }
    ]
   },
@@ -223,7 +227,11 @@
   "routine-cheveux-boucles",
   "routine-cheveux-crepus",
   "huile-de-ricin-cheveux",
-  "quiz-type-de-cheveux"
+  "quiz-type-de-cheveux",
+  "masque-cheveux-boucles",
+  "gel-de-lin-cheveux",
+  "aloe-vera-cheveux",
+  "huile-de-coco-cheveux"
  ],
  "sources": [
   {
@@ -235,6 +243,6 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
   }
  ],
- "maj": "2026-11-22",
+ "maj": "2026-12-11",
  "parent": "soins-cheveux"
 }

@@ -9,8 +9,8 @@
  "argent": true,
  "affilie": true,
  "dermato": false,
- "title": "Masque cheveux : bien le choisir et bien l'appliquer",
- "description": "Masque, après-shampoing ou soin sans rinçage : les différences, comment choisir selon tes cheveux et leur porosité, le bon geste et 5 masques réels.",
+ "title": "Masque pour cheveux : lequel choisir, comment l'appliquer",
+ "description": "Masque pour les cheveux : hydratant, nourrissant ou protéiné selon ta porosité, le temps de pose, la bonne fréquence et 5 masques pour commencer.",
  "h1": "Masque cheveux : lequel choisir et comment l'appliquer",
  "chapo": "Un masque peut vraiment changer le toucher de tes cheveux, à condition de prendre le bon et de bien l'appliquer. Entre après-shampoing, masque, soin sans rinçage, masque hydratant, nourrissant ou protéiné, on s'y perd vite. Je te fais le tri, simplement, pour que tu saches quoi acheter et quoi en faire.",
  "photo_alt": "Pot de masque capillaire ouvert à côté d'une serviette en microfibre et d'un peigne à dents larges",
@@ -125,6 +125,10 @@
     {
      "type": "p",
      "texte": "Pour savoir où tu te situes, les tests sont expliqués sur ma page [porosité des cheveux](porosite-cheveux). Et si tu ne connais pas encore ta texture, le [quiz](quiz-type-de-cheveux) te donne un point de départ."
+    },
+    {
+     "type": "p",
+     "texte": "Pour les boucles, le test d'élasticité qui aide à choisir est détaillé dans [masque pour cheveux bouclés](masque-cheveux-boucles). Avant d'acheter, scanne le pot avec le [scanner de composition](composition-shampoing) pour voir s'il va à ton profil."
     }
    ]
   },
@@ -335,6 +339,10 @@
     {
      "type": "cta_quiz",
      "titre": "Trouve le soin qui va avec ta texture"
+    },
+    {
+     "type": "p",
+     "texte": "Deux ingrédients reviennent dans beaucoup de recettes, et j'ai vérifié ce qu'on sait d'eux : l'[huile de coco](huile-de-coco-cheveux) et l'[aloe vera](aloe-vera-cheveux)."
     }
    ]
   }
@@ -369,7 +377,9 @@
   "porosite-cheveux",
   "cheveux-boucles",
   "meilleur-shampoing",
-  "quiz-type-de-cheveux"
+  "quiz-type-de-cheveux",
+  "masque-cheveux-boucles",
+  "huile-de-coco-cheveux"
  ],
  "sources": [
   {
@@ -385,5 +395,5 @@
    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32013R0655"
   }
  ],
- "maj": "2026-11-22"
+ "maj": "2026-12-11"
 }

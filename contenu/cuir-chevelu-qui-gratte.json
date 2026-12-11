@@ -159,6 +159,10 @@
      "type": "photo",
      "alt": "Mains qui séparent ses cheveux par sections sous la douche pour rincer le cuir chevelu",
      "legende": "Je rince section par section : c'est long, mais mon cuir chevelu me dit merci."
+    },
+    {
+     "type": "p",
+     "texte": "Un nouveau produit peut aussi irriter : les parfums, les allergènes déclarés et certains conservateurs sont expliqués dans [les ingrédients à éviter dans un shampoing](ingredients-a-eviter-shampoing), et le [scanner de composition](composition-shampoing) les repère sur ton flacon."
     }
    ]
   },
@@ -283,6 +287,6 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
   }
  ],
- "maj": "2026-11-22",
+ "maj": "2026-12-11",
  "simulateur": "cuir"
 }

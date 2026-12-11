@@ -202,6 +202,10 @@
     {
      "type": "cta_quiz",
      "titre": "Trouve ta texture pour choisir le bon soin"
+    },
+    {
+     "type": "p",
+     "texte": "Scanne ton shampoing actuel avec le [scanner de composition](composition-shampoing) : il repère les sulfates et les alcools qui assèchent. Si tes cheveux secs sont aussi [frisés](cheveux-frises) ou bouclés, le bain d'[huile de coco](huile-de-coco-cheveux) avant le shampoing est un des rares gestes étudiés."
     }
    ]
   },
@@ -392,5 +396,5 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6028999/"
   }
  ],
- "maj": "2026-11-22"
+ "maj": "2026-12-11"
 }

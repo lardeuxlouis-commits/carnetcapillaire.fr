@@ -1,6 +1,10 @@
 {
 "/": [
-"ef587240d69ed1d7df2b11aa4afff562",
+"0f342c8192a6b14585dacc4a3c835c98",
+"2026-12-11"
+],
+"/aloe-vera-cheveux/": [
+"e3267d3fe6d9bd596061decd7d1724df",
 "2026-11-22"
 ],
 "/cheveux-abimes/": [
@@ -12,8 +16,8 @@
 "2026-11-22"
 ],
 "/cheveux-boucles/": [
-"a26f1de488483af307bcf67b3a0b1822",
-"2026-11-22"
+"9019df62ec6bfc75a7987a7108b2e058",
+"2026-12-11"
 ],
 "/cheveux-crepus/": [
 "029205817b5991a1d7b77f53d4de8a83",
@@ -24,24 +28,24 @@
 "2026-11-22"
 ],
 "/cheveux-frises/": [
-"8420b7236a985a9ff10f130596c63f8d",
-"2026-11-22"
+"6e63e60c510ec815d7bb2707c927a45a",
+"2026-12-11"
 ],
 "/cheveux-gras/": [
 "82467e763dfa9efe7d156283a7e6e205",
 "2026-11-22"
 ],
 "/cheveux-ondules/": [
-"0ea4eb292b16de4cb798a22a8f6a5d28",
-"2026-11-22"
+"4fea3b51ef60de2af97fdfe7049f9678",
+"2026-12-11"
 ],
 "/cheveux-raides/": [
 "9d7fb54f1ea5ace764329e77cad45c7d",
 "2026-11-22"
 ],
 "/cheveux-secs/": [
-"a83e21c3b6f8d7b42c9a56bba38dd864",
-"2026-11-22"
+"7c51cb9c6af67d43d65b379c55b23f71",
+"2026-12-11"
 ],
 "/chute-de-cheveux-femme/": [
 "bbb029029d26595851d033cc6f519d4c",
@@ -51,57 +55,89 @@
 "0e0630cdf6f37ed8083274dfb232c2b7",
 "2026-12-11"
 ],
-"/composition-shampoing/": [
-"eb84217e291fc0472f6f5071b2429144",
+"/co-wash-cheveux/": [
+"431c596f0eec46ab239e635095dfd1d6",
 "2026-11-22"
+],
+"/composition-shampoing/": [
+"96c8d687cf1e4c605df1d3ae1a75f6b8",
+"2026-12-11"
 ],
 "/contact/": [
 "e015b7ac92a4e8826a79d0630039b619",
 "2026-11-22"
 ],
 "/cuir-chevelu-qui-gratte/": [
-"44e06fa370927136d74a194f0ac72b51",
+"65e6fa63349e5cd107a910a7b26a64c7",
+"2026-12-11"
+],
+"/definir-ses-boucles/": [
+"d6aeae6e22dc1ec7282a8e646c52e2a1",
+"2026-11-22"
+],
+"/gel-de-lin-cheveux/": [
+"868b66306707c8c8a971626cc0dcd934",
 "2026-11-22"
 ],
 "/guide-produits-cheveux-pdf/": [
 "8b3a63c6b542ef1c5c5d3858fa568c00",
 "2026-11-22"
 ],
+"/huile-de-coco-cheveux/": [
+"720bb695cf8cd4d256e17fd8e4231af4",
+"2026-11-22"
+],
 "/huile-de-ricin-cheveux/": [
-"4344f33564ffb59f3dc6277b51cce6df",
+"a80d2c92fd059f745cab4c7f08325163",
+"2026-12-11"
+],
+"/ingredients-a-eviter-shampoing/": [
+"9bf0fdf01bc91e56a2a2f9f501f777f4",
+"2026-11-22"
+],
+"/masque-cheveux-boucles/": [
+"3fde683f1e23a6d5f6ac0a1b82d96b42",
 "2026-11-22"
 ],
 "/masque-cheveux-maison/": [
-"a5457815325e9333b94fea3d7291151b",
-"2026-11-22"
+"862627ac3ec223be338f05aadd25f5db",
+"2026-12-11"
 ],
 "/masque-cheveux/": [
-"321549272e3deabdff5565d2751786bd",
-"2026-11-22"
+"6ce091bb445e3bceef201a43e454326a",
+"2026-12-11"
 ],
 "/meilleur-shampoing-cheveux-boucles/": [
-"e685c491fd4fd0bdd904cc8e990ee7b6",
-"2026-11-22"
+"f4b430b3830ab895cacfd9bbb56c0327",
+"2026-12-11"
 ],
 "/meilleur-shampoing-sans-sulfate/": [
-"a1059ce3dde001ff75888f504c095f97",
-"2026-11-22"
+"c943fbe0a05b210e51b4994e23530be1",
+"2026-12-11"
 ],
 "/meilleur-shampoing/": [
-"5818795507fea6db18ad08469f0ea604",
-"2026-11-22"
+"6408eea8e11f3a6cc293c81585f6503b",
+"2026-12-11"
 ],
 "/mentions-legales/": [
 "751bf21c25fbafca5da9f58134255051",
 "2026-11-22"
 ],
+"/methode-curly/": [
+"73399d1d4e86c5d9dfc739f31c4fdaf3",
+"2026-12-11"
+],
 "/methode-score/": [
 "0509a2cff6ed33f844d43a6de5c8ec74",
 "2026-11-22"
 ],
-"/porosite-cheveux/": [
-"95f42f50f62ae488b3e978928f1bf6fb",
+"/plopping-cheveux/": [
+"359bb4f93b70c559ce12575054adedf6",
 "2026-11-22"
+],
+"/porosite-cheveux/": [
+"c5f4c6c84356843c3bfe8417dbde30c7",
+"2026-12-11"
 ],
 "/problemes-cheveux/": [
 "5e4d90b76ba05bb66940dcb790939ebb",
@@ -112,8 +148,8 @@
 "2026-11-22"
 ],
 "/routine-cheveux-boucles/": [
-"1df90581a2d515a654bef8494ff7eb50",
-"2026-11-22"
+"04b22eecc9dacf83942d211114a09a71",
+"2026-12-11"
 ],
 "/routine-cheveux-crepus/": [
 "8a4150c43392af021b03dd377cdd71e4",
@@ -124,12 +160,16 @@
 "2026-11-22"
 ],
 "/shampoing-cheveux-crepus-frises/": [
-"a52a9ac982942d420acc48c549aeda7e",
+"acfe0bb6857a344d2d8cac82e96bc9a1",
+"2026-12-11"
+],
+"/silicone-cheveux/": [
+"76d49b66a3ebf745eaec94e1c46ef9d0",
 "2026-11-22"
 ],
 "/soins-cheveux/": [
-"7e2b9d9d6d861b11a9d6126475c8919d",
-"2026-11-22"
+"f9779ba84f01fb40ad46c46034b7f44e",
+"2026-12-11"
 ],
 "/tests-cheveux/": [
 "4e98716f968801ed0e217b7337afa139",

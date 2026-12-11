@@ -1,0 +1,178 @@
+{
+ "slug": "aloe-vera-cheveux",
+ "gabarit": "article",
+ "rubrique": "soins",
+ "parent": "soins-cheveux",
+ "court": "Aloe vera cheveux",
+ "kw": "aloe vera cheveux",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": true,
+ "title": "Aloe vera cheveux : bienfaits réels et bonne utilisation",
+ "description": "Le gel d'aloe vera sur les cheveux : ce qu'il apporte vraiment, comment l'utiliser en masque ou en coiffant, quel gel choisir et les précautions à prendre.",
+ "h1": "Aloe vera sur les cheveux : ce qu'il fait, et comment l'utiliser",
+ "chapo": "Le gel d'aloe vera est léger, hydratant et pratique pour les boucles. On lui prête aussi des pouvoirs sur la pousse ou la chute, qui ne sont pas démontrés. Voici comment en tirer le meilleur, sans fausse promesse.",
+ "en_bref": [
+  "Le gel d'aloe vera est composé à 99 % d'eau, avec des sucres qui retiennent l'eau.",
+  "Sur les cheveux, il hydrate légèrement et aide à définir les boucles souples.",
+  "Aucune étude solide ne montre qu'il fait pousser les cheveux ou arrête une chute.",
+  "Le latex jaune de la feuille contient de l'aloïne, responsable de la plupart des réactions allergiques : préfère un gel du commerce.",
+  "Teste-le d'abord sur une petite zone, surtout si ton cuir chevelu est sensible."
+ ],
+ "sections": [
+  {
+   "h2": "Ce que contient le gel d'aloe vera",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "La feuille d'aloe vera a trois parties. Une revue de dermatologie les décrit ainsi : un gel transparent au centre, fait à 99 % d'eau, de sucres (glucomannanes), d'acides aminés, de lipides et de vitamines ; une couche de latex jaune et amer qui contient des anthraquinones comme l'aloïne ; et l'écorce ([Surjushe et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC2763764/))."
+    },
+    {
+     "type": "p",
+     "texte": "Pour les cheveux, c'est le gel qui nous intéresse. Ses sucres attirent et retiennent l'eau, un peu comme la glycérine. Il apporte donc une hydratation légère, sans alourdir."
+    }
+   ]
+  },
+  {
+   "h2": "Ce qu'il peut faire, et ce qu'il ne fait pas",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "Aloe vera et cheveux : le tri",
+     "entetes": [
+      "On lit souvent",
+      "Ce qu'on en sait"
+     ],
+     "lignes": [
+      [
+       "Il hydrate les cheveux",
+       "Oui, de façon légère : c'est un humectant, utile sur cheveux secs et boucles"
+      ],
+      [
+       "Il définit les boucles",
+       "Oui, il donne une petite tenue aux boucles souples, surtout mélangé à un gel"
+      ],
+      [
+       "Il apaise le cuir chevelu",
+       "Il est utilisé sur la peau pour ça, mais il n'existe pas d'étude solide sur le cuir chevelu irrité"
+      ],
+      [
+       "Il fait pousser les cheveux",
+       "Pas démontré"
+      ],
+      [
+       "Il arrête la chute ou les pellicules",
+       "Pas démontré. Une chute ou des pellicules qui durent relèvent d'un avis médical"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Comment utiliser l'aloe vera sur les cheveux",
+   "blocs": [
+    {
+     "type": "h3",
+     "texte": "En masque léger"
+    },
+    {
+     "type": "p",
+     "texte": "Mélange deux cuillères à soupe de gel d'aloe vera et une cuillère à café d'huile légère. Pose 15 à 20 minutes sur les longueurs après le shampoing, puis rince. C'est une de [mes 5 recettes de masque maison](masque-cheveux-maison), idéale pour les [cheveux ondulés](cheveux-ondules) ou peu poreux qui saturent vite."
+    },
+    {
+     "type": "h3",
+     "texte": "En coiffant pour les boucles"
+    },
+    {
+     "type": "p",
+     "texte": "Sur cheveux trempés, applique une noisette de gel d'aloe seul ou mélangé à ton gel habituel, puis froisse les mèches. Il donne une tenue souple. Les techniques d'application sont dans [comment définir ses boucles](definir-ses-boucles)."
+    },
+    {
+     "type": "h3",
+     "texte": "En rafraîchissant entre deux lavages"
+    },
+    {
+     "type": "p",
+     "texte": "Une cuillère à café de gel dans un vaporisateur d'eau, à agiter avant usage. Pulvérise sur les boucles qui ont perdu leur forme. Le mélange se garde quelques jours au frigo, pas plus."
+    },
+    {
+     "type": "cta_quiz",
+     "titre": "Tes cheveux ont-ils besoin d'hydratation ?"
+    }
+   ]
+  },
+  {
+   "h2": "Feuille fraîche ou gel du commerce ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Je te conseille un gel du commerce, pour deux raisons. Le gel extrait d'une feuille fraîche peut contenir du latex jaune, et la revue citée plus haut rappelle que les réactions allergiques sont surtout dues à l'aloïne et aux autres anthraquinones du latex. Et un gel maison sans conservateur s'abîme en quelques jours."
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Regarde la liste** : « aloe barbadensis leaf juice » ou « aloe barbadensis leaf extract » dans les premiers ingrédients.",
+      "**Peu d'ingrédients** et un conservateur : c'est ce qui le garde sain.",
+      "**Sans parfum** si ton cuir chevelu est sensible.",
+      "**Un alcool volatil en tête de liste** peut dessécher : à éviter sur des boucles sèches."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le [scanner de composition](composition-shampoing) lit tout ça à ta place : scanne le pot ou photographie l'étiquette."
+    }
+   ]
+  },
+  {
+   "h2": "Les précautions",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Teste sur une petite zone** du cuir chevelu ou du pli du coude, et attends 24 à 48 heures. La revue de dermatologie citée signale des rougeurs, brûlures ou picotements possibles chez les personnes sensibles.",
+      "**N'utilise que la partie transparente** si tu prends une feuille fraîche, et laisse couler le liquide jaune avant.",
+      "**Un mélange maison se prépare juste avant l'usage**, avec des mains et des ustensiles propres ([Santé.fr](https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite)).",
+      "**Arrête au moindre inconfort.**"
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "L'aloe vera fait-il pousser les cheveux ?",
+   "r": "Non, ce n'est pas démontré. Il hydrate légèrement la fibre et peut limiter la casse sur des cheveux secs, mais il n'agit pas sur la pousse."
+  },
+  {
+   "q": "Peut-on laisser l'aloe vera sur les cheveux sans rincer ?",
+   "r": "Oui, en petite quantité, comme coiffant ou en rafraîchissant. En grosse quantité, il peut laisser un film un peu cartonné en séchant."
+  },
+  {
+   "q": "L'aloe vera convient-il aux cheveux gras ?",
+   "r": "Oui, c'est un des soins les plus légers. Garde-le sur les longueurs et évite d'en mettre beaucoup en racine."
+  },
+  {
+   "q": "Peut-on mélanger aloe vera et huile de coco ?",
+   "r": "Oui, c'est un mélange classique : l'aloe hydrate, l'huile garde la souplesse. Prépare-le juste avant de l'utiliser."
+  }
+ ],
+ "liens_internes": [
+  "masque-cheveux-maison",
+  "definir-ses-boucles",
+  "gel-de-lin-cheveux",
+  "huile-de-coco-cheveux",
+  "cheveux-ondules"
+ ],
+ "sources": [
+  {
+   "titre": "Surjushe A., Vasani R., Saple D. G., Aloe vera: a short review, Indian Journal of Dermatology, 2008",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC2763764/"
+  },
+  {
+   "titre": "Santé.fr, 6 conseils pour faire vos produits « maison » en toute sécurité, 2025",
+   "url": "https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite"
+  }
+ ],
+ "maj": "2026-12-11"
+}

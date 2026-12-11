@@ -193,6 +193,10 @@
     {
      "type": "p",
      "texte": "Choisis une huile de coco vierge, pressée à froid, avec un seul ingrédient sur la liste. Elle se combine très bien avec un peu d'huile de ricin pour gainer les pointes, et elle est aussi dans une de mes recettes de [masque cheveux maison](masque-cheveux-maison)."
+    },
+    {
+     "type": "p",
+     "texte": "Tout ce que disent les études sur elle est rassemblé dans ma page [huile de coco cheveux](huile-de-coco-cheveux)."
     }
    ]
   },
@@ -312,7 +316,8 @@
   "masque-cheveux-maison",
   "cuir-chevelu-qui-gratte",
   "routine-cheveux-crepus",
-  "quiz-type-de-cheveux"
+  "quiz-type-de-cheveux",
+  "huile-de-coco-cheveux"
  ],
  "sources": [
   {
@@ -340,5 +345,5 @@
    "url": "https://www.sante.fr/les-medicaments-medicaments-base-de-plantes-et-huiles-essentielles"
   }
  ],
- "maj": "2026-11-22"
+ "maj": "2026-12-11"
 }

@@ -1,0 +1,233 @@
+{
+ "slug": "ingredients-a-eviter-shampoing",
+ "gabarit": "article",
+ "rubrique": "soins",
+ "parent": "soins-cheveux",
+ "court": "Ingrédients à éviter",
+ "kw": "ingrédients à éviter shampoing (liste INCI)",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": true,
+ "title": "Ingrédients à éviter dans un shampoing selon tes cheveux",
+ "description": "Les ingrédients à éviter dans un shampoing dépendent de tes cheveux : sulfates, silicones, alcools, allergènes. La liste INCI expliquée, sans panique.",
+ "h1": "Ingrédients à éviter dans un shampoing : la liste selon ton profil",
+ "chapo": "Tu trouveras en ligne des listes noires d'ingrédients qui font peur. La réalité est plus simple : les shampoings vendus en Europe sont encadrés, et un ingrédient « à éviter » l'est surtout pour un type de cheveux ou de cuir chevelu précis. Voici lesquels surveiller, pour qui, et pourquoi.",
+ "en_bref": [
+  "Tous les cosmétiques vendus dans l'Union européenne respectent le règlement 1223/2009, qui fixe les ingrédients autorisés et leurs doses.",
+  "Un ingrédient se juge par rapport à tes cheveux : un sulfate convient à des racines grasses et assèche des boucles.",
+  "Les familles à surveiller : tensioactifs forts, silicones non solubles, alcools volatils en tête de liste, parfums et allergènes, certains conservateurs.",
+  "Les ingrédients sont classés du plus au moins présent. En dessous de 1 %, l'ordre est libre.",
+  "Le scanner du carnet fait ce tri pour toi, à partir du code-barres ou d'une photo de l'étiquette."
+ ],
+ "sections": [
+  {
+   "h2": "Avant la liste : ce qu'il faut savoir",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Un shampoing vendu en France suit le [règlement européen sur les cosmétiques](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02009R1223-20240424). Il liste les substances interdites, celles qui sont limitées et à quelle dose. Les ingrédients retirés du marché le sont par ce texte, et les marques doivent s'y conformer."
+    },
+    {
+     "type": "p",
+     "texte": "Donc « à éviter » ne veut presque jamais dire « à fuir pour tout le monde ». Ça veut dire « moins adapté à ton profil ». C'est exactement la logique du [scanner de composition](composition-shampoing) : le même shampoing peut avoir un bon score pour ta sœur aux racines grasses et un score moyen pour tes boucles sèches."
+    },
+    {
+     "type": "p",
+     "texte": "Les mentions « sans » sur les flacons (sans sulfate, sans silicone, sans paraben) sont d'ailleurs encadrées : elles ne doivent pas dénigrer un ingrédient autorisé ni faire croire à un danger ([DGCCRF](https://www.economie.gouv.fr/dgccrf/allegations-sur-les-produits-cosmetiques-tout-nest-pas-permis))."
+    }
+   ]
+  },
+  {
+   "h2": "Comment lire la liste INCI en 30 secondes",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Repère le début de la liste**, après « Ingredients ». Les noms sont internationaux, en anglais ou en latin.",
+      "**Lis les 5 premiers** : ils font l'essentiel de la formule. Après l'eau (aqua) vient en général la base lavante.",
+      "**Ne t'affole pas sur la fin** : en dessous de 1 %, les ingrédients peuvent être rangés dans n'importe quel ordre.",
+      "**Regarde après « parfum »** : les noms comme limonene ou linalool sont des allergènes que la loi oblige à nommer au-delà d'un seuil."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les noms exacts de chaque ingrédient sont consultables dans [CosIng](https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en), la base officielle de la Commission européenne."
+    }
+   ]
+  },
+  {
+   "h2": "La liste des ingrédients à surveiller, selon ton profil",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "Les familles d'ingrédients et les profils concernés",
+     "entetes": [
+      "Famille",
+      "Comment la repérer",
+      "À surveiller si",
+      "Sans souci si"
+     ],
+     "lignes": [
+      [
+       "Sulfates",
+       "sodium lauryl sulfate, sodium laureth sulfate, ammonium lauryl sulfate",
+       "Boucles, frisures, cheveux crépus ou secs, cuir chevelu qui tiraille",
+       "Racines grasses, ou en clarifiant une fois par mois"
+      ],
+      [
+       "Tensioactifs forts sans sulfate",
+       "sodium c14-16 olefin sulfonate",
+       "Mêmes profils que les sulfates : « sans sulfate » ne veut pas dire doux",
+       "Racines grasses"
+      ],
+      [
+       "Silicones non solubles",
+       "dimethicone, amodimethicone, noms en -cone ou -siloxane",
+       "Cheveux fins, routine 100 % douce sans clarifiant",
+       "Cheveux épais, abîmés, lissés"
+      ],
+      [
+       "Alcools volatils en tête de liste",
+       "alcohol denat., alcohol, isopropyl alcohol",
+       "Boucles sèches, cuir chevelu sec",
+       "En fin de liste, ou cheveux gras"
+      ],
+      [
+       "Parfum et allergènes déclarés",
+       "parfum, limonene, linalool, citronellol, geraniol",
+       "Cuir chevelu sensible, allergie connue",
+       "Tu n'as jamais réagi"
+      ],
+      [
+       "Isothiazolinones",
+       "methylisothiazolinone, methylchloroisothiazolinone",
+       "Allergie de contact connue à ces conservateurs",
+       "Pas d'allergie connue"
+      ],
+      [
+       "Sel",
+       "sodium chloride",
+       "Juste après un lissage brésilien, cheveux très secs",
+       "La plupart des cheveux"
+      ],
+      [
+       "Protéines en grande quantité",
+       "hydrolyzed keratin, hydrolyzed wheat protein",
+       "Cheveux peu poreux qui deviennent rêches",
+       "Cheveux abîmés, colorés, poreux"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Deux faux amis à connaître. **Cetyl alcohol, cetearyl alcohol, stearyl alcohol** sont des alcools gras qui adoucissent : rien à voir avec l'alcool qui dessèche. Et **un silicone soluble** (avec « peg » dans le nom) part à l'eau et ne s'accumule presque pas. Le détail est dans [silicone et cheveux](silicone-cheveux)."
+    },
+    {
+     "type": "cta_quiz",
+     "titre": "Ton profil en 2 minutes, puis le scanner fait le tri"
+    }
+   ]
+  },
+  {
+   "h2": "Les ingrédients encadrés ou retirés par la loi",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Quelques ingrédients ont été retirés ou limités en Europe. Si tu les vois sur un vieux flacon, c'est sans doute une ancienne formule :"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Zinc pyrithione** : ce n'est plus autorisé dans les cosmétiques vendus dans l'UE depuis le 1er mars 2022 (règlement UE 2021/1902). Les shampoings antipelliculaires utilisent d'autres actifs, comme la piroctone olamine ou le climbazole.",
+      "**Cyclotetrasiloxane (D4) et cyclopentasiloxane (D5)** : limités à 0,1 % dans les produits rincés depuis 2020, pour des raisons environnementales ([règlement UE 2018/35](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R0035)).",
+      "**Methylisothiazolinone** : autorisé seulement dans les produits rincés, à très faible dose. C'est un allergène de contact connu.",
+      "**Allergènes parfumants** : la liste à déclarer sur l'étiquette s'allonge avec le [règlement UE 2023/1545](https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R1545), pour mieux informer les personnes sensibles."
+     ]
+    },
+    {
+     "type": "attention",
+     "texte": "Si ton cuir chevelu rougit, gratte ou pèle après un nouveau produit, arrête-le. Si ça continue, parles-en à ton médecin ou à un dermatologue, qui pourra rechercher une allergie de contact. Un cosmétique ne soigne pas.",
+     "titre": "Réaction au produit"
+    }
+   ]
+  },
+  {
+   "h2": "Le plus simple : scanner ton shampoing",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Le [scanner de composition](composition-shampoing) du carnet lit le code-barres, le nom ou une photo de l'étiquette. Il range chaque ingrédient dans sa famille, applique les règles de ce tableau à ton profil et te donne un score sur 100, avec la raison de chaque point. La [méthode du score](methode-score) est publique."
+    },
+    {
+     "type": "p",
+     "texte": "Tu veux comparer avant d'acheter ? Le [classement des shampoings](classement-shampoings) applique le même calcul aux produits les plus scannés, type de cheveux par type de cheveux. Et pour choisir ta base lavante en détail, il y a mon guide du [shampoing sans sulfate](meilleur-shampoing-sans-sulfate)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Quels sont les ingrédients à éviter dans un shampoing pour cheveux bouclés ?",
+   "r": "Surtout les sulfates et les tensioactifs forts au quotidien, les alcools volatils en tête de liste et les silicones non solubles si tu ne fais jamais de clarifiant. Un sulfate une fois par mois en clarifiant reste utile."
+  },
+  {
+   "q": "Les silicones sont-ils mauvais pour les cheveux ?",
+   "r": "Non. Ce sont les agents démêlants les plus utilisés. Le seul vrai souci est l'accumulation des silicones non solubles sur des cheveux fins ou avec des lavages toujours très doux."
+  },
+  {
+   "q": "Un shampoing sans sulfate est-il forcément doux ?",
+   "r": "Non. Certains tensioactifs sans sulfate dans leur nom lavent presque aussi fort, comme le sodium c14-16 olefin sulfonate. Regarde la base lavante complète."
+  },
+  {
+   "q": "Les parabens sont-ils interdits ?",
+   "r": "Certains parabens sont interdits dans l'UE, d'autres restent autorisés à des doses fixées par le règlement européen. Un paraben autorisé dans un shampoing respecte ces limites."
+  },
+  {
+   "q": "Comment savoir ce que contient mon shampoing ?",
+   "r": "Lis la liste INCI au dos du flacon, ou scanne le code-barres avec le scanner du carnet : il trouve la composition et l'explique famille par famille."
+  }
+ ],
+ "liens_internes": [
+  "meilleur-shampoing-sans-sulfate",
+  "silicone-cheveux",
+  "meilleur-shampoing",
+  "cuir-chevelu-qui-gratte",
+  "methode-curly"
+ ],
+ "sources": [
+  {
+   "titre": "Règlement (CE) n° 1223/2009 relatif aux produits cosmétiques (texte consolidé)",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:02009R1223-20240424"
+  },
+  {
+   "titre": "CosIng, base de données de la Commission européenne sur les ingrédients cosmétiques",
+   "url": "https://single-market-economy.ec.europa.eu/sectors/cosmetics/cosmetic-ingredient-database_en"
+  },
+  {
+   "titre": "DGCCRF, allégations sur les produits cosmétiques",
+   "url": "https://www.economie.gouv.fr/dgccrf/allegations-sur-les-produits-cosmetiques-tout-nest-pas-permis"
+  },
+  {
+   "titre": "Règlement (UE) n° 655/2013 sur les allégations des produits cosmétiques",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32013R0655"
+  },
+  {
+   "titre": "Règlement (UE) 2018/35 : D4 et D5 dans les produits rincés",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32018R0035"
+  },
+  {
+   "titre": "Règlement (UE) 2023/1545 : étiquetage des allergènes parfumants",
+   "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32023R1545"
+  },
+  {
+   "titre": "Gavazzoni Dias M. F., Hair cosmetics: an overview, International Journal of Trichology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  },
+  {
+   "titre": "D'Souza P., Rathi S. K., Shampoo and conditioners: what a dermatologist should know?, Indian Journal of Dermatology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/"
+  }
+ ],
+ "maj": "2026-12-11"
+}

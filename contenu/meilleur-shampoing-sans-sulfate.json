@@ -161,6 +161,10 @@
     {
      "type": "p",
      "texte": "Attention au marketing : « sans sulfate » ne veut pas dire « sans tensioactif fort ». Certaines formules remplacent le SLS par un **sulfonate** (comme le sodium C14-16 olefin sulfonate) qui lave presque aussi fort. Regarde les premières lignes, pas seulement l'avant du flacon."
+    },
+    {
+     "type": "p",
+     "texte": "Tu peux aussi scanner le flacon avec le [scanner de composition](composition-shampoing). Les familles à surveiller sont dans [les ingrédients à éviter dans un shampoing](ingredients-a-eviter-shampoing), et les silicones dans [silicone et cheveux](silicone-cheveux)."
     }
    ]
   },
@@ -447,7 +451,9 @@
   "shampoing-cheveux-crepus-frises",
   "shampoing-apres-lissage-bresilien",
   "porosite-cheveux",
-  "routine-cheveux-boucles"
+  "routine-cheveux-boucles",
+  "ingredients-a-eviter-shampoing",
+  "silicone-cheveux"
  ],
  "sources": [
   {
@@ -467,6 +473,6 @@
    "url": "https://www.economie.gouv.fr/dgccrf/allegations-sur-les-produits-cosmetiques-tout-nest-pas-permis"
   }
  ],
- "maj": "2026-11-22",
+ "maj": "2026-12-11",
  "parent": "soins-cheveux"
 }

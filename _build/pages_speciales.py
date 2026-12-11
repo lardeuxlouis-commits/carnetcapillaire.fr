@@ -225,7 +225,7 @@ def tests():
     schema = [G["schema_crumbs"](crumbs),
               {"@context": "https://schema.org", "@type": "ItemList", "name": "Tests cheveux gratuits", "itemListElement": [
                   {"@type": "ListItem", "position": i, "name": t, "url": DOMAIN + u} for i, (u, t, s, d) in enumerate(TESTS, 1)]}]
-    return G["page"]("Tests cheveux : diagnostic capillaire gratuit",
+    return G["page"]("Test cheveux : 5 diagnostics capillaires gratuits",
                      "Cinq tests gratuits : ton type de cheveux, le shampoing fait pour toi, le cuir chevelu, ta routine et son budget, et un scanner de composition.",
                      "/tests-cheveux/", body, schema, "tests", ("diagnostic capillaire en ligne / test cheveux", "n.r."))
 
@@ -649,6 +649,8 @@ SCAN_FAQ = [
     ("La photo est-elle envoyée quelque part ?", "Non. Le code-barres et le texte sont lus directement sur ton téléphone ou ton ordinateur. La photo ne quitte pas ton appareil et n'est pas enregistrée. Seuls le code-barres ou le nom partent vers la base du carnet et Open Beauty Facts pour trouver le produit, et la composition seulement si tu coches la case de partage."),
     ("Le scanner ne lit pas le code-barres sur mon iPhone, que faire ?", "Tiens le flacon à 15 ou 20 cm (de trop près, l'appareil ne fait pas la mise au point), évite les reflets et allume la lampe si le bouton apparaît. Le plus fiable sur iPhone : le bouton « Photographier le code-barres », qui utilise l'appareil photo et sa mise au point automatique. Tu peux aussi taper les chiffres."),
     ("La lecture de la photo s'est trompée, c'est grave ?", "Le texte lu s'affiche avant l'analyse : tu peux le corriger. Le scanner tolère aussi les petites fautes de lecture (un 0 à la place d'un O, une lettre manquante) et les rapproche du bon ingrédient. Pour une meilleure lecture : photo nette, bien à plat, sans reflet, avec seulement la liste."),
+    ("Que contient le code-barres d'un shampoing ?", "Le code-barres (EAN à 13 chiffres) ne contient pas la composition : c'est un numéro qui identifie le produit et sa marque. Le scanner s'en sert pour retrouver la liste d'ingrédients dans la base du carnet et dans Open Beauty Facts, puis il l'analyse."),
+    ("Peut-on scanner le code-barres d'un shampoing avec son téléphone ?", "Oui, directement depuis cette page, sans application à installer. Autorise la caméra, vise le code-barres à 15 ou 20 cm, ou utilise « Photographier le code-barres ». Sur ordinateur, tape les chiffres écrits sous les barres."),
     ("Ça marche pour un après-shampoing ou un masque ?", "Oui, la composition se lit de la même façon. Les remarques sur le lavage (sulfates, tensioactifs) ne comptent que pour les produits qui lavent."),
 ]
 
@@ -664,7 +666,7 @@ def scanner():
     body = f"""<div class="wrap">{G["crumbs_html"](crumbs)}
 <header class="ahead" style="grid-template-columns:1fr"><div style="max-width:780px">
 <p class="kicker">Outil gratuit · score sur 100 · aucune donnée personnelle</p>
-<h1>Composition de shampoing : scanne ton flacon et vois s'il te va</h1>
+<h1>Composition de shampoing : scanne le code-barres et vois s'il te va</h1>
 <p class="chapo">Scanne le code-barres de ton shampoing, de ton gel douche ou de ta crème, cherche son nom ou photographie la liste d'ingrédients. Tu obtiens un score sur 100 pour tes cheveux, ce qu'il y a dedans famille par famille, et la raison de chaque point. <a href="/methode-score/">La méthode du score</a> est publique.</p></div></header>
 
 <section class="scan" id="scanner" aria-label="Scanner de composition">
@@ -715,6 +717,15 @@ def scanner():
 <li><strong>Lis la fin pour le parfum.</strong> « Parfum » désigne un mélange. Juste après, des noms comme limonene, linalool ou citronellol sont des allergènes que la loi oblige à nommer au-delà d'un seuil.</li>
 </ol>
 <p>Deux pièges fréquents. « Cetyl alcohol » ou « cetearyl alcohol » ne sont pas des alcools qui assèchent : ce sont des corps gras qui adoucissent. Et « sans sulfate » ne veut pas dire « doux » : certains tensioactifs lavent presque aussi fort sans porter ce nom. Pour choisir ta base lavante en détail, lis notre guide du <a href="/meilleur-shampoing-sans-sulfate/">shampoing sans sulfate</a>.</p></section>
+<section aria-labelledby="code-barres"><h2 id="code-barres">Scanner le code-barres d'un shampoing : comment ça marche</h2>
+<p>Le code-barres d'un shampoing est un numéro EAN, en général à 13 chiffres. Il ne contient pas la composition : il identifie le produit, comme une plaque d'immatriculation. Quand tu le scannes, le carnet cherche ce numéro dans sa propre base puis dans <a href="https://world.openbeautyfacts.org/" rel="noopener" target="_blank">Open Beauty Facts</a>, une base collaborative, et récupère la liste d'ingrédients associée.</p>
+<ol class="etapes">
+<li><strong>Vise le code-barres</strong> à 15 ou 20 cm, à plat, sans reflet. Sur iPhone, « Photographier le code-barres » est souvent plus fiable.</li>
+<li><strong>Vérifie le produit trouvé</strong> : nom, marque et photo. Les formules changent, compare avec ton flacon.</li>
+<li><strong>Lis le score et le détail</strong> : chaque ingrédient est expliqué, avec ce qu'il fait pour ton profil.</li>
+<li><strong>Produit inconnu ?</strong> Photographie la liste au dos ou colle-la : l'analyse est la même, et tu peux la partager pour la prochaine personne.</li>
+</ol>
+<p>Le scanner lit aussi les après-shampoings, masques, gels et soins sans rinçage. Pour comprendre ce qu'il repère, j'ai détaillé <a href="/ingredients-a-eviter-shampoing/">les ingrédients à éviter selon ton profil</a> et <a href="/silicone-cheveux/">ce que font vraiment les silicones</a>. Si tu as les cheveux <a href="/cheveux-frises/">frisés</a> ou bouclés et que tu suis la <a href="/methode-curly/">méthode curly</a>, il te dit aussi si un produit la respecte.</p></section>
 <section aria-labelledby="comment-scan"><h2 id="comment-scan">Comment le scanner décide</h2>
 <p>Chaque ingrédient est rangé dans une famille (tensioactif doux ou fort, silicone, huile, protéine, humectant, conservateur, allergène…), avec une règle écrite pour chaque type de cheveux et chaque cuir chevelu. Le score part de 70 sur 100, puis chaque règle ajoute ou retire des points, d'autant plus que l'ingrédient est haut placé. Vert à partir de 75 (« Excellent pour ton profil »), jaune de 50 à 74 (« Bon »), orange de 25 à 49 (« Moyen »), rouge en dessous (« Peu adapté »). La même formule peut être parfaite pour toi et mal convenir à ta sœur. Tout est détaillé sur la page <a href="/methode-score/">méthode du score</a>, et le <a href="/classement-shampoings/">classement des shampoings</a> applique le même calcul à chaque type de cheveux.</p>
 <p><strong>Score indicatif basé uniquement sur la liste d'ingrédients, pas sur les quantités ; ne remplace pas un avis médical.</strong></p>
@@ -735,7 +746,7 @@ def scanner():
     js = (f'\n<script src="/simulateurs.js?v={G["ASSET_V"]}" defer></script>\n<script src="/scanner.js?v={G["ASSET_V"]}" defer></script>'
           '\n<link rel="preconnect" href="https://187-124-173-12.sslip.io" crossorigin>\n<link rel="preconnect" href="https://world.openbeautyfacts.org" crossorigin>')
     return G["page"]("Composition shampoing : scanne le code-barres et lis l'INCI",
-                     "Scanne le code-barres, cherche le nom ou photographie l'étiquette de ton shampoing : sa composition expliquée et sa compatibilité avec tes cheveux.",
+                     "Scanner gratuit : scanne le code-barres de ton shampoing, tape son nom ou photographie l'étiquette. Sa composition expliquée et un score pour tes cheveux.",
                      "/composition-shampoing/", body, schema, "scanner",
                      ("composition shampoing", "non relevé (absent du relevé KP du 22/11, suggestion Google populaire)"), extra_js=js)
 

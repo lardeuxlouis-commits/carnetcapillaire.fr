@@ -1,0 +1,181 @@
+{
+ "slug": "gel-de-lin-cheveux",
+ "gabarit": "article",
+ "rubrique": "soins",
+ "parent": "soins-cheveux",
+ "court": "Gel de lin cheveux",
+ "kw": "gel de lin cheveux",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": false,
+ "title": "Gel de lin cheveux : la recette facile et l'application",
+ "description": "Recette du gel de lin pour cheveux bouclés : 2 ingrédients, 10 minutes, la bonne texture, comment l'appliquer et combien de temps le garder au frigo.",
+ "h1": "Gel de lin pour les cheveux : la recette, l'application, la conservation",
+ "chapo": "Le gel de lin, c'est le coiffant maison des cheveux bouclés : des graines de lin, de l'eau, et dix minutes. Il définit les boucles en douceur. Il a aussi ses limites, surtout pour la conservation. Voici la recette qui marche, et comment éviter les ratés.",
+ "en_bref": [
+  "Deux ingrédients : 2 cuillères à soupe de graines de lin et 25 cl d'eau.",
+  "On fait frémir 5 à 10 minutes, jusqu'à ce que le liquide fasse des fils, puis on filtre tout de suite.",
+  "Il s'applique sur cheveux trempés, comme un gel du commerce, puis on froisse les mèches.",
+  "Sans conservateur, il se garde quelques jours au frigo. Au moindre changement d'odeur, on le jette.",
+  "Il tient moins qu'un gel du commerce par temps humide."
+ ],
+ "sections": [
+  {
+   "h2": "La recette du gel de lin",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Mets 2 cuillères à soupe de graines de lin** (brunes ou dorées, peu importe) dans **25 cl d'eau**, dans une petite casserole.",
+      "**Porte à frémissement** et remue de temps en temps, 5 à 10 minutes.",
+      "**Arrête quand le liquide fait des fils** entre deux doigts ou au bout de la cuillère, comme un blanc d'œuf.",
+      "**Filtre tout de suite**, encore chaud, dans un collant propre, une passoire très fine ou un torchon. À froid, c'est presque impossible.",
+      "**Laisse refroidir**, puis verse dans un pot propre et fermé."
+     ]
+    },
+    {
+     "type": "astuce",
+     "texte": "Si ton gel est trop épais, ajoute un peu d'eau chaude. S'il est trop liquide, il a manqué de cuisson : remets les graines et prolonge de quelques minutes. Tu peux aussi faire tremper les graines dans de l'eau chaude plusieurs heures, sans cuisson : le gel est plus léger."
+    }
+   ]
+  },
+  {
+   "h2": "Comment l'appliquer sur les cheveux",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Après le lavage et l'après-shampoing**, sur cheveux trempés.",
+      "**Un soin sans rinçage** si tes cheveux sont secs.",
+      "**Le gel de lin**, mèche par mèche ou par grosses sections, des longueurs vers les racines.",
+      "**Froisse les mèches** de bas en haut (le scrunch).",
+      "**Essore sans frotter**, en [plopping](plopping-cheveux) ou au t-shirt.",
+      "**Laisse sécher sans toucher**, puis casse la petite coque en froissant les mèches sèches."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Toutes ces techniques sont détaillées dans [comment définir ses boucles](definir-ses-boucles). Le gel de lin peut aussi servir de masque léger avant le shampoing, comme dans [mes recettes de masque maison](masque-cheveux-maison)."
+    },
+    {
+     "type": "cta_quiz",
+     "titre": "Boucles, frisures ou ondulations ?"
+    }
+   ]
+  },
+  {
+   "h2": "Combien de temps se garde le gel de lin ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "C'est le point faible du gel de lin. Il est fait d'eau et de mucilage végétal, sans conservateur : c'est un terrain idéal pour les microbes. Je te conseille de le garder **quelques jours au frigo au maximum**, dans un pot fermé, et de le jeter dès qu'il change d'odeur, de couleur ou de texture."
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Prépare de petites quantités**, pour une ou deux utilisations.",
+      "**Sers-toi avec une cuillère propre**, jamais avec les doigts dans le pot.",
+      "**Tu peux congeler** des portions dans un bac à glaçons et en décongeler une la veille.",
+      "**Ajouter un conservateur** est possible, mais demande de bien le choisir et de le doser : sans connaissances en formulation, je te le déconseille."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les conseils de Santé.fr sur les produits faits maison vont dans le même sens : propreté des ustensiles, bons dosages, et prudence avec les ingrédients qu'on ne connaît pas ([Santé.fr](https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite))."
+    }
+   ]
+  },
+  {
+   "h2": "Gel de lin ou gel du commerce ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "Gel de lin maison ou gel acheté",
+     "entetes": [
+      "",
+      "Gel de lin maison",
+      "Gel du commerce"
+     ],
+     "lignes": [
+      [
+       "Tenue",
+       "Souple, moyenne",
+       "De légère à très forte selon le produit"
+      ],
+      [
+       "Par temps humide",
+       "Tient moins",
+       "Les gels à tenue forte tiennent mieux"
+      ],
+      [
+       "Conservation",
+       "Quelques jours au frigo",
+       "Plusieurs mois après ouverture"
+      ],
+      [
+       "Prix",
+       "Quelques centimes",
+       "Quelques euros à plus de 15 €"
+      ],
+      [
+       "Composition",
+       "Connue, très courte",
+       "À lire sur l'étiquette"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Si tu achètes un gel, scanne-le avec le [scanner de composition](composition-shampoing) : il repère les alcools volatils en tête de liste et les silicones non solubles, et te dit si la formule va à tes boucles. Pour une hydratation légère en plus, le gel de lin se mélange bien avec un peu de gel d'[aloe vera](aloe-vera-cheveux)."
+    }
+   ]
+  },
+  {
+   "h2": "Les erreurs les plus fréquentes",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Filtrer à froid** : le gel colle aux graines et ne passe plus.",
+      "**Trop cuire** : le gel devient une pâte qui laisse des paillettes blanches en séchant.",
+      "**En mettre trop** : les boucles sont cartonnées et poudrées.",
+      "**Le garder trop longtemps** : un gel qui sent bizarre part à la poubelle, sans hésiter."
+     ]
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Le gel de lin convient-il à tous les cheveux ?",
+   "r": "Il est surtout utile pour les cheveux ondulés, bouclés et frisés. Sur des cheveux raides, il n'apporte pas grand chose. Sur des cheveux crépus, il s'utilise souvent après une crème, pour fixer."
+  },
+  {
+   "q": "Pourquoi mon gel de lin fait des paillettes blanches ?",
+   "r": "Trop de gel, ou un gel trop épais. Dilue-le avec un peu d'eau, mets-en moins, et applique-le sur cheveux bien mouillés."
+  },
+  {
+   "q": "Peut-on utiliser le gel de lin tous les jours ?",
+   "r": "Oui, en rafraîchissant dilué dans de l'eau. Mais un mélange dilué s'abîme encore plus vite : prépare-le chaque jour."
+  },
+  {
+   "q": "Le gel de lin fait-il pousser les cheveux ?",
+   "r": "Non. C'est un coiffant. Il aide à garder les boucles définies, rien de plus."
+  }
+ ],
+ "liens_internes": [
+  "definir-ses-boucles",
+  "masque-cheveux-maison",
+  "aloe-vera-cheveux",
+  "methode-curly",
+  "plopping-cheveux"
+ ],
+ "sources": [
+  {
+   "titre": "Santé.fr, 6 conseils pour faire vos produits « maison » en toute sécurité, 2025",
+   "url": "https://www.sante.fr/enbref-6-conseils-pour-faire-vos-produits-maison-en-toute-securite"
+  }
+ ],
+ "maj": "2026-12-11"
+}

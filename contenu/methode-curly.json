@@ -1,0 +1,244 @@
+{
+ "slug": "methode-curly",
+ "gabarit": "article",
+ "rubrique": "routines",
+ "parent": "cheveux-boucles",
+ "court": "Méthode curly",
+ "kw": "méthode curly (curly girl method)",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": false,
+ "title": "Méthode curly : les étapes, les règles et les limites",
+ "description": "La méthode curly (curly girl) expliquée simplement : le dernier shampoing, les ingrédients qu'elle écarte, les 6 étapes du lavage au séchage et ses limites.",
+ "h1": "Méthode curly : la curly girl method expliquée étape par étape",
+ "chapo": "La méthode curly, c'est une façon de laver et coiffer les cheveux ondulés, bouclés et frisés sans les dessécher. Elle tient en quelques règles simples. Je te les explique, avec ce qui est prouvé, ce qui ne l'est pas, et comment l'adapter à tes cheveux.",
+ "photo_alt": "Femme aux cheveux bouclés en spirales bien définies",
+ "en_bref": [
+  "La méthode curly (ou curly girl method) a été popularisée par la coiffeuse Lorraine Massey.",
+  "Le principe : laver en douceur, garder l'eau dans le cheveu, ne jamais brosser à sec et limiter les frottements et la chaleur forte.",
+  "On commence par un dernier shampoing qui retire les résidus, puis on passe à des produits sans sulfates ni silicones non solubles.",
+  "Le scanner du carnet repère ces familles d'ingrédients sur n'importe quel flacon en 30 secondes.",
+  "C'est une boîte à idées, pas une règle absolue : ton cuir chevelu passe avant la méthode."
+ ],
+ "sections": [
+  {
+   "h2": "C'est quoi, la méthode curly ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "La méthode curly est née d'un constat de coiffeuse : beaucoup de cheveux bouclés sont traités comme des cheveux raides. On les lave fort, on les brosse à sec, on les frotte dans une serviette éponge. Résultat, des boucles sèches, gonflées et sans forme. Lorraine Massey a rassemblé dans un livre une autre façon de faire, devenue la **curly girl method**, souvent raccourcie en « méthode curly » ou « CGM »."
+    },
+    {
+     "type": "p",
+     "texte": "Elle repose sur quatre idées :"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Laver doucement**, sans tensioactifs forts comme les sulfates.",
+      "**Ne pas déposer ce qui s'accumule**, comme les silicones qui ne partent pas à l'eau.",
+      "**Démêler uniquement mouillé**, avec beaucoup d'après-shampoing, aux doigts ou au peigne large.",
+      "**Sécher sans frotter ni chauffer fort** : t-shirt en coton, air libre ou diffuseur."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Elle convient surtout aux [cheveux ondulés](cheveux-ondules), [bouclés](cheveux-boucles) et [frisés](cheveux-frises). Les [cheveux crépus](cheveux-crepus) en reprennent souvent les bases, avec une hydratation en couches plus riche. Sur des cheveux vraiment raides, elle n'a pas grand intérêt : elle ne crée pas de boucles qui n'existent pas."
+    }
+   ]
+  },
+  {
+   "h2": "Les ingrédients que la méthode écarte, et ce qu'on en sait",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "La méthode est surtout connue pour sa liste d'ingrédients à éviter. Voilà ce qu'elle dit, et ce que disent les revues de dermatologie."
+    },
+    {
+     "type": "tableau",
+     "legende": "Les familles écartées par la méthode curly",
+     "entetes": [
+      "Famille",
+      "Pourquoi la méthode l'évite",
+      "Ce qu'on en sait"
+     ],
+     "lignes": [
+      [
+       "Sulfates (sodium lauryl sulfate, sodium laureth sulfate)",
+       "Ils lavent fort et retirent une partie des lipides des longueurs",
+       "Ils nettoient très bien. Une revue rappelle qu'un shampoing qui retire tout le sébum laisse les cheveux secs et frisottants ([D'Souza et Rathi](https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/))"
+      ],
+      [
+       "Silicones non solubles (dimethicone, amodimethicone)",
+       "Ils s'accumulent si on lave toujours en douceur",
+       "C'est l'agent démêlant le plus utilisé, et il réduit les frottements ([Gavazzoni Dias](https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/)). Le souci n'est pas le silicone, c'est l'accumulation"
+      ],
+      [
+       "Alcools volatils en tête de liste (alcohol denat.)",
+       "Ils s'évaporent vite et peuvent dessécher",
+       "Vrai surtout quand ils sont dans les premiers ingrédients. Les alcools gras (cetyl, cetearyl) ne posent aucun souci"
+      ],
+      [
+       "Cires et huiles minérales (dans certaines versions)",
+       "Elles forment un film qui ne part qu'avec un lavage fort",
+       "Elles limitent la perte d'eau. Gênantes seulement si elles s'accumulent sur des cheveux fins"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Pour vérifier un produit sans connaître tous ces noms par cœur, le [scanner de composition](composition-shampoing) range chaque ingrédient dans sa famille et te dit s'il va à tes cheveux. Le détail des silicones est dans [silicone et cheveux](silicone-cheveux), et la liste des ingrédients à surveiller selon ton profil dans [les ingrédients à éviter dans un shampoing](ingredients-a-eviter-shampoing)."
+    }
+   ]
+  },
+  {
+   "h2": "Les 6 étapes de la méthode curly",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Le dernier shampoing.** Un shampoing clarifiant ou classique, une seule fois, pour retirer les silicones et les résidus accumulés. Tu repars de zéro.",
+      "**Le lavage doux.** Ensuite, un shampoing sans sulfate massé sur le cuir chevelu, ou un après-shampoing lavant si ton cuir chevelu le supporte. Je t'explique tout dans [le co-wash](co-wash-cheveux).",
+      "**L'après-shampoing généreux.** Sur les longueurs, et démêlage sous l'eau, aux doigts puis au peigne à dents larges, des pointes vers les racines.",
+      "**Les coiffants sur cheveux trempés.** Un soin sans rinçage si tes cheveux sont secs, puis un gel ou une mousse, appliqués en froissant les mèches. Les techniques sont dans [comment définir ses boucles](definir-ses-boucles).",
+      "**L'essorage sans frotter.** T-shirt en coton ou serviette microfibre, en pressant. La version longue, c'est [le plopping](plopping-cheveux).",
+      "**Le séchage sans toucher.** À l'air ou au diffuseur à chaleur douce. Une fois tout sec, froisse les mèches pour casser la coque du gel."
+     ]
+    },
+    {
+     "type": "cta_quiz",
+     "titre": "Ondulés, bouclés ou frisés ? Le quiz te le dit"
+    },
+    {
+     "type": "astuce",
+     "texte": "Note dans un petit carnet ce que tu as utilisé et comment étaient tes boucles le lendemain. Au bout de trois ou quatre lavages, tu vois ce qui marche vraiment, au lieu de changer tout le temps de produit."
+    }
+   ]
+  },
+  {
+   "h2": "Adapter la méthode à tes cheveux",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "La méthode curly selon ta texture",
+     "entetes": [
+      "Tes cheveux",
+      "Ce qui change",
+      "Le piège à éviter"
+     ],
+     "lignes": [
+      [
+       "Ondulés (2A à 2C)",
+       "Produits légers : mousse ou gel fluide, peu de crème",
+       "Les soins riches qui aplatissent les vagues"
+      ],
+      [
+       "Bouclés (3A à 3C)",
+       "La méthode de base, avec un gel qui tient",
+       "Trop de produits différents en même temps"
+      ],
+      [
+       "Frisés et crépus (3C à 4C)",
+       "Hydratation en couches : soin sans rinçage, crème, puis gel ou huile",
+       "Un lavage trop espacé si le cuir chevelu gratte"
+      ],
+      [
+       "Fins, toutes textures",
+       "Peu de produit, surtout sur les longueurs",
+       "Les beurres et huiles en racine"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "La [porosité](porosite-cheveux) compte aussi. Des cheveux peu poreux saturent vite : moins de produits, plus légers. Des cheveux très poreux boivent tout : ils aiment les soins plus riches et le gel par-dessus pour garder l'eau."
+    }
+   ]
+  },
+  {
+   "h2": "Combien de temps avant de voir un résultat ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les adeptes parlent souvent de quelques semaines de « transition ». Aucune étude ne mesure ce délai, donc je ne te donnerai pas de chiffre précis. Ce qui est logique : les premiers lavages servent à retirer les résidus et à trouver le bon dosage de gel. Les boucles paraissent souvent plus nettes dès qu'on arrête de les frotter et de les brosser à sec."
+    },
+    {
+     "type": "p",
+     "texte": "Si au bout d'un mois tes cheveux sont plats, gras en racine ou rêches, ce n'est pas que la méthode « ne marche pas pour toi ». C'est souvent un produit trop riche, un rinçage trop court ou un cuir chevelu qui a besoin d'être lavé plus souvent."
+    }
+   ]
+  },
+  {
+   "h2": "Les limites de la méthode curly",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Ton cuir chevelu passe avant la règle.** Une étude sur 1 500 personnes a observé moins de pellicules et de démangeaisons chez celles qui se lavaient souvent ([Punyani et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261/)). Si ton cuir chevelu gratte, lave plus souvent.",
+      "**Un sulfate de temps en temps ne casse rien.** Un shampoing clarifiant une fois par mois retire ce qui s'accumule, y compris le gel.",
+      "**Les silicones ne sont pas des ennemis.** Ils protègent du frottement. Les silicones solubles dans l'eau partent même avec un shampoing doux.",
+      "**La méthode n'est pas un traitement.** Elle améliore l'aspect des boucles. Une chute, des plaques ou des démangeaisons qui durent relèvent d'un médecin."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Mon avis : garde l'esprit de la méthode (douceur, eau, zéro frottement), et laisse tomber les règles qui ne te rendent pas service. Pour une routine complète pas à pas, va voir [la routine cheveux bouclés](routine-cheveux-boucles)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "La méthode curly marche-t-elle sur les cheveux raides ?",
+   "r": "Pas vraiment. Elle met en valeur une ondulation qui existe déjà. Sur des cheveux raides, ses gestes doux restent bons pour la fibre, mais ils ne créeront pas de boucles."
+  },
+  {
+   "q": "Faut-il forcément faire du co-wash ?",
+   "r": "Non. Beaucoup de personnes suivent la méthode avec un shampoing sans sulfate. Le co-wash convient surtout aux cuirs chevelus secs et aux cheveux très secs. Si tes racines regraissent vite, garde un shampoing doux."
+  },
+  {
+   "q": "Comment savoir si un produit est compatible avec la méthode curly ?",
+   "r": "Regarde s'il contient des sulfates, des silicones non solubles ou un alcool volatil en tête de liste. Le scanner de composition du carnet le fait pour toi : scanne le code-barres ou photographie l'étiquette."
+  },
+  {
+   "q": "Peut-on utiliser un sèche-cheveux avec la méthode curly ?",
+   "r": "Oui, avec un diffuseur, à chaleur douce et tenu à distance. Une étude a montré qu'un séchage à environ 15 cm, en mouvement, abîmait moins qu'une chaleur forte et proche."
+  },
+  {
+   "q": "Pourquoi mes cheveux sont plats depuis que je fais la méthode curly ?",
+   "r": "Souvent trop de produits riches, ou une accumulation. Allège les crèmes, mets le gel sur cheveux trempés et fais un shampoing clarifiant pour repartir de zéro."
+  }
+ ],
+ "liens_internes": [
+  "routine-cheveux-boucles",
+  "co-wash-cheveux",
+  "definir-ses-boucles",
+  "plopping-cheveux",
+  "silicone-cheveux",
+  "ingredients-a-eviter-shampoing"
+ ],
+ "sources": [
+  {
+   "titre": "D'Souza P., Rathi S. K., Shampoo and conditioners: what a dermatologist should know?, Indian Journal of Dermatology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4458934/"
+  },
+  {
+   "titre": "Gavazzoni Dias M. F., Hair cosmetics: an overview, International Journal of Trichology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  },
+  {
+   "titre": "Punyani S. et al., The Impact of Shampoo Wash Frequency on Scalp and Hair Conditions, Skin Appendage Disorders, 2021",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261/"
+  },
+  {
+   "titre": "Lee Y. et al., Hair shaft damage from heat and drying time of hair dryer, Annals of Dermatology, 2011",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3229938/"
+  },
+  {
+   "titre": "American Academy of Dermatology, 10 hair care habits that can damage your hair",
+   "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/habits-that-damage-hair"
+  }
+ ],
+ "maj": "2026-12-11"
+}

@@ -139,6 +139,10 @@
       "Lave ensuite ton cuir chevelu avec ton low-poo.",
       "Enchaîne avec un après-shampoing ou un [masque](masque-cheveux-maison)."
      ]
+    },
+    {
+     "type": "p",
+     "texte": "Le mode d'emploi du co-wash est dans [le co-wash](co-wash-cheveux), et la routine complète des frisures dans le guide des [cheveux frisés](cheveux-frises)."
     }
    ]
   },
@@ -368,7 +372,8 @@
   "routine-cheveux-crepus",
   "meilleur-shampoing-sans-sulfate",
   "porosite-cheveux",
-  "quiz-type-de-cheveux"
+  "quiz-type-de-cheveux",
+  "co-wash-cheveux"
  ],
  "sources": [
   {
@@ -384,6 +389,6 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
   }
  ],
- "maj": "2026-11-22",
+ "maj": "2026-12-11",
  "parent": "soins-cheveux"
 }

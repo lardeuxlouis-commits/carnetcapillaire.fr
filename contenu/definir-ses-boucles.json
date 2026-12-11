@@ -1,0 +1,189 @@
+{
+ "slug": "definir-ses-boucles",
+ "gabarit": "article",
+ "rubrique": "routines",
+ "parent": "cheveux-boucles",
+ "court": "Définir ses boucles",
+ "kw": "comment définir ses boucles",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": false,
+ "title": "Comment définir ses boucles : 5 techniques simples",
+ "description": "Comment définir ses boucles : le gel sur cheveux trempés, le scrunch, les mains en prière, le peigne, les doigts et le séchage. Les 5 techniques expliquées.",
+ "h1": "Comment définir ses boucles : les techniques qui changent tout",
+ "chapo": "Tes boucles sont jolies le jour du lavage, puis gonflent et se mélangent ? Souvent, ce n'est pas le produit qui manque, c'est la façon de l'appliquer. Voici les techniques de base, de la plus simple à la plus précise.",
+ "photo_alt": "Femme aux cheveux frisés en petites spirales bien définies",
+ "en_bref": [
+  "Une boucle se définit sur cheveux trempés : plus il y a d'eau au moment du coiffant, plus la boucle se forme bien.",
+  "Le gel forme une coque qui garde la forme en séchant. On la casse une fois tout sec.",
+  "Les 5 techniques : scrunch, mains en prière, peigne, doigts (finger coil) et séchage sans toucher.",
+  "Les frisottis viennent surtout du manque d'eau, des frottements et des produits trop légers pour l'humidité.",
+  "Ta porosité et ton épaisseur changent la dose : le quiz te les donne en 2 minutes."
+ ],
+ "sections": [
+  {
+   "h2": "D'abord, pourquoi les boucles perdent leur forme",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Elles manquent d'eau.** Un cheveu bouclé sec se gonfle avec l'humidité de l'air et perd sa forme.",
+      "**Elles sont dérangées en séchant.** Toucher, frotter, brosser une boucle humide la casse en frisottis.",
+      "**Le produit ne tient pas assez.** Une crème seule nourrit mais ne fixe pas. Il faut souvent un gel ou une mousse par-dessus.",
+      "**Elles sont alourdies.** Trop de produits riches et la boucle s'étire, surtout sur des cheveux fins."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Si tu ne sais pas si tes boucles sont plutôt [ondulées](cheveux-ondules), [bouclées](cheveux-boucles) ou [frisées](cheveux-frises), commence par là : la dose de produit n'est pas la même."
+    }
+   ]
+  },
+  {
+   "h2": "La base : le coiffant sur cheveux trempés",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Juste après le rinçage de l'après-shampoing**, sans essorer, tête penchée si tu veux du volume.",
+      "**Un soin sans rinçage** si tes cheveux sont secs, en petite quantité, sur les longueurs.",
+      "**Le gel ou la mousse**, réparti dans toute la chevelure, des longueurs vers les racines.",
+      "**Le scrunch** : froisse tes mèches de bas en haut. Tu dois entendre un petit bruit d'eau, c'est bon signe.",
+      "**L'essorage sans frotter** au t-shirt, ou en [plopping](plopping-cheveux).",
+      "**Le séchage sans toucher**, puis on casse la coque du gel en froissant les mèches sèches entre les mains."
+     ]
+    },
+    {
+     "type": "astuce",
+     "texte": "Le bruit de « squish » quand tu froisses tes cheveux pleins de gel, c'est le signe qu'il y a assez d'eau. Si tu n'entends rien, remouille un peu tes mains."
+    }
+   ]
+  },
+  {
+   "h2": "Les 5 techniques pour définir ses boucles",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "Quelle technique pour quelles boucles",
+     "entetes": [
+      "Technique",
+      "Comment faire",
+      "Pour qui"
+     ],
+     "lignes": [
+      [
+       "Le scrunch",
+       "Froisser les mèches de bas en haut avec les mains pleines de produit",
+       "Tout le monde, surtout les ondulés"
+      ],
+      [
+       "Les mains en prière",
+       "Lisser le gel sur une mèche entre les paumes jointes, de haut en bas",
+       "Boucles qui frisottent en surface"
+      ],
+      [
+       "Le peigne ou la brosse de définition",
+       "Passer un peigne large dans chaque section pleine de produit, puis scruncher",
+       "Boucles qui se regroupent mal"
+      ],
+      [
+       "Le finger coil",
+       "Enrouler chaque petite mèche autour d'un doigt",
+       "Frisés et crépus 3C à 4A, boucles serrées"
+      ],
+      [
+       "Le séchage sans toucher",
+       "Air libre ou diffuseur à chaleur douce, sans bouger les mèches",
+       "Tout le monde, c'est l'étape qui fixe le résultat"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Pour le diffuseur, garde une chaleur douce et ne le colle pas aux cheveux. Une étude a montré qu'un séchage à 15 cm environ, en mouvement, abîmait moins qu'une chaleur forte et proche ([Lee et al.](https://pmc.ncbi.nlm.nih.gov/articles/PMC3229938/))."
+    },
+    {
+     "type": "cta_quiz",
+     "titre": "Quelle est ta porosité ? Le quiz te le dit"
+    }
+   ]
+  },
+  {
+   "h2": "Gel du commerce ou gel de lin ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Un gel du commerce tient en général mieux par temps humide, et se garde longtemps grâce à ses conservateurs. Le [gel de lin](gel-de-lin-cheveux) fait maison définit joliment les boucles souples, mais il tient moins et se garde quelques jours au frigo."
+    },
+    {
+     "type": "p",
+     "texte": "Avant d'acheter un gel, scanne-le avec le [scanner de composition](composition-shampoing) : il repère les alcools volatils en tête de liste, qui peuvent dessécher des boucles déjà sèches, et les silicones qui s'accumulent."
+    }
+   ]
+  },
+  {
+   "h2": "Garder ses boucles définies plusieurs jours",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**La nuit** : bonnet ou taie en satin, cheveux attachés en ananas lâche sur le dessus de la tête.",
+      "**Le matin** : un brumisateur d'eau, un peu de gel ou de soin dilué sur les mèches qui ont perdu leur forme.",
+      "**Sans toucher dans la journée** : chaque passage de main crée des frisottis.",
+      "**Entre deux lavages** : si tes racines grattent ou regraissent, lave plutôt que de rafraîchir encore. Ton cuir chevelu passe avant."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Toutes ces étapes forment la [méthode curly](methode-curly). Pour la version complète, jour de lavage compris, va voir [la routine cheveux bouclés](routine-cheveux-boucles)."
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "Pourquoi mes boucles ne sont pas définies malgré le gel ?",
+   "r": "Souvent parce que le gel est appliqué sur cheveux essorés et pas trempés, ou en trop petite quantité. Applique-le juste après le rinçage, et froisse jusqu'à entendre le bruit de l'eau."
+  },
+  {
+   "q": "Comment définir ses boucles sans produit ?",
+   "r": "Tu peux essorer en plopping et laisser sécher sans toucher, mais la définition tient peu. Un gel de lin fait maison est l'option la plus simple si tu veux éviter les produits du commerce."
+  },
+  {
+   "q": "Comment définir des cheveux frisés ou crépus ?",
+   "r": "Hydrate en couches (soin sans rinçage, crème, gel), travaille par petites sections et essaie le finger coil ou les vanilles. Les frisures serrées aiment qu'on les laisse tranquilles."
+  },
+  {
+   "q": "Le gel abîme-t-il les cheveux ?",
+   "r": "Non, pas de façon générale. Il forme une coque qui se casse une fois sec. Un gel très chargé en alcool volatil peut dessécher : vérifie la place de l'alcool dans la liste."
+  }
+ ],
+ "liens_internes": [
+  "plopping-cheveux",
+  "methode-curly",
+  "gel-de-lin-cheveux",
+  "routine-cheveux-boucles",
+  "cheveux-frises",
+  "porosite-cheveux"
+ ],
+ "sources": [
+  {
+   "titre": "Lee Y. et al., Hair shaft damage from heat and drying time of hair dryer, Annals of Dermatology, 2011",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3229938/"
+  },
+  {
+   "titre": "American Academy of Dermatology, 10 hair care habits that can damage your hair",
+   "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/habits-that-damage-hair"
+  },
+  {
+   "titre": "American Academy of Dermatology, Tips for healthy hair",
+   "url": "https://www.aad.org/public/everyday-care/hair-scalp-care/hair/healthy-hair-tips"
+  },
+  {
+   "titre": "Gavazzoni Dias M. F., Hair cosmetics: an overview, International Journal of Trichology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  }
+ ],
+ "maj": "2026-12-11"
+}

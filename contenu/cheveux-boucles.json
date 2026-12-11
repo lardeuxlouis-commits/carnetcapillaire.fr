@@ -149,6 +149,10 @@
     {
      "type": "astuce",
      "texte": "Sur cheveux fins, crème légère et gel. Sur cheveux épais et très poreux, crème riche et gel plus fort. Si tes boucles sont molles et collantes, tu mets probablement trop de crème."
+    },
+    {
+     "type": "p",
+     "texte": "Pour vérifier un produit, scanne-le avec le [scanner de composition](composition-shampoing). Et pour aller plus loin, je t'explique [la méthode curly](methode-curly), [comment définir ses boucles](definir-ses-boucles) et [le plopping](plopping-cheveux)."
     }
    ]
   },
@@ -215,7 +219,9 @@
   "porosite-cheveux",
   "masque-cheveux-maison",
   "cheveux-frises",
-  "quiz-type-de-cheveux"
+  "quiz-type-de-cheveux",
+  "methode-curly",
+  "definir-ses-boucles"
  ],
  "sources": [
   {
@@ -235,5 +241,5 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/18078200/"
   }
  ],
- "maj": "2026-11-22"
+ "maj": "2026-12-11"
 }

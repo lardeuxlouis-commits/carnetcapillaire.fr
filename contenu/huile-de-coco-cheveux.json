@@ -1,0 +1,167 @@
+{
+ "slug": "huile-de-coco-cheveux",
+ "gabarit": "article",
+ "rubrique": "soins",
+ "parent": "soins-cheveux",
+ "court": "Huile de coco cheveux",
+ "kw": "huile de coco cheveux",
+ "volume": "n.r.",
+ "argent": false,
+ "affilie": false,
+ "dermato": true,
+ "title": "Huile de coco cheveux : ce qu'elle fait, comment l'utiliser",
+ "description": "Huile de coco sur les cheveux : ce que montrent 3 études, comment l'utiliser en bain d'huile avant le shampoing, et pour quels cheveux elle convient.",
+ "h1": "Huile de coco sur les cheveux : ce que disent les études",
+ "chapo": "L'huile de coco fait partie des rares huiles qui ont été étudiées sur le cheveu. Elle a un vrai intérêt en bain d'huile avant le shampoing. Elle ne fait pas pousser les cheveux pour autant, et elle ne va pas à tout le monde.",
+ "en_bref": [
+  "Des études de laboratoire montrent que l'huile de coco pénètre dans le cheveu, contrairement à l'huile minérale.",
+  "Appliquée avant le lavage, elle a réduit la perte de protéines du cheveu dans une étude de 2003.",
+  "Le meilleur usage : un bain d'huile sur les longueurs, 30 minutes à une nuit avant le shampoing.",
+  "Aucune étude solide ne montre qu'elle fait pousser les cheveux.",
+  "Certains cheveux la trouvent rêche, et elle ne va pas sur un cuir chevelu à pellicules grasses."
+ ],
+ "sections": [
+  {
+   "h2": "Ce que montrent les études",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "L'huile de coco est riche en acide laurique, une petite molécule qui a une affinité avec les protéines du cheveu. Trois études de laboratoire, faites sur des mèches de cheveux, vont dans le même sens :"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Elle pénètre dans la fibre.** En 2001, une équipe a observé que l'huile de coco entrait dans le cheveu, ce que l'huile minérale ne faisait pas ([Ruetsch et al.](https://pubmed.ncbi.nlm.nih.gov/11413497/)).",
+      "**Elle limite la perte de protéines.** En 2003, appliquée avant et après le lavage, elle a été la seule des trois huiles testées à réduire la perte de protéines, sur cheveux abîmés ou non. Les huiles de tournesol et minérale ne le faisaient pas ([Rele et Mohile](https://pubmed.ncbi.nlm.nih.gov/12715094/)).",
+      "**Elle est absorbée avec le temps.** En 2005, le film d'huile à la surface s'amincissait avec le temps et une chaleur douce, signe qu'elle était absorbée ([Keis et al.](https://pubmed.ncbi.nlm.nih.gov/16258695/))."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Ce sont des études sur des mèches, en laboratoire, pas des essais sur des personnes. Elles disent quelque chose d'utile : l'huile de coco protège le cheveu pendant le lavage. Elles ne disent rien sur la pousse ou la chute."
+    }
+   ]
+  },
+  {
+   "h2": "Comment utiliser l'huile de coco sur les cheveux",
+   "blocs": [
+    {
+     "type": "etapes",
+     "items": [
+      "**Fais-la fondre** entre tes mains : elle est solide en dessous de 24 °C environ.",
+      "**Applique une à deux cuillères à soupe** sur les longueurs et les pointes, mèche par mèche. Pas sur le cuir chevelu si tes racines regraissent vite.",
+      "**Laisse poser** 30 minutes à une nuit, sous un bonnet.",
+      "**Lave** avec ton shampoing habituel, en massant bien les racines. Deux shampoings peuvent être nécessaires si tu as mis beaucoup d'huile.",
+      "**Termine par ton après-shampoing** sur les longueurs."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "C'est le « pré-poo », pour pré-shampoing. Je l'utilise aussi dans [mes recettes de masque maison](masque-cheveux-maison). Sur cheveux secs, une noisette en finition sur les pointes suffit à les lisser, mais attention à la dose."
+    },
+    {
+     "type": "astuce",
+     "texte": "Choisis une huile de coco vierge, sans parfum ajouté. Sur l'étiquette d'un cosmétique, elle s'appelle « cocos nucifera oil » : le [scanner de composition](composition-shampoing) la reconnaît et te dit si le reste de la formule va à tes cheveux."
+    }
+   ]
+  },
+  {
+   "h2": "Pour quels cheveux ?",
+   "blocs": [
+    {
+     "type": "tableau",
+     "legende": "L'huile de coco selon tes cheveux",
+     "entetes": [
+      "Tes cheveux",
+      "Mon conseil"
+     ],
+     "lignes": [
+      [
+       "Abîmés, colorés, décolorés",
+       "Bain d'huile avant chaque shampoing, c'est son meilleur usage"
+      ],
+      [
+       "Bouclés, frisés, crépus secs",
+       "Bain d'huile, puis routine habituelle. En finition, petite dose"
+      ],
+      [
+       "Fins ou raides",
+       "Seulement sur les pointes, en petite quantité, et bien laver"
+      ],
+      [
+       "Peu poreux ou rêches après usage",
+       "Change d'huile : argan, jojoba ou avocat"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Pas sûre de ta [porosité](porosite-cheveux) ? Le [quiz](quiz-type-de-cheveux) te la donne. Pour comparer avec les autres huiles, j'ai fait un tableau ricin, coco, romarin, argan et jojoba dans la page sur l'[huile de ricin](huile-de-ricin-cheveux)."
+    }
+   ]
+  },
+  {
+   "h2": "Ce que l'huile de coco ne fait pas",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Faire pousser les cheveux** : aucune étude solide ne le montre.",
+      "**Arrêter une chute** : une chute qui dure a une cause, à chercher avec un médecin.",
+      "**Traiter les pellicules** : sur un cuir chevelu à pellicules grasses, ajouter de l'huile peut même gêner. Un shampoing antipelliculaire est plus adapté.",
+      "**Réparer les pointes fourchues** : une pointe fendue ne se recolle pas. L'huile la rend moins visible jusqu'au prochain lavage."
+     ]
+    },
+    {
+     "type": "attention",
+     "texte": "Une allergie à l'huile de coco est rare, mais possible. Teste d'abord sur une petite zone. Si ton cuir chevelu rougit ou gratte, arrête.",
+     "titre": "Avant la première fois"
+    }
+   ]
+  }
+ ],
+ "faq": [
+  {
+   "q": "L'huile de coco fait-elle pousser les cheveux ?",
+   "r": "Non, rien ne le montre. Elle protège le cheveu pendant le lavage, ce qui limite la casse et aide à garder la longueur, mais elle n'agit pas sur la pousse."
+  },
+  {
+   "q": "Combien de temps laisser l'huile de coco sur les cheveux ?",
+   "r": "30 minutes suffisent pour un bain d'huile avant le shampoing. Tu peux la garder une nuit si tes cheveux sont très secs. Au delà, il n'y a pas d'intérêt démontré."
+  },
+  {
+   "q": "Peut-on mettre de l'huile de coco sur cheveux gras ?",
+   "r": "Seulement sur les longueurs et les pointes, jamais en racine, et lave bien ensuite. Si tes racines regraissent en un jour, préfère une huile plus légère ou passe-t'en."
+  },
+  {
+   "q": "Pourquoi mes cheveux sont rêches avec l'huile de coco ?",
+   "r": "Certains cheveux, souvent peu poreux, réagissent ainsi. Ce n'est pas grave : remplace-la par une huile d'argan ou de jojoba."
+  }
+ ],
+ "liens_internes": [
+  "huile-de-ricin-cheveux",
+  "masque-cheveux-maison",
+  "porosite-cheveux",
+  "cheveux-secs",
+  "cheveux-abimes"
+ ],
+ "sources": [
+  {
+   "titre": "Ruetsch S. B. et al., Secondary ion mass spectrometric investigation of penetration of coconut and mineral oils into human hair fibers, J Cosmet Sci, 2001",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/11413497/"
+  },
+  {
+   "titre": "Rele A. S., Mohile R. B., Effect of mineral oil, sunflower oil, and coconut oil on prevention of hair damage, J Cosmet Sci, 2003",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/12715094/"
+  },
+  {
+   "titre": "Keis K. et al., Investigation of penetration abilities of various oils into human hair fibers, J Cosmet Sci, 2005",
+   "url": "https://pubmed.ncbi.nlm.nih.gov/16258695/"
+  },
+  {
+   "titre": "Gavazzoni Dias M. F., Hair cosmetics: an overview, International Journal of Trichology, 2015",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  }
+ ],
+ "maj": "2026-12-11"
+}
