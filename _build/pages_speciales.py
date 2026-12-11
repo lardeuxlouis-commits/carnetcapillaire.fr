@@ -264,7 +264,7 @@ def quiz():
                "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}},
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in QUIZ_FAQ]}]
     js = f'\n<script src="/simulateurs.js?v={G["ASSET_V"]}" defer></script>\n<script src="/quiz.js?v={G["ASSET_V"]}" defer></script>'
-    return G["page"]("Quiz : quel est ton type de cheveux ?",
+    return G["page"]("Quiz cheveux : test gratuit pour connaître ton type",
                      "Quiz gratuit en 9 questions : découvre ta texture (raides à crépus), ton épaisseur, ton cuir chevelu, ta porosité et ta routine en 4 étapes.",
                      "/quiz-type-de-cheveux/", body, schema, "tests", ("quel est mon type de cheveux (outil)", "n.r."), extra_js=js)
 
@@ -734,7 +734,7 @@ def scanner():
               {"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": q, "acceptedAnswer": {"@type": "Answer", "text": r}} for q, r in SCAN_FAQ]}]
     js = (f'\n<script src="/simulateurs.js?v={G["ASSET_V"]}" defer></script>\n<script src="/scanner.js?v={G["ASSET_V"]}" defer></script>'
           '\n<link rel="preconnect" href="https://187-124-173-12.sslip.io" crossorigin>\n<link rel="preconnect" href="https://world.openbeautyfacts.org" crossorigin>')
-    return G["page"]("Composition shampoing : scanne et décode les ingrédients",
+    return G["page"]("Composition shampoing : scanne le code-barres et lis l'INCI",
                      "Scanne le code-barres, cherche le nom ou photographie l'étiquette de ton shampoing : sa composition expliquée et sa compatibilité avec tes cheveux.",
                      "/composition-shampoing/", body, schema, "scanner",
                      ("composition shampoing", "non relevé (absent du relevé KP du 22/11, suggestion Google populaire)"), extra_js=js)

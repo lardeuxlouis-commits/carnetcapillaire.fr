@@ -600,12 +600,25 @@ def main():
         h = re.sub(r'<a ([^>]*?)href="#affilie-([a-z0-9-]+)"([^>]*)>(.*?)</a>(?:<!-- TODO affiliation[^>]*-->)?', lien_affilie, h, flags=re.S)
         return h
 
+    # lastmod réel (11/12/2026) : empreinte du <main> de chaque page dans _build/lastmod.json ; la date ne change que si le contenu change
+    lm_f = os.path.join(B, "lastmod.json")
+    LM = json.load(open(lm_f, encoding="utf-8")) if os.path.exists(lm_f) else {}
+    AUJ = __import__("datetime").date.today().isoformat()
+
+    def lastmod(path, h):
+        m = re.search(r"<main.*?</main>", h, re.S)
+        cle = hashlib.md5(re.sub(r"\?v=[0-9a-f]+", "", m.group(0) if m else h).encode()).hexdigest()
+        ancien = LM.get(path)
+        if not ancien or ancien[0] != cle:
+            LM[path] = [cle, AUJ if ancien else LANCEMENT]
+        return LM[path][1]
+
     def write(path, h, prio="0.7", sitemap=True):
         h = brancher(h)
         dest = os.path.join(OUT, path.strip("/"), "index.html") if path != "/" else os.path.join(OUT, "index.html")
         os.makedirs(os.path.dirname(dest), exist_ok=True)
         open(dest, "w", encoding="utf-8").write(h)
-        if sitemap: out_urls.append((path, prio))
+        if sitemap: out_urls.append((path, prio, lastmod(path, h)))
 
     import pages_speciales as PS
     PS.init(globals())
@@ -659,7 +672,8 @@ def main():
               + "User-agent: *\nContent-Signal: search=yes, ai-input=yes, ai-train=yes\nAllow: /\nDisallow: /404.html\n\n"
               f"Sitemap: {DOMAIN}/sitemap.xml\n")
     open(os.path.join(OUT, "robots.txt"), "w").write(robots)
-    sm = "".join(f"<url><loc>{DOMAIN}{p}</loc><lastmod>{LANCEMENT}</lastmod><priority>{pr}</priority></url>" for p, pr in sorted(out_urls, key=lambda x: (x[0] != "/", x[0])))
+    sm = "".join(f"<url><loc>{DOMAIN}{p}</loc><lastmod>{d}</lastmod><priority>{pr}</priority></url>" for p, pr, d in sorted(out_urls, key=lambda x: (x[0] != "/", x[0])))
+    json.dump({k: LM[k] for k in sorted(LM)}, open(lm_f, "w", encoding="utf-8"), indent=0)
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{sm}</urlset>\n')
     print(f"{len(out_urls)} pages générées dans {OUT}")
 
