@@ -186,8 +186,8 @@ def page(title, desc, path, body, schema, actif=None, kw=None, noindex=False, ex
 <meta name="twitter:card" content="summary_large_image">
 <meta name="theme-color" content="#f7f1ea">
 <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="preload" href="/fonts/figtree-latin-f96cbb.woff2" as="font" type="font/woff2" crossorigin>
+<link href="/fonts/fonts.css" rel="stylesheet">
 <link rel="stylesheet" href="/style.css?v={ASSET_V}">
 {ld}
 <script src="/site.js?v={ASSET_V}" defer></script>{extra_js}
@@ -225,6 +225,8 @@ def cta_quiz(titre=None):
 
 
 def cta_ebook(titre=None):
+    if MODE_LANCEMENT:  # guides pas encore en vente : pas d'encart pour un produit qu'on ne peut pas acheter
+        return ''
     return ('<aside class="suis ebook-cta"><div><p class="ctat">' + E(titre or "Le guide PDF de ton type de cheveux") + '</p>'
             f'<p>Un guide par type de cheveux : ta routine semaine par semaine et 3 produits par budget, sources citées. {PRIX_TYPE} le guide, {PRIX_PACK} le pack tous types.</p></div>'
             + (f'<div>{BIENTOT}<p class="small"><a href="/guide-produits-cheveux-pdf/">Découvrir les guides</a></p></div></aside>' if MODE_LANCEMENT else
@@ -237,6 +239,8 @@ GUIDE_ROUTINES = {"routine-cheveux-boucles": "boucles", "routine-cheveux-crepus"
 def cta_guide_type(tid):
     """Encart des pages type (et routines) : LE guide du type, puis le pack."""
     t = TYPES_G[tid]
+    if MODE_LANCEMENT:  # guides pas encore en vente : un simple lien vers ce que contiendra le guide
+        return f'<p class="small guide-type"><a href="{url_guide(tid)}">Ce que contient le guide des cheveux {E(t["nom"])}</a></p>'
     return (f'<aside class="suis ebook-cta guide-type"><div><p class="kicker">Guide PDF · {PRIX_TYPE}</p><p class="ctat">Ton guide cheveux {E(t["nom"])}</p>'
             f'<p>{E(t["accroche"])} Ta routine semaine par semaine, 3 produits par budget, les erreurs à éviter et les problèmes des cheveux {E(t["nom"])}.</p>'
             f'<p class="small">Ou <a href="/guide-produits-cheveux-pdf/#pack">le pack complet tous types</a>, {PRIX_PACK}.</p></div>'
@@ -338,7 +342,7 @@ def bloc_html(b):
                       f'<ul class="pts">{pts}</ul>'
                       + (f'<p class="lim"><strong>À savoir :</strong> {inline(p["limites"])}</p>' if p.get("limites") else "")
                       + f'<div class="prod-f"><span class="prix" title="Gamme de prix indicative">{E(p.get("prix", ""))}</span><span class="ml">{liens}</span></div>'
-                      f'<p class="todo-test">Sélection sur la composition : test en conditions réelles et photo à ajouter avant publication.</p></div></article>'
+                      f'<p class="todo-test">Choisi sur sa composition, pas encore testé par le carnet.</p></div></article>'
                       f'<!-- TODO : tester {E(p["nom"])}, vérifier la liste INCI et le prix en boutique, ajouter photo datée -->')
         return f'<div class="prods">{cards}</div>' + comparatif(b.get("items", []))
     return ""
@@ -644,6 +648,10 @@ def main():
     os.makedirs(os.path.join(OUT, "lib"), exist_ok=True)
     for x in glob.glob(os.path.join(B, "vendor", "zxing", "*")):
         shutil.copy(x, os.path.join(OUT, "lib", os.path.basename(x)))
+    # Polices auto-hébergées (plus d'appel à Google Fonts, donc plus d'adresse IP transmise à Google)
+    os.makedirs(os.path.join(OUT, "fonts"), exist_ok=True)
+    for x in glob.glob(os.path.join(B, "fonts", "*")):
+        shutil.copy(x, os.path.join(OUT, "fonts", os.path.basename(x)))
     # Images du site : _assets/*.webp -> site/images/
     os.makedirs(os.path.join(OUT, "images"), exist_ok=True)
     os.makedirs(os.path.join(OUT, "images", "logos"), exist_ok=True)

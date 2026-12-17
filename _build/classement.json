@@ -95,17 +95,17 @@
    "scans": 21
   },
   {
-   "ean": "3600542571951",
-   "nom": "Shampoing nutrition Ultra Doux Avocat et Karité",
-   "marque": "Garnier",
-   "inci": "AQUA/WATER, SODIUM LAURETH SULFATE, COCO-BETAINE, GLYCERIN, GLYCOL DISTEARATE, SODIUM CHLORIDE, HELIANTHUS ANNUUS SEED OIL/ SUNFLOWER SEED OIL, ROSMARINUS OFFICINALIS LEAF EXTRACT/ROSEMARY LEAF EXTRACT, POUR PLUS D'INFORMATIONS PERSEA GRATISSIMA OIL / AVOCADO OIL, BUTYROSPERMUM PARKII BUTTER/SHEA BUTTER, CARBOMER, PPG-5-CETETH-20, SODIUM HYDROXIDE, CITRIC ACID, POLYQUATERNIUM-10, TOCOPHEROL, SODIUM BENZOATE, CI 15985/YELLOW 6, CI 19140/ YELLOW 5, LINALOOL, COUMARIN, BENZYL ALCOHOL, PARFUM/ FRAGRANCE (F.I.LZ70050466/1)",
-   "scans": 19
-  },
-  {
    "ean": "3600550817584",
    "nom": "Shampooing anti-dessèchement",
    "marque": "Dessange",
    "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, DIMETHICONE, COCO-BETAINE, SODIUM CHLORIDE, GLYCOL DISTEARATE COCAMIDE MIPA, FUMARIC ACID, CARBOMER, ALPHA-ISOMETHYL IONONE SODIUM BENZOATE, SODIUM HYDROXIDE, SALICYLIC ACID, PLUKENETIA VOLUBILIS SEED OIL, COUMARIN, TOCOPHEROL, CITRIC ACID HYDROXYPROPYLTRIMONIUM CHLORIDE, PANTHENOL, HEXYLENE GLYCOL BENZYL SALICYLATE, BENZYL BENZOATE, BENZYL ALCOHOL, PARFUM / FRAGRANCE. (FI.L. GUAR C229046/1).",
+   "scans": 19
+  },
+  {
+   "ean": "3600542571951",
+   "nom": "Shampoing nutrition Ultra Doux Avocat et Karité",
+   "marque": "Garnier",
+   "inci": "AQUA/WATER, SODIUM LAURETH SULFATE, COCO-BETAINE, GLYCERIN, GLYCOL DISTEARATE, SODIUM CHLORIDE, HELIANTHUS ANNUUS SEED OIL/ SUNFLOWER SEED OIL, ROSMARINUS OFFICINALIS LEAF EXTRACT/ROSEMARY LEAF EXTRACT, POUR PLUS D'INFORMATIONS PERSEA GRATISSIMA OIL / AVOCADO OIL, BUTYROSPERMUM PARKII BUTTER/SHEA BUTTER, CARBOMER, PPG-5-CETETH-20, SODIUM HYDROXIDE, CITRIC ACID, POLYQUATERNIUM-10, TOCOPHEROL, SODIUM BENZOATE, CI 15985/YELLOW 6, CI 19140/ YELLOW 5, LINALOOL, COUMARIN, BENZYL ALCOHOL, PARFUM/ FRAGRANCE (F.I.LZ70050466/1)",
    "scans": 19
   },
   {
@@ -165,13 +165,6 @@
    "scans": 11
   },
   {
-   "ean": "4005808780969",
-   "nom": "Réveil Express Fraîcheur 24H Agrumes",
-   "marque": "Nivea",
-   "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, PEG-7 Glyceryl Cocoate, Glycerin, Menthol, Sodium Chloride, Alcohol Denat., PEG-40 Hydrogenated Castor Oil, Polyquaternium-7, Citric Acid, PEG-200 Hydrogenated Glyceryl Palmate, Benzophenone-4, Sodium Benzoate, Limonene, Citronellol, Linalool, Parfum, CI 42090.",
-   "scans": 9
-  },
-  {
    "ean": "3140100289343",
    "nom": "Shampooing Stop Pellicules + anti-démangeaisons",
    "marque": "Pétrole Hahn",
@@ -186,10 +179,24 @@
    "scans": 9
   },
   {
+   "ean": "4005808780969",
+   "nom": "Réveil Express Fraîcheur 24H Agrumes",
+   "marque": "Nivea",
+   "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, PEG-7 Glyceryl Cocoate, Glycerin, Menthol, Sodium Chloride, Alcohol Denat., PEG-40 Hydrogenated Castor Oil, Polyquaternium-7, Citric Acid, PEG-200 Hydrogenated Glyceryl Palmate, Benzophenone-4, Sodium Benzoate, Limonene, Citronellol, Linalool, Parfum, CI 42090.",
+   "scans": 9
+  },
+  {
    "ean": "3600542525800",
    "nom": "ultra doux shampooing réparation intense érable guérisseur",
    "marque": "Garnier",
    "inci": "AQUA/WATER, SODIUM LAURYL SULFATE, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, RICINUS COMMUNIS SEED OIL/CASTOR SEED OIL, PRUNUS AMYGDALUS DULCIS OIL/SWEET ALMOND OIL, ACER SACCHARUM EXTRACT/SUGAR MAPLE EXTRACT, CARBOMER, GLYCERYL OLEATE, GLYCOL DISTEARATE, TRIETHYL CITRATE, LECITHIN, SODIUM HYDROXIDE, COCO-BETAINE, COCO-GLUCOSIDE, HYDROGENATED PALM GLYCERIDES CITRATE, HYDROXYPROPYL GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, CITRIC ACID, LAUROYL/MYRISTOYL METHYL GLUCAMIDE, TOCOPHEROL, ASCORBYL PALMITATE, SORBIC ACID, SODIUM BENZOATE, CI 15985/YELLOW 6, CI 19140/YELLOW 5, LINALOOL, BENZYL ALCOHOL, BENZYL SALICYLATE, PARFUM/ FRAGRANCE (F.I.L Z70051363/1).",
+   "scans": 8
+  },
+  {
+   "ean": "3600550274783",
+   "nom": "Shampooing micellaire nutri-regénérant cheveux dénaturés",
+   "marque": "Dessange",
+   "inci": "AQUA WATER, SODIUM LAURETH SULFATE, COCO-BETAINE, SODIUM CHLORIDE, COCAMIDE MIPA, AMODIMETHICONE, PPG-5-CETETH-20, PEG-55 PROPYLENE GLYCOL OLEATE, CI 14700/ RED 4, LINALOOL, CARAMEL, GERANIOL ARGANIA SPINOSA KERNEL OIL, CAMELLIA OLEIFERA SEED OIL, SODIUM BENZOATE, SODIUM HYDROXIDE, SAUCYLC ACID,SODIUM ACETATE, COUMARIN, LIMONENE, TOCOPHERCOL, PROPYLENE GLYCOL, ISOPROPYL ALCOHOL, LAURETH-5 CARBOXYLIC ACID, CITRIC ACID, PENTACLETHRA MACROLOBA SEED OIL, POLYQUATERNIUM-10, HEXYL CINNAMAL, BENZYL SALICYLATE, BENZYL ALCOHOL PARFUM / FRAGRANCE. (FIL.L C53740/6)",
    "scans": 8
   },
   {
@@ -214,20 +221,6 @@
    "scans": 8
   },
   {
-   "ean": "3600550274783",
-   "nom": "Shampooing micellaire nutri-regénérant cheveux dénaturés",
-   "marque": "Dessange",
-   "inci": "AQUA WATER, SODIUM LAURETH SULFATE, COCO-BETAINE, SODIUM CHLORIDE, COCAMIDE MIPA, AMODIMETHICONE, PPG-5-CETETH-20, PEG-55 PROPYLENE GLYCOL OLEATE, CI 14700/ RED 4, LINALOOL, CARAMEL, GERANIOL ARGANIA SPINOSA KERNEL OIL, CAMELLIA OLEIFERA SEED OIL, SODIUM BENZOATE, SODIUM HYDROXIDE, SAUCYLC ACID,SODIUM ACETATE, COUMARIN, LIMONENE, TOCOPHERCOL, PROPYLENE GLYCOL, ISOPROPYL ALCOHOL, LAURETH-5 CARBOXYLIC ACID, CITRIC ACID, PENTACLETHRA MACROLOBA SEED OIL, POLYQUATERNIUM-10, HEXYL CINNAMAL, BENZYL SALICYLATE, BENZYL ALCOHOL PARFUM / FRAGRANCE. (FIL.L C53740/6)",
-   "scans": 8
-  },
-  {
-   "ean": "3600524138851",
-   "nom": "Elseve Total Repair 5 Shampoo",
-   "marque": "L'Oréal Paris",
-   "inci": "Aqua / Water, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Glycol Distearate, Dimethicone, Sodium Benzoate, Guar Hydroxypropyltrimonium Chloride, Salicylic Acid, Sodium Hydroxide, Hydroxypropyltrimonium Hydrolyzed Wheat Protein, Hydrolyzed Wheat Protein, Hydrolyzed Wheat Starch, Amodimethicone, Cetrimonium Chloride, Trideceth-6, Polyquaternium-6, Polyquaternium-47, Limonene, Linalool, Benzyl Alcohol, Benzyl Salicylate, Hexyl Cinnamal, Alpha-Isomethyl Ionone, Citric Acid, Fumaric Acid, CI 19140 / Yellow 5, CI 14700 / Red 4, Parfum / Fragrance",
-   "scans": 6
-  },
-  {
    "ean": "3760100682755",
    "nom": "Shampooing Sublimateur Huile Précieuse",
    "marque": "Evoluderm",
@@ -249,6 +242,13 @@
    "scans": 6
   },
   {
+   "ean": "3600524138851",
+   "nom": "Elseve Total Repair 5 Shampoo",
+   "marque": "L'Oréal Paris",
+   "inci": "Aqua / Water, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Sodium Chloride, Glycol Distearate, Dimethicone, Sodium Benzoate, Guar Hydroxypropyltrimonium Chloride, Salicylic Acid, Sodium Hydroxide, Hydroxypropyltrimonium Hydrolyzed Wheat Protein, Hydrolyzed Wheat Protein, Hydrolyzed Wheat Starch, Amodimethicone, Cetrimonium Chloride, Trideceth-6, Polyquaternium-6, Polyquaternium-47, Limonene, Linalool, Benzyl Alcohol, Benzyl Salicylate, Hexyl Cinnamal, Alpha-Isomethyl Ionone, Citric Acid, Fumaric Acid, CI 19140 / Yellow 5, CI 14700 / Red 4, Parfum / Fragrance",
+   "scans": 6
+  },
+  {
    "ean": "4056489564300",
    "nom": "Shampooing douche extra doux pêche-abricot",
    "marque": "Cien",
@@ -256,10 +256,31 @@
    "scans": 6
   },
   {
+   "ean": "3538394920033",
+   "nom": "shampooing cheveux normaux à la reine des prés bio",
+   "marque": "COSLYS",
+   "inci": "Aqua (eau), spiraea ulmaria flower water* (eau florale de reine des prés bio), sodium coco-sulfate (tensioactif anionique issu du coco), decyl glucoside (tensioactif non ionique issu du coco et du glucose), cocamidopropyl betaine (tensioactif amphotère issu du coco), sodium chloride (sel), glycerin (glycérine d'origine végétale), mel* (miel), coco-glucoside (tensioactif non ionique issu du coco et du glucose), glyceryl oleate (tensioactif non ionique issu du coprah, huile de tournesol, glucose et glycérine végétale), simmondsia chinensis seed oil* (huile de jojoba bio), hydrolyzed wheat protein (peptides de blé), parfum (parfum 100% d'origine naturelle), coconut alcohol (alcool issu du coco), sodium sulfate (sel), dehydroacetic acid, sodium benzoate, benzyl alcohol (agents de conservation), linalol, limonene, citronellol (composants naturellement présents dans le parfum).\r\n\r\n*Ingrédient issu de l'Agriculture Biologique",
+   "scans": 5
+  },
+  {
    "ean": "3140100143058",
    "nom": "Shampooing Force Protection",
    "marque": "Pétrole Hahn",
    "inci": "AQUA/WATER/EAU, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, LAURETH-2, PEG-40 HYDROGENATED CASTOR OIL, PARFUM (FRAGRANCE), GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, LIMONENE, DMDM HYDANTOIN, CITRUS AURANTIUM BERGAMIA (BERGAMOT) PEEL OIL, CITRUS AURANTIUM DULCIS (ORANGE) PEEL OIL, CITRUS LIMON (LEMON) PEEL OIL, CITRIC ACID, PANTHENOL, SODIUM HYDROXIDE, LINALOOL, CITRAL, BLUE 1 (CI 42090), CITRONELLOL, GERANIOL, (F02).",
+   "scans": 5
+  },
+  {
+   "ean": "3140100143089",
+   "nom": "Shampooing Stop Pellicules Classique Gras",
+   "marque": "Petrole Hahn",
+   "inci": "AQUA/WATER/EAU, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, ZINC PYRITHIONE, PEG-40 HYDROGENATED CASTOR OIL, ACRYLATES COPOLYMER, PARFUM (FRAGRANCE), GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, LIMONENE, DMDM HYDANTOIN, CITRUS AURANTIUM DULCIS (ORANGE) PEEL OIL, CITRUS AURANTIUM BERGAMIA (BERGAMOT) PEEL OIL, CITRUS LIMON (LEMON) PEEL OIL, LINALOOL, PANTHENOL, HEXYL CINNAMAL, CITRAL, HYDROXYISOHEXYL 3-CYCLOHEXENE CARBOXALDEHYDE, YELLOW 5 (CI 19140), GREEN 5 (CI 61570), GERANIOL, CITRIC ACID, SODIUM HYDROXIDE, LAURETH-2, (F01)",
+   "scans": 5
+  },
+  {
+   "ean": "3178040675278",
+   "nom": "Fa Men extreme cool douchegel",
+   "marque": "Fa",
+   "inci": "Aqua (Water, Eau),Sodium Laureth Sulfate,Cocamidopropyl Betaine,Sodium Chloride,Glyceryl Laurate,Menthol,Parfum (Fragrance),Benzophenone-4,Tetrasodium EDTA,Sodium Hydroxide,Citric Acid,Hexyl Cinnamal,Linalool,Sodium Benzoate,Benzyl Alcohol,CI 42090 (Blue 1),CI 19140 (Yellow 5)",
    "scans": 5
   },
   {
@@ -274,27 +295,6 @@
    "nom": "Cheveux & Corps parfum Fruits Exotiques",
    "marque": "Tahiti",
    "inci": "Aqua, Sodium Laureth Sulfate, Sodium Chloride, Cocamidopropyl Betaine, Parfum, Citric Acid, Sodium Benzoate, Coco-Glucoside, Glycol Distearate, Hydrogenated Castor Oil, Glyceryl Oleate, Glyceryl Stearate, Tocopheryl Acetate, Trisodium Ethylenediamine Disuccinate, Prunus Amygdalus Dulcis Seed Extract, Tocopherol, Hexyl Cinnamal, Linalool",
-   "scans": 5
-  },
-  {
-   "ean": "3538394920033",
-   "nom": "shampooing cheveux normaux à la reine des prés bio",
-   "marque": "COSLYS",
-   "inci": "Aqua (eau), spiraea ulmaria flower water* (eau florale de reine des prés bio), sodium coco-sulfate (tensioactif anionique issu du coco), decyl glucoside (tensioactif non ionique issu du coco et du glucose), cocamidopropyl betaine (tensioactif amphotère issu du coco), sodium chloride (sel), glycerin (glycérine d'origine végétale), mel* (miel), coco-glucoside (tensioactif non ionique issu du coco et du glucose), glyceryl oleate (tensioactif non ionique issu du coprah, huile de tournesol, glucose et glycérine végétale), simmondsia chinensis seed oil* (huile de jojoba bio), hydrolyzed wheat protein (peptides de blé), parfum (parfum 100% d'origine naturelle), coconut alcohol (alcool issu du coco), sodium sulfate (sel), dehydroacetic acid, sodium benzoate, benzyl alcohol (agents de conservation), linalol, limonene, citronellol (composants naturellement présents dans le parfum).\r\n\r\n*Ingrédient issu de l'Agriculture Biologique",
-   "scans": 5
-  },
-  {
-   "ean": "3178040675278",
-   "nom": "Fa Men extreme cool douchegel",
-   "marque": "Fa",
-   "inci": "Aqua (Water, Eau),Sodium Laureth Sulfate,Cocamidopropyl Betaine,Sodium Chloride,Glyceryl Laurate,Menthol,Parfum (Fragrance),Benzophenone-4,Tetrasodium EDTA,Sodium Hydroxide,Citric Acid,Hexyl Cinnamal,Linalool,Sodium Benzoate,Benzyl Alcohol,CI 42090 (Blue 1),CI 19140 (Yellow 5)",
-   "scans": 5
-  },
-  {
-   "ean": "3140100143089",
-   "nom": "Shampooing Stop Pellicules Classique Gras",
-   "marque": "Petrole Hahn",
-   "inci": "AQUA/WATER/EAU, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, ZINC PYRITHIONE, PEG-40 HYDROGENATED CASTOR OIL, ACRYLATES COPOLYMER, PARFUM (FRAGRANCE), GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, LIMONENE, DMDM HYDANTOIN, CITRUS AURANTIUM DULCIS (ORANGE) PEEL OIL, CITRUS AURANTIUM BERGAMIA (BERGAMOT) PEEL OIL, CITRUS LIMON (LEMON) PEEL OIL, LINALOOL, PANTHENOL, HEXYL CINNAMAL, CITRAL, HYDROXYISOHEXYL 3-CYCLOHEXENE CARBOXALDEHYDE, YELLOW 5 (CI 19140), GREEN 5 (CI 61570), GERANIOL, CITRIC ACID, SODIUM HYDROXIDE, LAURETH-2, (F01)",
    "scans": 5
   },
   {
@@ -319,38 +319,10 @@
    "scans": 4
   },
   {
-   "ean": "3560070947485",
-   "nom": "Carrefour Shampooing fortifiant aux œufs",
-   "marque": "Carrefour",
-   "inci": "AQUA, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, DISODIUM COCOAMPHODIACETATE, PHENOXYETHANOL, LAURETH-3, PARFUM, GLYCOL DISTEARATE, PEG-200 HYDROGENATED GLYCEYL PALMATE, LAURETH-4, SODIUM BENZOATE, PEG-40 HYDROGENATED CASTOR OIL, CITRIC ACID, OVUM, PEG-7 GLYCERYL COCOATE, COCAMIDOPROPYL BETAINE, PANTHENOL, PROPYLENE GLYCOL, POLYQUATERNIUM-10, HEXYL CINNAMAL, GLYCERIN, COUMARIN, FORMIC ACID, CI 47005, SODIUM ACETATE, SODIUM HYDROXIDE, ISOPROPYL ALCOHOL, CI 14700.",
-   "scans": 3
-  },
-  {
-   "ean": "3760346072747",
-   "nom": "Shampoing nourrissant à éco-recharger",
-   "marque": "900.care",
-   "inci": "Sodium Cocoyl Isethionate, Sodium Cocoyl Glutamate,Hydroxypropyltrimonium Inulin, Citric Acid, Sodium Bicarbonate, Algin, Potassium Sorbate, Sodium Benzoate, Xanthan Gum, Sodium Methyl Oleoyl Taurate, Erythritol, Sodium Gluconate, Parfum, Aqua, Sodium Citrate, Sodium Chloride, Diutan Gum, Prunus Armeniaca Fruit Extract, Helianthus Annuus Seed Oil, Maltodextrin, Biosaccharide Gum-1",
-   "scans": 3
-  },
-  {
    "ean": "4017645036949",
    "nom": "Shampooing soin brillance",
    "marque": "Logona",
    "inci": "Aqua (water), Coco Glucoside, Alcohol*, Glycerin, Disodium Cocoyl Glutamate, Sodium Cocoyl Glutamate, Sodium PCA, Xanthan Gum, Glyceryl Oleate, Citric Acid, Urtica Dioica (Nettle) Extract*, Phytic Acid, Levulinic Acid, Sodium Levulinate, Tocopherol, Hydrogenated Palm Glycerides Citrate, Lecithin, Ascorbyl Palmitate, Parfum (Fragrance)**, Limonene**, Linalool**\n* issu de l’agriculture biologique",
-   "scans": 3
-  },
-  {
-   "ean": "3564700718490",
-   "nom": "shampooing extra-doux Nateïs au Beurre de Karité & Huile d'Avocat",
-   "marque": "Marque Repère",
-   "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Hexyl Glucoside, Coco-Glucoside, Glycol Distearate, Laureth-4, Parfum, Polyquaternium-10, Sodium Benzoate, Citric Acid, Tetrasodium Glutamate Diacetate, Polysorbate 20, Triamino Acetyl Hydroxypropyl Hexyl Dimethicone, PEG-40 Hydrogenated Castor Oil, Butylene Glycol, Hexyl Cinnamal, Persea Gratissima Oil, Copernicia Cerifera Cera, Hydrogenated Palm Glycerides Citrate, Sodium Hydroxide",
-   "scans": 3
-  },
-  {
-   "ean": "3178040669536",
-   "nom": "Syoss Color Protect Shampooing",
-   "marque": "Syoss",
-   "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betain, Sodium Chloride, Amodimethicone/Morpholinomethyl Silsesquioxane Copolymer, Hydrolyzed Keratin, Prunus Armeniaca Kernel Oil, Panthenol, PEG-7 Glyceryl Cocoate, Disodium Cocoamphodiacetate, Glycol Distearate, Citric Acid, Sodium Benzoate, Cocamide MEA, Dimethicone, Laureth-4, PEG-40 Hydrogenated Castor Oil, Parfum, Guar Hydroxypropyltrimonium Chloride, Hydrogenated Castor Oil, PEG-120 Methyl Glucose Dioleate, Linalool, Glycerin, Trideceth-5, Laureth-23, Benzyl Alcohol, Limonene, Propylene Glycol, Mica, CI 77891.",
    "scans": 3
   },
   {
@@ -368,24 +340,31 @@
    "scans": 3
   },
   {
-   "ean": "3564700718513",
-   "nom": "Shampooing extra-doux antipelliculaire",
-   "marque": "Marque Repère",
-   "inci": "AQUA, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, DISODIUM COCOAMPHODIACETAL LAURETH-3 PARFUM, PIROCTONE OLAMINE, CITRIC ACID POTASSIUM SORBATE, NIACINAMIDE, POLYQUATERNIUM O METHYLISOTHIAZOLINONE, SODIUM HYDROXIDE CI 42090 CI 28440.",
-   "scans": 3
-  },
-  {
-   "ean": "3600551177861",
-   "nom": "Shampooing",
-   "marque": "Dessange",
-   "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, GLYCOL DISTEARATE, SODIUM CHLORIDE, COCAMIDOPROPYL BETAINE, DIMETHICONE, COCAMIDE MEA, STEARETH-6, FUMARIC ACID, CARBOMER, AMODIMETHICONE, TRIDECETH-10, TRIDECETH-3, CAMELLIA OLEIFERA SEED OIL, ALPHA-ISOMETHYL IONONE, SODIUM BENZOATE, SODIUM HYDROXIDE, SALICYLIC ACID, 2-OLEAMIDO-1,3-OCTADECANEDIOL, COUMARIN, PHENOXYETHANOL, COCO-BETAINE, TOCOPHEROL, CITRIC ACID, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, CITRONELLOL, ACETIC ACID, HEXYLENE GLYCOL, BENZYL SALICYLATE, BENZYL BENZOATE, BENZYL ALCOHOL, PEG-100 STEARATE, PARFUM / FRAGRANCE. (F.I.L. Z70058017/1).",
-   "scans": 3
-  },
-  {
    "ean": "4005900023346",
    "nom": "Power Shampoo Anti-pelliculaire",
    "marque": "Nivea",
    "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Laureth-9, PEG-3 Distearate, PEG-7 Glyceryl Cocoate, Piroctone Olamine, Climbazole, Undecylenamidopropyl Betaine, Bambusa Vulgaris Shoot Extract, Polyquaternium-7, Polyquaternium-10, Glycerin, Sodium Chloride, Citric Acid, PEG-40 Hydrogenated Castor Oil, PEG-200 Hydrogenated Glyceryl Palmate, Propylene Glycol, Sodium Benzoate, Sodium Salicylate, Parfum.",
+   "scans": 3
+  },
+  {
+   "ean": "3245678589823",
+   "nom": "Shampoing antipelliculaire",
+   "marque": "Auchan",
+   "inci": "Aqua, Sodium Laureth Sulfate, Sodium Chloride, Cocamidopropyl Betaine, PEG-7 Glyceryl Cocoate, Parfum, Climbazole, Citric Acid, Sodium Benzoate, Potassium Sorbate, Polyquaternium-10, CI 42090",
+   "scans": 3
+  },
+  {
+   "ean": "3760346072747",
+   "nom": "Shampoing nourrissant à éco-recharger",
+   "marque": "900.care",
+   "inci": "Sodium Cocoyl Isethionate, Sodium Cocoyl Glutamate,Hydroxypropyltrimonium Inulin, Citric Acid, Sodium Bicarbonate, Algin, Potassium Sorbate, Sodium Benzoate, Xanthan Gum, Sodium Methyl Oleoyl Taurate, Erythritol, Sodium Gluconate, Parfum, Aqua, Sodium Citrate, Sodium Chloride, Diutan Gum, Prunus Armeniaca Fruit Extract, Helianthus Annuus Seed Oil, Maltodextrin, Biosaccharide Gum-1",
+   "scans": 3
+  },
+  {
+   "ean": "3564700718513",
+   "nom": "Shampooing extra-doux antipelliculaire",
+   "marque": "Marque Repère",
+   "inci": "AQUA, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, DISODIUM COCOAMPHODIACETAL LAURETH-3 PARFUM, PIROCTONE OLAMINE, CITRIC ACID POTASSIUM SORBATE, NIACINAMIDE, POLYQUATERNIUM O METHYLISOTHIAZOLINONE, SODIUM HYDROXIDE CI 42090 CI 28440.",
    "scans": 3
   },
   {
@@ -396,17 +375,24 @@
    "scans": 3
   },
   {
-   "ean": "3250391151905",
-   "nom": "Shampooing très doux Lait de Bambou Pêche Blanche",
-   "marque": "Labell",
-   "inci": "AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, PEG-7 GLYCERYL COCOATE, DISODIUM LAURETH SULFOSUCCINATE, SODIUM CHLORIDE, GLYCERIN, PEG-4 RAPESEEDAMIDE, DIMETHICONE, PARFUM, STYRENE/ACRYLATES COPOLYMER, CETYL ALCOHOL, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, PEG/PPG-14/4 DIMETHICONE, TETRASODIUM EDTA, PANTHENOL, LAURETH-8, SODIUM BENZOATE, BENZYL ALCOHOL, PRUNUS PERSICA FRUIT EXTRACT, BENZOIC ACID, DEHYDROACETIC ACID, PHENOXYETHANOL, PROPYLENE GLYCOL, POTASSIUM SORBATE, SODIUM LAURYL SULFATE, BAMBUSA VULGARIS SHOOT EXTRACT, SINE ADIPE LAC, SUCCINOGLYCAN, PANTOLACTONE, CITRIC ACID, METHYLCHLOROISOTHIAZOLINONE, METHYLISOTHIAZOLINONE, SODIUM HYDROXIDE, PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE, MAGNESIUM NITRATE, MAGNESIUM CHLORIDE",
+   "ean": "3560070947485",
+   "nom": "Carrefour Shampooing fortifiant aux œufs",
+   "marque": "Carrefour",
+   "inci": "AQUA, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, DISODIUM COCOAMPHODIACETATE, PHENOXYETHANOL, LAURETH-3, PARFUM, GLYCOL DISTEARATE, PEG-200 HYDROGENATED GLYCEYL PALMATE, LAURETH-4, SODIUM BENZOATE, PEG-40 HYDROGENATED CASTOR OIL, CITRIC ACID, OVUM, PEG-7 GLYCERYL COCOATE, COCAMIDOPROPYL BETAINE, PANTHENOL, PROPYLENE GLYCOL, POLYQUATERNIUM-10, HEXYL CINNAMAL, GLYCERIN, COUMARIN, FORMIC ACID, CI 47005, SODIUM ACETATE, SODIUM HYDROXIDE, ISOPROPYL ALCOHOL, CI 14700.",
    "scans": 3
   },
   {
-   "ean": "3600550806700",
-   "nom": "Shampooing déjaunisseur Âge Sublime Blanc Chic",
+   "ean": "3564700718490",
+   "nom": "shampooing extra-doux Nateïs au Beurre de Karité & Huile d'Avocat",
+   "marque": "Marque Repère",
+   "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Glycerin, Hexyl Glucoside, Coco-Glucoside, Glycol Distearate, Laureth-4, Parfum, Polyquaternium-10, Sodium Benzoate, Citric Acid, Tetrasodium Glutamate Diacetate, Polysorbate 20, Triamino Acetyl Hydroxypropyl Hexyl Dimethicone, PEG-40 Hydrogenated Castor Oil, Butylene Glycol, Hexyl Cinnamal, Persea Gratissima Oil, Copernicia Cerifera Cera, Hydrogenated Palm Glycerides Citrate, Sodium Hydroxide",
+   "scans": 3
+  },
+  {
+   "ean": "3600551177861",
+   "nom": "Shampooing",
    "marque": "Dessange",
-   "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, COCO-BETAINE, GLYCOL DISTEARATE, CI 60730 / EXT. VIOLET 2, COCAMIDE MIPA, LINALOOL, ASPARTIC ACID, FUMARIC ACID, CARBOMER, GLYCINE, DIMETHICONE, SODIUM BENZOATE, SALICYLIC ACID, SODIUM HYALURONATE, ARGININE, SODIUM HYDROXIDE, MAGNESIUM ACETATE, PHENOXYETHANOL, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, HYDROXYPROPYLTRIMONIUM HYDROLYZED WHEAT PROTEIN, CITRIC ACID, GLUTAMIC ACID, HEXYLENE GLYCOL, BENZYL SALICYLATE, BENZYL ALCOHOL, PARFUM / FRAGRANCE. C178705/1.",
+   "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, GLYCOL DISTEARATE, SODIUM CHLORIDE, COCAMIDOPROPYL BETAINE, DIMETHICONE, COCAMIDE MEA, STEARETH-6, FUMARIC ACID, CARBOMER, AMODIMETHICONE, TRIDECETH-10, TRIDECETH-3, CAMELLIA OLEIFERA SEED OIL, ALPHA-ISOMETHYL IONONE, SODIUM BENZOATE, SODIUM HYDROXIDE, SALICYLIC ACID, 2-OLEAMIDO-1,3-OCTADECANEDIOL, COUMARIN, PHENOXYETHANOL, COCO-BETAINE, TOCOPHEROL, CITRIC ACID, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, CITRONELLOL, ACETIC ACID, HEXYLENE GLYCOL, BENZYL SALICYLATE, BENZYL BENZOATE, BENZYL ALCOHOL, PEG-100 STEARATE, PARFUM / FRAGRANCE. (F.I.L. Z70058017/1).",
    "scans": 3
   },
   {
@@ -431,10 +417,45 @@
    "scans": 3
   },
   {
+   "ean": "3600550806700",
+   "nom": "Shampooing déjaunisseur Âge Sublime Blanc Chic",
+   "marque": "Dessange",
+   "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, SODIUM CHLORIDE, COCO-BETAINE, GLYCOL DISTEARATE, CI 60730 / EXT. VIOLET 2, COCAMIDE MIPA, LINALOOL, ASPARTIC ACID, FUMARIC ACID, CARBOMER, GLYCINE, DIMETHICONE, SODIUM BENZOATE, SALICYLIC ACID, SODIUM HYALURONATE, ARGININE, SODIUM HYDROXIDE, MAGNESIUM ACETATE, PHENOXYETHANOL, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, HYDROXYPROPYLTRIMONIUM HYDROLYZED WHEAT PROTEIN, CITRIC ACID, GLUTAMIC ACID, HEXYLENE GLYCOL, BENZYL SALICYLATE, BENZYL ALCOHOL, PARFUM / FRAGRANCE. C178705/1.",
+   "scans": 3
+  },
+  {
+   "ean": "3250391151905",
+   "nom": "Shampooing très doux Lait de Bambou Pêche Blanche",
+   "marque": "Labell",
+   "inci": "AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, PEG-7 GLYCERYL COCOATE, DISODIUM LAURETH SULFOSUCCINATE, SODIUM CHLORIDE, GLYCERIN, PEG-4 RAPESEEDAMIDE, DIMETHICONE, PARFUM, STYRENE/ACRYLATES COPOLYMER, CETYL ALCOHOL, GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, PEG/PPG-14/4 DIMETHICONE, TETRASODIUM EDTA, PANTHENOL, LAURETH-8, SODIUM BENZOATE, BENZYL ALCOHOL, PRUNUS PERSICA FRUIT EXTRACT, BENZOIC ACID, DEHYDROACETIC ACID, PHENOXYETHANOL, PROPYLENE GLYCOL, POTASSIUM SORBATE, SODIUM LAURYL SULFATE, BAMBUSA VULGARIS SHOOT EXTRACT, SINE ADIPE LAC, SUCCINOGLYCAN, PANTOLACTONE, CITRIC ACID, METHYLCHLOROISOTHIAZOLINONE, METHYLISOTHIAZOLINONE, SODIUM HYDROXIDE, PENTAERYTHRITYL TETRA-DI-T-BUTYL HYDROXYHYDROCINNAMATE, MAGNESIUM NITRATE, MAGNESIUM CHLORIDE",
+   "scans": 3
+  },
+  {
+   "ean": "3178040669536",
+   "nom": "Syoss Color Protect Shampooing",
+   "marque": "Syoss",
+   "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betain, Sodium Chloride, Amodimethicone/Morpholinomethyl Silsesquioxane Copolymer, Hydrolyzed Keratin, Prunus Armeniaca Kernel Oil, Panthenol, PEG-7 Glyceryl Cocoate, Disodium Cocoamphodiacetate, Glycol Distearate, Citric Acid, Sodium Benzoate, Cocamide MEA, Dimethicone, Laureth-4, PEG-40 Hydrogenated Castor Oil, Parfum, Guar Hydroxypropyltrimonium Chloride, Hydrogenated Castor Oil, PEG-120 Methyl Glucose Dioleate, Linalool, Glycerin, Trideceth-5, Laureth-23, Benzyl Alcohol, Limonene, Propylene Glycol, Mica, CI 77891.",
+   "scans": 3
+  },
+  {
+   "ean": "3564700718421",
+   "nom": "Shampooing extra-doux Fleur de tilleul, Pomme verte",
+   "marque": "Nateïs",
+   "inci": "AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, PARFUM, PEG-7 GLYCERYL COCOATE, SODIUM CHLORIDE, HEXYLENE GLYCOL, SODIUM BENZOATE, POLYQUATERNIUM-10, CITRIC ACID, POTASSIUM SORBATE, BENZOTRIAZOLYL DODECYL P-CRESOL, LINALOOL, GLYCERIN, BUTYLENE GLYCOL, CITRONELLOL, GERANIOL, TILIA CORDATA FLOWER EXTRACT, PYRUS MALUS FRUIT EXTRACT, CI 19140, SODIUM HYDROXIDE.",
+   "scans": 2
+  },
+  {
    "ean": "3560070627950",
    "nom": "Ultra Repair Shampooing régénérant",
    "marque": "Carrefour",
    "inci": "AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, GLYCOL DISTEARATE, PARFUM, PROPYLENE GLYCOL, PANTHENOL, DIMETHICONE PROPYL PG-BETAINE, LAURETH-4, POLYQUATERNIUM-10, HYDROLYZED VEGETABLE PROTEIN PG-PROPYL SILANETRIOL, PEG-200 HYDROGENATED GLYCERYL PALMATE, STYRENE/ACRYLATES COPOLYMER, PEG-7 GLYCERYL COCOATE, SODIUM HYDROXIDE, MAGNESIUM NITRATE, FORMIC ACID, POTASSIUM SORBATE, SODIUM BENZOATE, MAGNESIUM CHLORIDE, CITRIC ACID, METHYLCHLOROISOTHIAZOLINONE, METHYLISOTHIAZOLINONE",
+   "scans": 2
+  },
+  {
+   "ean": "3468080155053",
+   "nom": "Shampooing 2 en 1 ultra démêlant",
+   "marque": "Corine de Farme",
+   "inci": "Aqua, Sodium Laureth Sulfate, Coco-Betaine, Sodium Chloride, Glycerin, Parfum, Citric Acid, Sodium Benzoate, Guar Hydroxypropyltrimonium Chloride, Potassium Sorbate, Panthenol, Sodium Hydroxide.",
    "scans": 2
   },
   {
@@ -452,17 +473,17 @@
    "scans": 2
   },
   {
-   "ean": "3140100323047",
-   "nom": "Biorene Argent Shampooing déjaunissant intensif",
-   "marque": "Biorene",
-   "inci": "AQUA/WATER/EAU, SODIUM LAURETH SULFATE, PEG-4 RAPESEEDAMIDE, GLYCERIN, COCAMIDOPROPYL BETAINE, EXT. VIOLET 2 (CI 60730), GLYCOL DISTEARATE, COCAMIDE MEA, PARFUM (FRAGRANCE), POLYQUATERNIUM-7, DMDM HYDANTOIN, LAURETH-10, LINALOOL, CITRONELLOL, HEXYL CINNAMAL, BENZOIC ACID, HC BLUE NO. 2, LIMONENE, ALPHA-ISOMETHYL IONONE, CITRIC ACID, SODIUM CHLORIDE, (F03).",
-   "scans": 2
-  },
-  {
    "ean": "3600522992455",
    "nom": "Elseve Nutri-gloss Luminizer Shampooing haute brillance",
    "marque": "L'Oréal Paris",
    "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, COCO-BETAINE, COCAMIDE MIPA, SODIUM CHLORIDE, LACTIC ACID, SODIUM BENZOATE, HYDROLYZED SILK, SODIUM HYDROXIDE, PPG-5-CETETH-20, PEG-55 PROPYLENE GLYCOL OLEATE, POLYQUATERNIUM-10, SALICYLIC ACID, LIMONENE, LINALOOL, BENZYL ALCOHOL, AMODIMETHICONE, PROPYLENE GLYCOL, ALPHA-ISOMETHYL IONONE, CITRIC ACID, CITRONELLOL, LAURETH-5, CARBOXYLIC ACID, HEXYL CINNAMAL, GLYCOLIC ACID, PARFUM / FRAGRANCE. (F.I.L C171369/3)",
+   "scans": 2
+  },
+  {
+   "ean": "3140100323047",
+   "nom": "Biorene Argent Shampooing déjaunissant intensif",
+   "marque": "Biorene",
+   "inci": "AQUA/WATER/EAU, SODIUM LAURETH SULFATE, PEG-4 RAPESEEDAMIDE, GLYCERIN, COCAMIDOPROPYL BETAINE, EXT. VIOLET 2 (CI 60730), GLYCOL DISTEARATE, COCAMIDE MEA, PARFUM (FRAGRANCE), POLYQUATERNIUM-7, DMDM HYDANTOIN, LAURETH-10, LINALOOL, CITRONELLOL, HEXYL CINNAMAL, BENZOIC ACID, HC BLUE NO. 2, LIMONENE, ALPHA-ISOMETHYL IONONE, CITRIC ACID, SODIUM CHLORIDE, (F03).",
    "scans": 2
   },
   {
@@ -473,10 +494,10 @@
    "scans": 2
   },
   {
-   "ean": "3250391375349",
-   "nom": "Shampooing extra doux Camomille & Germes de blé cheveux blonds",
-   "marque": "Netto",
-   "inci": "AQUA, SODIUM LAURETH SULFATE, DISODIUM COCOAMPHODIACETATE, SODIUM CHLORIDE, GLYCERIN, COCAMIDOPROPYL BETAINE, PARFUM, PEG-60 ALMOND GLYCERIDES, CITRIC ACID, PANTHENOL, POLYQUATERNIUM-10, PROPYLENE GLYCOL, BENZYL SALICYLATE, 2-BROMO-2-NITROPROPANE-1,3-DIOL, TETRASODIUM EDTA, EUGENOL, LINALOOL, PEG-40 HYDROGENATED CASTOR OIL, TRITICUM VULGARE GERM EXTRACT, PANTOLACTONE, POTASSIUM SORBATE, BISABOLOL, TRIDECETH-9, TRITICUM VULGARE GERM OIL, SODIUM BENZOATE, CI 19140, CI 16255",
+   "ean": "3489940070569",
+   "nom": "Shampooing & douche miel bio",
+   "marque": "Ce'Bio",
+   "inci": "Aqua, Sodium Coco-Sulfate. Lavandula Angustifolia (Lavender) Water Chamomilla Recutita (Matricaria) Extract&quot;, Coco-Glucoside, Coco-Betaine, Mel (Honey)&quot;, Alcohol**, Glycerin, Parfum*, Potassium Sorbate, Sodium Dehydroacetate, Sodium Chloride, Citric Acid, Limonène",
    "scans": 2
   },
   {
@@ -484,34 +505,6 @@
    "nom": "Lavandin Concoction apaisante Shampooing",
    "marque": "",
    "inci": "AQUA / WATER SODIUM C14-16 OLEFIN SULFONATE, COCAMIDE MEA, GLYCERIN, COCAMIDOPROPYL BETAINE, GLYCOL DISTEARATE, SODIUM LAUROYL SARCOSINATE, PARFUM / FRAGRANCE, HEXYLENE GLYCOL, COCO-BETAINE, COCOS NUCIFERA OIL/COCONUT OIL, SODIUM BENZOATE, SODIUM CHLORIDE, HYDROXYPROPYL GUAR HYDROXYPROPYLTRIMONIUM CHLORIDE, SODIUM CITRATE, SODIUM HYDROXIDE, PEG-55 PROPYLENE GLYCOL OLEATE, SALICYLIC ACID, POLYQUATERNIUM-7, LINALOOL, BENZOIC ACID, BENZYL ALCOHOL, PROPYLENE GLYCOL, CARBOMER, GERANIOL, TETRASODIUM EDTA, CITRONELLOL, CITRIC ACID, LAVANDULA HYBRIDA OIL, HEXYLENE GLYCOL, GLYCINE SOJA OIL / SOYBEAN OIL. (F.IL C213105/1).",
-   "scans": 2
-  },
-  {
-   "ean": "26023229",
-   "nom": "Man men's care Shampooing Douche 3 en 1 Ocean",
-   "marque": "Mc Bride",
-   "inci": "AQUA, SODIUM LAURETH SULFATE, COCAMIDOPROPYL BETAINE, SODIUM CHLORIDE, PARFUM, DECYL GLUCOSIDE, PEG-7 GLYCERYL COCOATE, POLYQUATERNIUM-7, MENTHOL, BENZOPHENONE-3, BENZYL ALCOHOL, CITRIC ACID, LINALOOL, TETRASODIUM EDTA, BENZYL SALICYLATE, BUTYLPHENYL METHYLPROPIONAL, SODIUM BENZOATE, LIMONENE, METHYLCHLOROISOTHIAZOLINONE, METHYLISOTHIAZOLINONE, SODIUM HYDROXIDE, CI 42090, CI 19140",
-   "scans": 2
-  },
-  {
-   "ean": "4005900127013",
-   "nom": "Active Clean Gel douche Charbon Actif",
-   "marque": "Nivea",
-   "inci": "Aqua, Sodium Laureth Sulfate, Cocamidopropyl Betaine, Acrylates Copolymer, PEG-7 Glyceryl Cocoate, Glycerin, Sodium Chloride, PEG-3 Distearate, PEG-200 Hydrogenated Glyceryl Palmate, PEG-40 Hydrogenated Castor Oil, Trisodium EDTA, Citric Acid, Phenoxyethanol, Methylparaben, Ethylparaben, Sodium Benzoate, Linalool, Limonene, Coumarin, Butylphenyl Methylpropional, Citral, Geraniol, Citronellol, Parfum, CI 77266 (Carbon Black)",
-   "scans": 2
-  },
-  {
-   "ean": "3178040429628",
-   "nom": "Gliss Shampooing - Color et Brillance",
-   "marque": "Schwarzkopf",
-   "inci": "AQUA, SODIUM LAURETH SULFATE, CO BETAINE, SODIUM CHLORIDE, SODIUM BENZOATE, PARFUM CADD GLYCERIN, POLYQUATERNIUM-10, HEXYL CINNAMAL CITRANTUN DULCIS FRUIT EXTRACT, ROSMARINUS OFFICINALIS LEAF EXTRA TASSIUM SORBATE, CI 19140, C 20470, SODIUM HYDROXIDE Interdis - TSA 91431-91343 MASSY Cedex-France N'Cristal 09 69 39 7000 B Tel: 0800/9.10.11 Numero verde 800-450650 1+03 PET1 PPS PLASTICA Per conferma consulta 12022 regola Made in France ME 12 M 24 235 003 250 mle EMB 611690 3 560070 968893",
-   "scans": 2
-  },
-  {
-   "ean": "3245678589823",
-   "nom": "Shampoing antipelliculaire",
-   "marque": "Auchan",
-   "inci": "Aqua, Sodium Laureth Sulfate, Sodium Chloride, Cocamidopropyl Betaine, PEG-7 Glyceryl Cocoate, Parfum, Climbazole, Citric Acid, Sodium Benzoate, Potassium Sorbate, Polyquaternium-10, CI 42090",
    "scans": 2
   }
  ],
@@ -524,6 +517,24 @@
    "categories": "en:hair-oils",
    "source": "carnet-enrichi",
    "n": 3
+  },
+  {
+   "ean": "3600551172354",
+   "nom": "Shampoing 2 EN 1 ultra démêlant à l'amande douce",
+   "marque": "Dop",
+   "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, PEG-200 HYDROGENATED GLYCERYL PALMATE, COCO-BETAINE, SODIUM CHLORIDE, SORBIC ACID, GLYCERIN, SODIUM BENZOATE, SODIUM HYDROXIDE, ARGILLA / MAGNESIUM ALUMINUM SILICATE, PRUNUS AMYGDALUS DULCIS FRUIT EXTRACT / SWEET ALMOND FRUIT EXTRACT, PROPYLENE GLYCOL, CITRIC ACID, CITRUS AURANTIUM AMARA FLOWER EXTRACT / BITTER ORANGE FLOWER EXTRACT, XANTHAN GUM, POLYSORBATE 20, HEXYLENE GLYCOL, POLYQUATERNIUM-10, PEG-7 GLYCERYL COCOATE, PARFUM / FRAGRANCE",
+   "categories": "en:shampoos,en:2-in-1-shampoos",
+   "source": "carnet-enrichi",
+   "n": 2
+  },
+  {
+   "ean": "3574661768403",
+   "nom": "Shampoing Expert réparation à l'huile de jojoba bio cheveux cassants",
+   "marque": "Le Petit Marseillais",
+   "inci": "Aqua, Ammonium Lauryl Sulfate, Cocamidopropyl Betaine, Glycerin, Sodium Chloride, Parfum, Sodium Benzoate, Carbomer, Polyquaternium-10, Glycol Distearate, Starch Hydroxypropyltrimonium Chloride, Sodium Hydroxide, Citric Acid, Sodium Lactate, Lactic acid, Urea, Simmondsia Chinensis Seed Oil, Benzoic Acid",
+   "categories": "en:shampoos",
+   "source": "carnet-enrichi",
+   "n": 2
   },
   {
    "ean": "3600541221604",
@@ -542,6 +553,24 @@
    "categories": "en:shampoos",
    "source": "carnet-enrichi",
    "n": 2
+  },
+  {
+   "ean": "3355312146401",
+   "nom": "Mon Shampoing Solide",
+   "marque": "Secrets De Provence",
+   "inci": "Disodium Lauryl Sulfosuccinate, Cetearyl Alcohol, Triticum Vulgare (Wheat) Starch*, Hydrogenated Castor Oil, Glycerin, Stearic Acid, Coco-Glucoside, Cocamidopropyl Betaine, Butyrospermum Parkii (Shea) Butter, Argania Spinosa Kernel Oil, Bentonite, Parfum (Fragrance), Sodium Chloride, Illite, Kaolin, Aqua (Water), Quartz, Limonene, Linalool, Geraniol",
+   "categories": "en:hair,en:shampoos,en:dry-shampoos",
+   "source": "obf",
+   "n": 1
+  },
+  {
+   "ean": "3286010022042",
+   "nom": "Shampooing Extra Doux",
+   "marque": "Naturel Moi",
+   "inci": "COCAMIDOPROPYL BETAINE, SODIUM COCOYL ISETHIONATE, GLYCERIN, COCO-GLUCOSIDE, GLYCERYL OLEATE, SODIUM CHLORIDE, PARFUM, SODIUM BENZOATE, CITRIC ACID, SODIUM HYDROXIDE, POTASSIUM SORBATE, PRUNUS AMYGDALUS DULCIS OIL, TOCOPHEROL, HYDROGENATED PALM GLYCERIDES CITRATE",
+   "categories": "en:hair,en:shampoos",
+   "source": "obf",
+   "n": 1
   },
   {
    "ean": "4017645036871",
@@ -643,15 +672,6 @@
    "n": 1
   },
   {
-   "ean": "3600551172354",
-   "nom": "Shampoing 2 EN 1 ultra démêlant à l'amande douce",
-   "marque": "Dop",
-   "inci": "AQUA / WATER, SODIUM LAURETH SULFATE, PEG-200 HYDROGENATED GLYCERYL PALMATE, COCO-BETAINE, SODIUM CHLORIDE, SORBIC ACID, GLYCERIN, SODIUM BENZOATE, SODIUM HYDROXIDE, ARGILLA / MAGNESIUM ALUMINUM SILICATE, PRUNUS AMYGDALUS DULCIS FRUIT EXTRACT / SWEET ALMOND FRUIT EXTRACT, PROPYLENE GLYCOL, CITRIC ACID, CITRUS AURANTIUM AMARA FLOWER EXTRACT / BITTER ORANGE FLOWER EXTRACT, XANTHAN GUM, POLYSORBATE 20, HEXYLENE GLYCOL, POLYQUATERNIUM-10, PEG-7 GLYCERYL COCOATE, PARFUM / FRAGRANCE",
-   "categories": "en:shampoos,en:2-in-1-shampoos",
-   "source": "carnet-enrichi",
-   "n": 1
-  },
-  {
    "ean": "8700216280044",
    "nom": "Head & Shoulders Pure Intense Détox Du Cuir Chevelu Shampooing",
    "marque": "Head & Shoulders",
@@ -675,15 +695,6 @@
    "marque": "Kérastase",
    "inci": "AQUA / WATER / EAU, ALCOHOL DENAT., AMMONIUM POLYACRYLOYLDIMETHYL TAURATE, CITRIC ACID, PEG-40 HYDROGENATED CASTOR OIL, AMINOMETHYL PROPANOL, PIROCTONE OLAMINE, SQUALANE, SALICYLIC ACID, BIFIDA FERMENT LYSATE, LIMONENE, GLYCERIN, BENZYL SALICYLATE, BENZYL ALCOHOL, LINALOOL, CITRONELLOL, CITRAL, GERANIOL, ARTEMISIA UMBELLIFORMIS FLOWER EXTRACT, COUMARIN, PHENOXYETHANOL, SODIUM BENZOATE, POTASSIUM SORBATE, PARFUM / FRAGRANCE",
    "categories": "en:leave-in-conditioners",
-   "source": "carnet-enrichi",
-   "n": 1
-  },
-  {
-   "ean": "3574661768403",
-   "nom": "Shampoing Expert réparation à l'huile de jojoba bio cheveux cassants",
-   "marque": "Le Petit Marseillais",
-   "inci": "Aqua, Ammonium Lauryl Sulfate, Cocamidopropyl Betaine, Glycerin, Sodium Chloride, Parfum, Sodium Benzoate, Carbomer, Polyquaternium-10, Glycol Distearate, Starch Hydroxypropyltrimonium Chloride, Sodium Hydroxide, Citric Acid, Sodium Lactate, Lactic acid, Urea, Simmondsia Chinensis Seed Oil, Benzoic Acid",
-   "categories": "en:shampoos",
    "source": "carnet-enrichi",
    "n": 1
   },

@@ -118,7 +118,7 @@ def accueil():
     howh = "".join(f'<li><span class="n">{svg(HOW_ICO[i])}</span><span><small>Étape {n}</small>{E(t)}</span></li>' for i, (t, n) in enumerate(how))
     maj = ch["maj"].strftime("%d/%m/%Y")
     LCT = G["MODE_LANCEMENT"]
-    acc_guide = (f'{G["BIENTOT"]}<p class="small"><a href="/{EB}/">Découvrir les guides</a></p>' if LCT else f'<a class="btn" href="/{EB}/">Choisir mon guide</a>')
+    acc_guide = (f'<a class="btn btn-o" href="/{EB}/">Découvrir les guides</a>' if LCT else f'<a class="btn" href="/{EB}/">Choisir mon guide</a>')
     acc_cap = "" if LCT else ('<div class="rv" data-capture="accueil" data-titre="Le mini-guide gratuit" data-sous="« Les 5 erreurs qui abîment tes cheveux », 5 pages, dans ta boîte mail."></div>')
     acc_pop = "" if LCT else ('<div class="cap-pop" hidden role="dialog" aria-label="Mini-guide gratuit"><button type="button" class="pop-x" aria-label="Fermer">×</button>\n'
                               '<div data-capture="accueil-encart" data-titre="Avant de partir : le mini-guide gratuit" data-sous="Les 5 erreurs qui abîment tes cheveux, en 5 pages."></div></div>\n')
@@ -603,7 +603,10 @@ def mentions():
     h = """<p class="chapo">Les informations légales du site, la façon dont il gagne de l'argent, et ce que deviennent tes données.</p>
 <h2 id="editeur">Éditeur du site</h2>
 <p>Site : Carnet capillaire, carnetcapillaire.fr.</p>
-<p>Éditrice : en cours de création (micro-entreprise). Les informations légales (nom, statut, numéro SIRET, adresse de contact, directrice de la publication) seront ajoutées ici sous quelques jours.</p><!-- TODO : identité complète de l'éditrice dès l'immatriculation (loi pour la confiance dans l'économie numérique) -->
+<p>Éditrice : Clara Toutain, entrepreneuse individuelle (micro-entreprise), nom commercial Carnet capillaire.</p>
+<p>Immatriculée au RCS de Rouen sous le numéro 133 420 596.</p>
+<p>Directrice de la publication : Clara Toutain.</p>
+<p>Contact : par la <a href="/contact/">page contact</a>. L'adresse de l'entreprise est communiquée sur simple demande et figure au registre du commerce.</p>
 <h2 id="hebergeur">Hébergement</h2>
 <p>GitHub Inc., 88 Colin P. Kelly Jr. Street, San Francisco, CA 94107, États-Unis (service GitHub Pages).</p>
 <h2 id="affiliation">Liens affiliés : comment le site gagne de l'argent</h2>
@@ -623,7 +626,7 @@ def mentions():
 <li><strong>Les e-mails (mini-guide, résultat d'un test)</strong> :{MAIL_ETAT} seulement si tu remplis le formulaire et coches la case. On collecte ton e-mail, ton prénom si tu le donnes, la page et le test d'où tu viens, et le résultat du test que tu as demandé. But : t'envoyer ce que tu as demandé, puis 5 e-mails de conseils sur 10 jours et une lettre de temps en temps, avec parfois des liens affiliés signalés. Base légale : ton consentement. Tu confirmes ton adresse par un e-mail (double opt-in) et tu peux te désinscrire en un clic dans chaque e-mail. Durée : jusqu'à ta désinscription, et au plus 3 ans après ton dernier clic ou ta dernière ouverture. Ces données ne sont jamais vendues ni louées. {PRESTA_ETAT} Tu peux demander l'accès, la rectification ou la suppression de tes données via la page <a href="/contact/">contact</a>, et saisir la <a href="https://www.cnil.fr/fr/plaintes" rel="noopener" target="_blank">CNIL</a>. Responsable du traitement : l'éditrice du site (voir plus haut).</li>
 <li><strong>Stockage local</strong> : ton navigateur retient que tu as fermé l'encart du mini-guide ou la barre du test, et ton profil de cheveux (type, cuir chevelu, cheveux fins ou non) issu du quiz ou du scanner, pour ne pas te le redemander. Rien n'est envoyé. Tu l'effaces en vidant les données du site dans ton navigateur.</li>
 <li><strong>Aucun cookie</strong> n'est déposé par le site. La fréquentation est mesurée avec GoatCounter, un outil sans cookie qui ne collecte aucune donnée personnelle (pas d'adresse IP conservée, pas de suivi d'une page à l'autre) : il compte seulement les pages vues et les tests terminés.</li>
-<li><strong>Polices d'écriture</strong> : elles sont chargées depuis Google Fonts, ce qui transmet ton adresse IP à Google.</li><!-- TODO : héberger les polices sur le site -->
+<li><strong>Polices d'écriture</strong> : elles sont hébergées sur le site lui-même. Aucune requête n'est envoyée à Google Fonts.</li>
 <li>Quand tu cliques sur un lien affilié, la boutique concernée peut déposer ses propres cookies, selon sa politique.</li>
 <li>Pour toute question sur tes données : <a href="/contact/">contact</a>.</li></ul>
 <h2 id="propriete">Propriété intellectuelle</h2>

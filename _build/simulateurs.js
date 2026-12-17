@@ -100,8 +100,10 @@
   /* Offre en fin de résultat : LE guide du type détecté en premier (9 €), le pack en second (19 €).
      Prix et URL injectés par le build depuis _build/offres.json (window.CC_OFFRES), jamais écrits ici. */
   var OF = window.CC_OFFRES || null;
+  function LCT_OF() { return !!window.CC_LANCEMENT; }
   var BIENTOT = '<span class="bientot" aria-disabled="true">Bientôt disponible</span>';
   function offre(tid, texte, alt) {
+    if (LCT_OF()) return ""; // guides pas encore en vente : pas d'offre en fin de résultat
     if (!OF) return '<div class="res-cta"><p class="ctat">Pour aller plus loin</p><p><a href="' + EB + '">Les guides PDF des meilleurs produits pour ton type de cheveux</a></p></div>';
     var t = tid && OF.types[tid], a = alt && OF.types[alt], h = '<div class="res-cta res-offre"' + (t ? ' data-guide="' + tid + '"' : "") + ">";
     if (t) {
