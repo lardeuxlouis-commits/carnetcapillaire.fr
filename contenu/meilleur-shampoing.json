@@ -9,8 +9,8 @@
  "argent": true,
  "affilie": true,
  "dermato": true,
- "title": "Quel shampoing choisir ? Test gratuit et tableau par profil",
- "description": "Quel shampoing choisir : fais le test gratuit en 6 questions, puis lis le tableau cuir chevelu et longueurs. Aucune marque ne paie pour y figurer.",
+ "title": "Quel shampoing choisir ? Test gratuit en 6 questions",
+ "description": "Quel shampoing pour tes cheveux ? Fais le test gratuit en 6 questions, puis suis le tableau par profil : gras, sec, fins, bouclés. Aucune marque ne paie.",
  "h1": "Meilleur shampoing : comment choisir celui qui convient à tes cheveux",
  "chapo": "On cherche toutes « le meilleur shampoing », et la vraie réponse est un peu frustrante : il n'y en a pas un seul. Celui qui fait des miracles chez ta copine peut te laisser le cuir chevelu gras en une journée, ou les longueurs comme de la paille. La bonne nouvelle, c'est que la méthode pour choisir est simple. Le shampoing sert d'abord à laver ton cuir chevelu, donc on part de lui. Ensuite seulement, on regarde tes longueurs.",
  "photo_alt": "Plusieurs flacons de shampoing alignés au bord de la baignoire, de formules différentes",
@@ -87,6 +87,11 @@
        "Longueurs sèches ou colorées",
        "Shampoing doux, souvent sans sulfate, soin à chaque lavage",
        "[Shampoing sans sulfate](meilleur-shampoing-sans-sulfate)"
+      ],
+      [
+       "Cheveux ondulés, qui retombent vite",
+       "Shampoing léger, peu d'huiles, pour garder le mouvement",
+       "[Cheveux ondulés](cheveux-ondules)"
       ],
       [
        "Cheveux bouclés",
@@ -540,7 +545,8 @@
   "cuir-chevelu-qui-gratte",
   "quiz-type-de-cheveux",
   "tests-cheveux",
-  "ingredients-a-eviter-shampoing"
+  "ingredients-a-eviter-shampoing",
+  "cheveux-ondules"
  ],
  "sources": [
   {
@@ -560,6 +566,6 @@
    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32013R0655"
   }
  ],
- "maj": "2026-12-11",
+ "maj": "2026-12-20",
  "simulateur": "shampoing"
 }

@@ -9,8 +9,8 @@
  "argent": true,
  "affilie": true,
  "dermato": false,
- "title": "Cheveux secs : causes, routine et shampoing à choisir",
- "description": "Cheveux secs, rêches ou ternes : les vraies causes, la différence avec un cuir chevelu sec, une routine simple et 5 shampoings pour cheveux secs.",
+ "title": "Cheveux secs et rêches : causes, routine et 5 shampoings",
+ "description": "Cheveux secs, rêches ou ternes ? Les causes fréquentes, la différence avec un cuir chevelu sec, une routine en 6 gestes et 5 shampoings pour cheveux secs.",
  "h1": "Cheveux secs : d'où ça vient et comment les chouchouter",
  "chapo": "Des cheveux qui accrochent, qui manquent de brillance, qui gonflent au moindre souffle d'humidité : ce sont souvent des cheveux secs. Bonne nouvelle, c'est l'un des soucis qui répondent le mieux à une routine bien pensée. Je t'explique pourquoi ils sèchent, comment les distinguer d'un cuir chevelu sec ou de cheveux abîmés, et quel shampoing choisir.",
  "photo_alt": "Une femme qui touche ses longueurs bouclées et sèches, à la lumière du jour",
@@ -136,7 +136,7 @@
      "items": [
       "**Shampoing doux** sur le cuir chevelu, une à trois fois par semaine selon tes racines. Laisse la mousse glisser sur les longueurs sans les frotter.",
       "**Après-shampoing à chaque lavage**, sans exception, sur les longueurs et les pointes. Démêle à ce moment-là, avec les doigts ou un peigne à dents larges.",
-      "**Masque une fois par semaine**, à la place de l'après-shampoing, en le laissant poser 10 à 20 minutes. Mes idées sur la page [masque cheveux](masque-cheveux) et en version [maison](masque-cheveux-maison).",
+      "**Masque une fois par semaine**, à la place de l'après-shampoing, en le laissant poser 10 à 20 minutes. Mes idées sur la page [masque cheveux](masque-cheveux) et en version [maison](masque-cheveux-maison), par exemple au [gel d'aloe vera](aloe-vera-cheveux), qui hydrate de façon légère.",
       "**Soin sans rinçage (leave-in)** sur cheveux essorés, surtout si tu as des boucles.",
       "**Une goutte d'huile en finition**, sur les pointes uniquement, pour sceller. Ricin, coco ou autre, je compare sur ma page [huile de ricin](huile-de-ricin-cheveux).",
       "Séchage tiède, ou à l'air libre en serrant les cheveux dans une serviette en microfibre ou un tee-shirt, sans frotter."
@@ -376,7 +376,8 @@
   "masque-cheveux",
   "masque-cheveux-maison",
   "huile-de-ricin-cheveux",
-  "meilleur-shampoing"
+  "meilleur-shampoing",
+  "aloe-vera-cheveux"
  ],
  "sources": [
   {
@@ -396,5 +397,5 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6028999/"
   }
  ],
- "maj": "2026-12-11"
+ "maj": "2026-12-20"
 }

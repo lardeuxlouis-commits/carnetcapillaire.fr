@@ -9,8 +9,8 @@
  "argent": true,
  "affilie": true,
  "dermato": false,
- "title": "Masque pour cheveux : lequel choisir, comment l'appliquer",
- "description": "Masque pour les cheveux : hydratant, nourrissant ou protéiné selon ta porosité, le temps de pose, la bonne fréquence et 5 masques pour commencer.",
+ "title": "Masque pour les cheveux : lequel choisir, comment le poser",
+ "description": "Masque pour les cheveux : hydratant, nourrissant ou protéiné selon ta porosité, temps de pose, une à deux fois par semaine, et 5 masques pour commencer.",
  "h1": "Masque cheveux : lequel choisir et comment l'appliquer",
  "chapo": "Un masque peut vraiment changer le toucher de tes cheveux, à condition de prendre le bon et de bien l'appliquer. Entre après-shampoing, masque, soin sans rinçage, masque hydratant, nourrissant ou protéiné, on s'y perd vite. Je te fais le tri, simplement, pour que tu saches quoi acheter et quoi en faire.",
  "photo_alt": "Pot de masque capillaire ouvert à côté d'une serviette en microfibre et d'un peigne à dents larges",
@@ -367,6 +367,10 @@
   {
    "q": "Un masque peut-il réparer des cheveux abîmés ?",
    "r": "Il améliore le toucher et la brillance, mais l'effet est temporaire. Une fibre abîmée ne se reconstruit pas. La seule vraie solution, c'est de couper les pointes et de limiter les agressions."
+  },
+  {
+   "q": "Un masque pour cheveux, c'est aussi pour les hommes ?",
+   "r": "Oui. Le cheveu est la même fibre chez les hommes et les femmes, les règles sont donc les mêmes : un masque adapté à tes cheveux, sur les longueurs, pendant le temps de pose indiqué sur le pot. Sur cheveux courts, une petite noisette suffit. Si tes cheveux sont très courts, un après-shampoing léger fait souvent l'affaire."
   }
  ],
  "liens_internes": [
@@ -395,5 +399,5 @@
    "url": "https://eur-lex.europa.eu/legal-content/FR/TXT/?uri=CELEX:32013R0655"
   }
  ],
- "maj": "2026-12-11"
+ "maj": "2026-12-20"
 }

@@ -27,7 +27,7 @@
    "blocs": [
     {
      "type": "p",
-     "texte": "Les cheveux bouclés forment de vraies **spirales**, contrairement aux ondulés qui dessinent des S. Dans la classification popularisée par Andre Walker, on distingue trois sous-types, que tu peux comparer à des objets du quotidien :"
+     "texte": "Les cheveux bouclés forment de vraies **spirales**, contrairement aux [cheveux ondulés](cheveux-ondules) qui dessinent des S. Dans la classification popularisée par Andre Walker, on distingue trois sous-types, que tu peux comparer à des objets du quotidien :"
     },
     {
      "type": "tableau",
@@ -141,7 +141,7 @@
      "type": "liste",
      "items": [
       "**Leave-in ou crème** : apporte souplesse et hydratation. Idéal pour les boucles sèches et poreuses.",
-      "**Gel** : donne la tenue et la définition, limite les frisottis. Indispensable si l'air est humide.",
+      "**Gel** : donne la tenue et la définition, limite les frisottis. Indispensable si l'air est humide. Version légère : le [gel d'aloe vera](aloe-vera-cheveux), seul ou mélangé à ton gel.",
       "**Mousse** : tenue légère, parfaite pour les boucles fines ou 3A qui s'aplatissent vite.",
       "**Huile** : en finition, quelques gouttes sur les pointes. Elle ne remplace pas l'hydratation."
      ]
@@ -221,7 +221,9 @@
   "cheveux-frises",
   "quiz-type-de-cheveux",
   "methode-curly",
-  "definir-ses-boucles"
+  "definir-ses-boucles",
+  "cheveux-ondules",
+  "aloe-vera-cheveux"
  ],
  "sources": [
   {
@@ -241,5 +243,5 @@
    "url": "https://pubmed.ncbi.nlm.nih.gov/18078200/"
   }
  ],
- "maj": "2026-12-11"
+ "maj": "2026-12-20"
 }

@@ -53,7 +53,7 @@
     },
     {
      "type": "p",
-     "texte": "Si tes boucles sont plus larges, le guide des [cheveux bouclés](cheveux-boucles) te correspondra mieux. Si elles forment plutôt des zigzags très serrés, va voir celui des [cheveux crépus](cheveux-crepus). Et pour comprendre la classification complète, tout est expliqué dans [les types de cheveux](types-de-cheveux)."
+     "texte": "Si tes boucles sont plus larges, le guide des [cheveux bouclés](cheveux-boucles) te correspondra mieux. Si elles forment plutôt des zigzags très serrés, va voir celui des [cheveux crépus](cheveux-crepus). Et pour comprendre la classification complète, tout est expliqué dans [les types de cheveux](types-de-cheveux). Et si tes cheveux dessinent plutôt des S que des spirales, ce sont des [cheveux ondulés](cheveux-ondules)."
     }
    ]
   },
@@ -144,7 +144,7 @@
     },
     {
      "type": "p",
-     "texte": "Envie de faire maison ? Le [gel de lin](gel-de-lin-cheveux) définit joliment les frisures souples, et le bain d'[huile de coco](huile-de-coco-cheveux) avant le shampoing est un des rares gestes étudiés : il a limité la perte de protéines du cheveu en laboratoire."
+     "texte": "Envie de faire maison ? Le [gel de lin](gel-de-lin-cheveux) définit joliment les frisures souples, et le bain d'[huile de coco](huile-de-coco-cheveux) avant le shampoing est un des rares gestes étudiés : il a limité la perte de protéines du cheveu en laboratoire. Le [gel d'aloe vera](aloe-vera-cheveux), seul ou mélangé à ton gel sur cheveux trempés, donne aussi une tenue souple."
     }
    ]
   },
@@ -266,7 +266,9 @@
   "cheveux-boucles",
   "porosite-cheveux",
   "cuir-chevelu-qui-gratte",
-  "co-wash-cheveux"
+  "co-wash-cheveux",
+  "cheveux-ondules",
+  "aloe-vera-cheveux"
  ],
  "sources": [
   {
@@ -290,5 +292,5 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8138261/"
   }
  ],
- "maj": "2026-12-11"
+ "maj": "2026-12-20"
 }

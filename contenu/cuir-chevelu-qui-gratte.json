@@ -9,8 +9,8 @@
  "argent": false,
  "affilie": false,
  "dermato": true,
- "title": "Pellicules et cuir chevelu qui gratte : que faire ?",
- "description": "Pellicules sèches ou grasses, cuir chevelu qui gratte : les causes fréquentes, le bon rythme de lavage, les shampoings de pharmacie et quand consulter.",
+ "title": "Pellicules qui grattent : sèches ou grasses, que faire ?",
+ "description": "Pellicules qui grattent ou croûtes : reconnais les sèches et les grasses, utilise bien le shampoing antipelliculaire et sache quand voir un médecin.",
  "h1": "Pellicules et cuir chevelu qui gratte : comprendre, adapter ta routine et savoir quand consulter",
  "chapo": "Des petites peaux blanches sur le pull noir, un cuir chevelu qui gratte dès le matin : c'est très courant, quel que soit ton type de cheveux. Souvent, quelques changements dans ta routine et un shampoing adapté suffisent. Parfois, c'est autre chose, et là c'est un médecin qui doit regarder. Je t'explique comment faire la différence, sans jamais remplacer un avis médical.",
  "photo_alt": "Une femme qui masse doucement son cuir chevelu du bout des doigts pendant le lavage",
@@ -230,6 +230,14 @@
  ],
  "faq": [
   {
+   "q": "Est-ce que les pellicules grattent ?",
+   "r": "Souvent, oui. Selon la Société française de dermatologie, les pellicules grasses vont souvent avec des rougeurs et des démangeaisons. Les pellicules sèches viennent plutôt avec un cuir chevelu qui tiraille. Si ça gratte fort, que ça saigne ou que ça dure malgré un shampoing antipelliculaire bien utilisé, montre ton cuir chevelu à un médecin."
+  },
+  {
+   "q": "Des croûtes sur le cuir chevelu, ce sont des pellicules ?",
+   "r": "Pas forcément. Des pellicules grasses épaisses peuvent former des plaques qui collent : c'est souvent une dermatite séborrhéique. Des plaques épaisses, bien délimitées, couvertes de squames blanc argenté font plutôt penser à un psoriasis. Dans les deux cas, ne les arrache pas et demande l'avis d'un médecin si elles restent."
+  },
+  {
    "q": "Les pellicules viennent-elles d'un manque d'hygiène ?",
    "r": "Non. Les pellicules grasses sont surtout liées au sébum et à une levure naturellement présente sur la peau. Les pellicules sèches viennent plutôt d'un cuir chevelu irrité ou asséché."
   },
@@ -287,6 +295,6 @@
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
   }
  ],
- "maj": "2026-12-11",
+ "maj": "2026-12-20",
  "simulateur": "cuir"
 }

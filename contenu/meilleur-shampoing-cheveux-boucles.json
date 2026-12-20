@@ -8,9 +8,9 @@
  "argent": true,
  "affilie": true,
  "dermato": false,
- "title": "Shampoing cheveux bouclés : lequel choisir ? 6 formules",
- "description": "Quel shampoing pour cheveux bouclés : les 4 critères à vérifier, co-wash ou shampoing doux, et 6 formules choisies sur leur composition. Scanne aussi le tien.",
- "h1": "Meilleur shampoing pour cheveux bouclés : comment choisir, et ma sélection",
+ "title": "Shampoing cheveux bouclés 2026 : 6 formules, 4 critères",
+ "description": "Quel shampoing pour cheveux bouclés, frisés ou ondulés ? Les 4 critères à vérifier, co-wash ou shampoing doux, et 6 formules choisies sur leur composition.",
+ "h1": "Shampoing pour cheveux bouclés : comment choisir, et ma sélection",
  "chapo": "Le shampoing, c'est la base de ta routine boucles. S'il décape trop, tu passes la semaine à rattraper les frisottis. S'il ne lave pas assez, tes boucles tombent à plat. Voici mes critères simples et six formules réputées chez les bouclées.",
  "photo_alt": "Une femme aux cheveux bouclés pendant son wash day",
  "en_bref": [
@@ -368,6 +368,10 @@
   {
    "q": "Faut-il un shampoing spécial boucles ?",
    "r": "Pas forcément. Ce qui compte, c'est la composition : tensioactifs doux, sans alcool asséchant en tête de liste. Certains shampoings non étiquetés « boucles » conviennent très bien."
+  },
+  {
+   "q": "Le même shampoing convient-il aux cheveux frisés et ondulés ?",
+   "r": "Les critères de base sont les mêmes : un lavage doux qui laisse les longueurs souples. Les cheveux ondulés supportent mal les formules riches, qui les aplatissent : vise plus léger, comme expliqué dans [cheveux ondulés](cheveux-ondules). Les cheveux frisés et crépus demandent au contraire une formule plus riche, détaillée dans [shampoing cheveux crépus et frisés](shampoing-cheveux-crepus-frises)."
   }
  ],
  "liens_internes": [
@@ -394,6 +398,6 @@
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047663185"
   }
  ],
- "maj": "2026-12-11",
+ "maj": "2026-12-20",
  "parent": "soins-cheveux"
 }
