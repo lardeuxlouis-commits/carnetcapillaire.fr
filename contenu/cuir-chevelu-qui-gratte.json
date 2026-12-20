@@ -85,11 +85,77 @@
    ]
   },
   {
+   "h2": "Pourquoi les pellicules grattent",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les pellicules ne grattent pas toutes de la même façon. D'après la Société française de dermatologie, tout part d'un renouvellement trop rapide de la peau du cuir chevelu. Ce qui fait gratter, c'est ce qui accompagne ce renouvellement :"
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Pellicules grasses** : la levure Malassezia se nourrit du sébum et produit des acides gras qui irritent la peau. Cette irritation donne des rougeurs et des démangeaisons. Plus il y a de pellicules, plus on trouve de Malassezia.",
+      "**Pellicules sèches** : le cuir chevelu asséché tiraille. La barrière de la peau est fragilisée, et les parfums ou les tensioactifs forts la piquent plus facilement.",
+      "**Le cercle du grattage** : gratter abîme la peau, qui s'irrite encore plus, et gratte davantage."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Le sébum lui-même ne gratte pas. Mais un cuir chevelu qui graisse vite offre plus de nourriture à Malassezia. C'est pour ça que les pellicules grasses apparaissent souvent à la puberté et touchent plus souvent les hommes : leur production de sébum est plus forte."
+    }
+   ]
+  },
+  {
    "h2": "Bien utiliser un shampoing antipelliculaire",
    "blocs": [
     {
      "type": "p",
      "texte": "En pharmacie, tu trouveras des shampoings antipelliculaires sans ordonnance. Ameli et la Société française de dermatologie citent quelques actifs dont l'efficacité est reconnue, comme la **pyrithione de zinc**, la **piroctone olamine**, le **sulfure de sélénium** ou l'**acide salicylique**. Pas besoin de viser une marque en particulier : demande conseil au pharmacien selon ton type de pellicules et ton cuir chevelu."
+    },
+    {
+     "type": "tableau",
+     "legende": "Les actifs antipelliculaires cités par la Société française de dermatologie",
+     "entetes": [
+      "Actif sur l'étiquette",
+      "Où le trouver",
+      "Bon à savoir"
+     ],
+     "lignes": [
+      [
+       "Pyrithione de zinc (Zinc Pyrithione)",
+       "Sans ordonnance",
+       "Triple action, détaillée ci-dessous"
+      ],
+      [
+       "Piroctone olamine",
+       "Sans ordonnance",
+       "Triple action, détaillée ci-dessous"
+      ],
+      [
+       "Sulfure de sélénium (Selenium Sulfide)",
+       "Sans ordonnance",
+       "Triple action, détaillée ci-dessous"
+      ],
+      [
+       "Acide salicylique (Salicylic Acid)",
+       "Sans ordonnance",
+       "Aide aussi à décoller les squames épaisses"
+      ],
+      [
+       "Kétoconazole 2 %",
+       "Sur prescription",
+       "Pour les formes plus marquées, en partie remboursé"
+      ],
+      [
+       "Ciclopirox olamine 1 % ou 1,5 %",
+       "Sur prescription",
+       "Pour les formes plus marquées, en partie remboursé"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Selon la Société française de dermatologie, les actifs sans ordonnance ont une triple action : contre la levure, contre le renouvellement trop rapide de la peau, et contre l'inflammation qui fait gratter. Certains sont déconseillés pendant la grossesse ou l'allaitement, rappelle Ameli : demande à ton pharmacien. Quand ils ne suffisent pas, c'est au médecin de décider s'il faut passer à un shampoing sur prescription ou à une lotion."
     },
     {
      "type": "etapes",
@@ -167,6 +233,70 @@
    ]
   },
   {
+   "h2": "Croûtes, crâne qui pèle, cuir chevelu irrité : ce que tu vois",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Ce tableau t'aide à décrire ce que tu vois avant d'en parler à ton pharmacien ou à ton médecin. Il ne remplace pas leur regard : plusieurs de ces situations se ressemblent, et seul un professionnel peut faire la différence."
+    },
+    {
+     "type": "tableau",
+     "legende": "Repères pour décrire ce que tu vois (d'après la Société française de dermatologie et Ameli)",
+     "entetes": [
+      "Ce que tu vois",
+      "Ce que ça peut être",
+      "Que faire"
+     ],
+     "lignes": [
+      [
+       "Fines peaux blanches qui tombent, peau qui tiraille sans rougeur",
+       "Pellicules sèches",
+       "Shampoing doux, eau tiède, moins de chaleur"
+      ],
+      [
+       "Squames jaunâtres et grasses, collées, avec rougeurs",
+       "Pellicules grasses, souvent une dermatite séborrhéique",
+       "Shampoing antipelliculaire, médecin si rien ne change en un mois"
+      ],
+      [
+       "Plaques épaisses, bien délimitées, squames blanc argenté, souvent sur la lisière",
+       "Possible psoriasis",
+       "Médecin ou dermatologue"
+      ],
+      [
+       "Petits points blancs bien collés au cheveu, qui ne partent pas",
+       "Lentes de poux",
+       "Peigne fin sur cheveux humides, conseil du pharmacien"
+      ],
+      [
+       "Petits manchons blancs qui glissent le long du cheveu",
+       "Gaines coulissantes, liées aux coiffures qui tirent",
+       "Desserrer les coiffures, en parler au médecin si ça persiste"
+      ],
+      [
+       "Plaques sans cheveux avec des squames, surtout chez un enfant",
+       "Possible teigne, une infection par des champignons",
+       "Médecin rapidement"
+      ],
+      [
+       "Peau qui pèle sur la raie quelques jours après le soleil",
+       "Coup de soleil du cuir chevelu",
+       "Chapeau, et médecin si cloques ou douleur"
+      ],
+      [
+       "Rougeur, brûlure ou gonflement après une coloration ou un nouveau produit",
+       "Irritation ou allergie de contact",
+       "Arrêter le produit, médecin vite si ça gonfle ou s'étend"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les croûtes ne s'arrachent pas. Tirer dessus abîme la peau et peut l'infecter. Un shampoing qui contient de l'**acide salicylique** aide à décoller les squames en douceur, en massant sans les ongles. Si les croûtes reviennent, suintent ou font mal, c'est une consultation."
+    }
+   ]
+  },
+  {
    "h2": "Psoriasis, poux, teigne : quand ce n'est pas des pellicules",
    "blocs": [
     {
@@ -204,6 +334,29 @@
     {
      "type": "video",
      "titre": "Comment je rince mon cuir chevelu, cheveux fins comme cheveux épais"
+    }
+   ]
+  },
+  {
+   "h2": "Vinaigre, bicarbonate, huiles : les remèdes maison à éviter",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "On trouve en ligne beaucoup de « remèdes de grand-mère » contre les pellicules. Le problème : les pellicules qui grattent viennent d'une peau déjà irritée. Ajouter un produit qui pique, c'est souvent aggraver les choses."
+    },
+    {
+     "type": "liste",
+     "items": [
+      "**Le vinaigre pur** : acide, il pique une peau enflammée. Aucune étude solide ne montre qu'il agit sur Malassezia comme les actifs de pharmacie.",
+      "**Le bicarbonate de soude** : très basique, loin du pH du cuir chevelu, autour de 5,5. Il assèche.",
+      "**Le citron** : acide, il irrite, surtout sur une peau qui gratte déjà.",
+      "**Les huiles posées sur le cuir chevelu** : selon la Société française de dermatologie, les huiles et coiffants gras créent un film favorable aux pellicules grasses.",
+      "**Les huiles essentielles pures** : elles peuvent irriter ou provoquer une allergie, et certaines sont déconseillées pendant la grossesse."
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Pendant une poussée, la Société française de dermatologie conseille aussi d'éviter les colorations à l'ammoniaque, les lotions irritantes, les parfums forts et l'eau très chaude. Les masques maison restent sur les longueurs : j'explique pourquoi dans [masque cheveux maison](masque-cheveux-maison)."
     }
    ]
   },
@@ -256,6 +409,26 @@
   {
    "q": "Pourquoi j'ai plus de pellicules en hiver ?",
    "r": "Le froid, l'air sec du chauffage et la chaleur du sèche-cheveux assèchent la peau, ce qui favorise les pellicules sèches. Le stress et la fatigue peuvent aussi déclencher des poussées."
+  },
+  {
+   "q": "Les pellicules sont-elles contagieuses ?",
+   "r": "Non. La levure Malassezia, liée aux pellicules grasses, est naturellement présente sur la peau de presque tout le monde. On n'attrape pas les pellicules de quelqu'un. Les poux et la teigne, eux, se transmettent : c'est une raison de plus de consulter en cas de doute."
+  },
+  {
+   "q": "Pourquoi mon crâne pèle ?",
+   "r": "Plusieurs causes possibles : pellicules sèches, coup de soleil sur la raie, irritation après un produit, ou une maladie de peau comme le psoriasis. Si ça pèle par plaques épaisses, que ça rougit ou que ça dure, montre-le à ton médecin."
+  },
+  {
+   "q": "Quel shampoing pour des croûtes sur le cuir chevelu ?",
+   "r": "Un shampoing antipelliculaire à l'acide salicylique aide à décoller les squames, sans gratter. Mais des croûtes qui reviennent, suintent ou font mal doivent être vues par un médecin : il peut prescrire un traitement adapté."
+  },
+  {
+   "q": "Le sébum peut-il faire gratter le cuir chevelu ?",
+   "r": "Pas directement. Mais un excès de sébum nourrit la levure Malassezia, qui produit des substances irritantes : c'est le mécanisme des pellicules grasses qui grattent. Un lavage régulier avec un shampoing adapté aide."
+  },
+  {
+   "q": "Pourquoi les hommes ont-ils plus souvent des pellicules ?",
+   "r": "Selon la Société française de dermatologie, les hormones androgènes augmentent la production de sébum. Elles sont présentes chez tout le monde, mais en plus grande quantité chez l'homme, d'où des pellicules grasses plus fréquentes."
   }
  ],
  "liens_internes": [
@@ -267,7 +440,10 @@
   "meilleur-shampoing-sans-sulfate",
   "routine-cheveux-crepus",
   "quiz-type-de-cheveux",
-  "tests-cheveux"
+  "tests-cheveux",
+  "masque-cheveux-maison",
+  "ingredients-a-eviter-shampoing",
+  "composition-shampoing"
  ],
  "sources": [
   {
@@ -293,6 +469,10 @@
   {
    "titre": "Gavazzoni Dias M.F., Hair cosmetics: an overview, Int J Trichology, 2015",
    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4387693/"
+  },
+  {
+   "titre": "Manuel MSD (grand public), Teigne du cuir chevelu",
+   "url": "https://www.msdmanuals.com/fr/accueil/troubles-cutan%C3%A9s/infections-mycosiques-de-la-peau/teigne-du-cuir-chevelu-tinea-capitis"
   }
  ],
  "maj": "2026-12-20",

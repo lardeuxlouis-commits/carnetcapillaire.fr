@@ -15,10 +15,11 @@
  "photo_alt": "Une femme aux cheveux bouclés pendant son wash day",
  "en_bref": [
   "Pour des boucles, vise un shampoing doux, sans sulfate fort, qui laisse les longueurs souples.",
+  "Sur l'étiquette, les glucosides, bétaïnes et iséthionates lavent en douceur. Sulfates et oléfine sulfonate lavent fort.",
   "Le co-wash lave avec un après-shampoing nettoyant : idéal entre deux shampoings si tes boucles sont sèches.",
   "Lave surtout le cuir chevelu, la mousse qui coule suffit pour les longueurs.",
-  "Boucles fines : formule légère. Boucles épaisses : formule crémeuse.",
-  "Un clarifiant de temps en temps si tu utilises beaucoup de gel."
+  "Aucun shampoing ne crée des boucles : il peut seulement éviter de les alourdir ou de les dessécher.",
+  "Un clarifiant de temps en temps si tu utilises beaucoup de gel ou de produits."
  ],
  "sections": [
   {
@@ -97,6 +98,81 @@
     {
      "type": "p",
      "texte": "Tu as déjà un shampoing ? Scanne son code-barres avec le [scanner de composition](composition-shampoing) : il vérifie ces critères pour toi et donne un score pour tes boucles. Les familles à surveiller sont expliquées dans [les ingrédients à éviter dans un shampoing](ingredients-a-eviter-shampoing)."
+    }
+   ]
+  },
+  {
+   "h2": "Lire l'étiquette : les tensioactifs en clair",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les tensioactifs, ce sont les ingrédients qui lavent. Ils arrivent en général en deuxième ou troisième position de la liste INCI, juste après l'eau (Aqua). C'est eux qui décident si ton shampoing respecte tes boucles ou les assèche. Voici comment reconnaître les plus courants."
+    },
+    {
+     "type": "tableau",
+     "legende": "Les tensioactifs les plus courants et ce qu'ils valent pour des boucles",
+     "entetes": [
+      "Nom sur l'étiquette",
+      "Famille",
+      "Pour des boucles"
+     ],
+     "lignes": [
+      [
+       "Sodium Lauryl Sulfate, Ammonium Lauryl Sulfate",
+       "Sulfates",
+       "Trop décapant au quotidien, possible en clarifiant de temps en temps"
+      ],
+      [
+       "Sodium Laureth Sulfate, Sodium Coco-Sulfate",
+       "Sulfates",
+       "Un peu moins fort, mais assèche souvent les boucles sèches"
+      ],
+      [
+       "Sodium C14-16 Olefin Sulfonate",
+       "Tensioactif fort sans « sulfate » dans le nom",
+       "Lave presque aussi fort qu'un sulfate : un « sans sulfate » trompeur"
+      ],
+      [
+       "Coco-Glucoside, Decyl Glucoside, Lauryl Glucoside",
+       "Glucosides",
+       "Doux, bon choix pour un lavage régulier"
+      ],
+      [
+       "Cocamidopropyl Betaine, Coco-Betaine",
+       "Bétaïnes",
+       "Doux, souvent associés à un autre tensioactif pour l'adoucir"
+      ],
+      [
+       "Sodium Cocoyl Isethionate",
+       "Iséthionates",
+       "Doux, fréquent dans les shampoings solides"
+      ],
+      [
+       "Sodium Cocoyl Glutamate, Sodium Lauroyl Sarcosinate",
+       "Acides aminés",
+       "Doux, bonne option pour les boucles sèches"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Un sulfate en milieu de liste, après un tensioactif doux, pèse moins qu'un sulfate en tête. Et un shampoing doux sur le papier peut quand même te gratter si le parfum ne te convient pas. Le [scanner de composition](composition-shampoing) fait ce tri pour toi à partir du code-barres."
+    },
+    {
+     "type": "h3",
+     "texte": "Le pH, le critère qu'on ne voit pas"
+    },
+    {
+     "type": "p",
+     "texte": "Une étude publiée en 2014 a mesuré le pH de 123 shampoings : seuls 38 % avaient un pH inférieur ou égal à 5,5, celui du cuir chevelu. Les auteurs rappellent qu'un pH trop élevé augmente les frottements entre les fibres, donc les frisottis et la casse. Le pH est rarement écrit sur le flacon. Une formule qui laisse les longueurs glissantes au rinçage est un bon signe."
+    },
+    {
+     "type": "h3",
+     "texte": "En supermarché ou en pharmacie"
+    },
+    {
+     "type": "p",
+     "texte": "Pas besoin d'un shampoing cher pour des boucles. En grande surface, retourne le flacon et applique les mêmes règles : un tensioactif doux en tête, pas de sulfate ni d'oléfine sulfonate juste après l'eau. Deux formules de ma sélection, Garnier Method for Curls et OGX Coconut Curls, se trouvent souvent en grande surface. La mention « boucles » sur l'étiquette ne prouve rien, c'est la liste INCI qui compte."
     }
    ]
   },
@@ -241,6 +317,55 @@
    ]
   },
   {
+   "h2": "Low poo, no poo, clarifiant, solide : le vocabulaire",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Les routines boucles ont leur jargon. Voici ce que veulent dire les mots que tu croises sur les flacons et dans les vidéos."
+    },
+    {
+     "type": "tableau",
+     "legende": "Les types de lavage pour cheveux bouclés",
+     "entetes": [
+      "Terme",
+      "Ce que c'est",
+      "Quand l'utiliser"
+     ],
+     "lignes": [
+      [
+       "Low poo",
+       "Shampoing doux, sans sulfate, qui mousse peu",
+       "Lavage habituel de la plupart des boucles"
+      ],
+      [
+       "No poo ou co-wash",
+       "Lavage sans tensioactif classique, avec un après-shampoing nettoyant",
+       "Entre deux shampoings, boucles très sèches"
+      ],
+      [
+       "Clarifiant",
+       "Shampoing plus lavant, qui retire l'accumulation de produits et de calcaire",
+       "De temps en temps, souvent toutes les deux à quatre semaines, ou quand les boucles tombent à plat"
+      ],
+      [
+       "Shampoing solide",
+       "Pain lavant, souvent à base d'iséthionate",
+       "Pratique en voyage, à condition que sa composition soit douce"
+      ],
+      [
+       "Sans silicone",
+       "Formule sans film lissant",
+       "Utile si tu poses beaucoup de produits ou si tes boucles sont fines"
+      ]
+     ]
+    },
+    {
+     "type": "p",
+     "texte": "Les silicones ne sont pas l'ennemi qu'on décrit sur les réseaux : le seul souci, c'est l'accumulation. Je détaille tout dans [silicone et cheveux](silicone-cheveux). Et pour le co-wash, le mode d'emploi complet est dans [le co-wash](co-wash-cheveux)."
+    }
+   ]
+  },
+  {
    "h2": "Co-wash ou shampoing doux : lequel choisir ?",
    "blocs": [
     {
@@ -303,6 +428,39 @@
     {
      "type": "video",
      "titre": "Comment je lave mes boucles sans les emmêler"
+    }
+   ]
+  },
+  {
+   "h2": "Les erreurs de lavage qui abîment les boucles",
+   "blocs": [
+    {
+     "type": "liste",
+     "items": [
+      "**Frotter les longueurs** les unes contre les autres : c'est la première cause de frisottis au lavage.",
+      "**Laver à l'eau très chaude** : elle dessèche le cuir chevelu et les longueurs.",
+      "**Mettre trop de shampoing** : une noisette par zone suffit, le surplus ne lave pas mieux.",
+      "**Sauter l'après-shampoing** : sur des boucles, c'est lui qui démêle.",
+      "**Frotter avec une serviette éponge** : essore plutôt dans un tee-shirt en coton.",
+      "**Ne jamais clarifier** : si tes boucles deviennent molles et ternes, c'est souvent l'accumulation de produits."
+     ]
+    }
+   ]
+  },
+  {
+   "h2": "Un shampoing peut-il faire boucler les cheveux ?",
+   "blocs": [
+    {
+     "type": "p",
+     "texte": "Non. La forme de tes boucles vient de la racine du cheveu, le follicule, et aucun shampoing ne la change. Les flacons « boucles » ou « curl » ne créent pas de boucles là où il n'y en a pas."
+    },
+    {
+     "type": "p",
+     "texte": "En revanche, un mauvais shampoing peut cacher tes boucles. Une formule trop décapante assèche la fibre, qui frisotte au lieu de s'enrouler. Une formule trop riche alourdit des ondulations qui pendent alors à plat. Beaucoup de personnes découvrent qu'elles ont des [cheveux ondulés](cheveux-ondules) ou bouclés en changeant simplement de shampoing et de façon de sécher."
+    },
+    {
+     "type": "p",
+     "texte": "Pour aider tes boucles à se former, tout se joue après le lavage : ce qui marche est expliqué dans [définir ses boucles](definir-ses-boucles), la [méthode curly](methode-curly) et le [plopping](plopping-cheveux)."
     }
    ]
   },
@@ -372,6 +530,26 @@
   {
    "q": "Le même shampoing convient-il aux cheveux frisés et ondulés ?",
    "r": "Les critères de base sont les mêmes : un lavage doux qui laisse les longueurs souples. Les cheveux ondulés supportent mal les formules riches, qui les aplatissent : vise plus léger, comme expliqué dans [cheveux ondulés](cheveux-ondules). Les cheveux frisés et crépus demandent au contraire une formule plus riche, détaillée dans [shampoing cheveux crépus et frisés](shampoing-cheveux-crepus-frises)."
+  },
+  {
+   "q": "Quel shampoing pour boucler les cheveux ?",
+   "r": "Aucun shampoing ne fait boucler des cheveux raides : la forme de la boucle vient de la racine. Un shampoing doux évite simplement d'assécher ou d'alourdir des boucles ou des ondulations déjà là. Pour les mettre en valeur, regarde [définir ses boucles](definir-ses-boucles)."
+  },
+  {
+   "q": "Quel shampoing pour cheveux bouclés acheter en supermarché ?",
+   "r": "Lis la liste INCI : un tensioactif doux (glucoside, bétaïne, iséthionate) juste après l'eau, sans sulfate ni oléfine sulfonate en tête. Garnier Method for Curls et OGX Coconut Curls se trouvent souvent en grande surface."
+  },
+  {
+   "q": "Low poo ou no poo, que choisir ?",
+   "r": "Le low poo (shampoing doux) convient à la plupart des boucles. Le no poo, ou co-wash, se réserve plutôt aux boucles très sèches, en alternance avec un shampoing doux, sinon les produits s'accumulent."
+  },
+  {
+   "q": "Un shampoing solide convient-il aux cheveux bouclés ?",
+   "r": "Oui, si sa composition est douce. Vérifie qu'il est à base d'iséthionate ou de glucosides, pas de sulfate. Certains savons solides ont un pH élevé qui rend les boucles rêches."
+  },
+  {
+   "q": "Faut-il un shampoing sans silicone pour des boucles ?",
+   "r": "Pas forcément. Les silicones ne posent problème que s'ils s'accumulent. Si tes boucles sont fines ou que tu utilises beaucoup de produits, un shampoing sans silicone et un clarifiant de temps en temps aident."
   }
  ],
  "liens_internes": [
@@ -382,7 +560,13 @@
   "porosite-cheveux",
   "quiz-type-de-cheveux",
   "co-wash-cheveux",
-  "cheveux-frises"
+  "cheveux-frises",
+  "silicone-cheveux",
+  "definir-ses-boucles",
+  "methode-curly",
+  "plopping-cheveux",
+  "cheveux-ondules",
+  "ingredients-a-eviter-shampoing"
  ],
  "sources": [
   {
@@ -396,6 +580,10 @@
   {
    "titre": "Loi n° 2023-451 du 9 juin 2023 sur l'influence commerciale",
    "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047663185"
+  },
+  {
+   "titre": "Gavazzoni Dias M.F. et al., The Shampoo pH can Affect the Hair: Myth or Reality?, Int J Trichology, 2014",
+   "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4158629/"
   }
  ],
  "maj": "2026-12-20",
